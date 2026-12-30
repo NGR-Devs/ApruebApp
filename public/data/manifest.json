@@ -1,9 +1,10 @@
 {
-  "schema_version": "2026.12.1",
+  "schema_version": "2026.12.2",
   "release_date": "2026-12-30",
   "repo": "NGR-Devs/ApruebApp",
   "total_questions": 311,
-  "disclaimer": "Banco propio original basado en normativa vigente (RDL 6/2015, RD 1428/2003, RD 518/2026, RD 818/2009, Reg. CE 561/2006). No afiliado a la DGT.",
+  "total_signs": 158,
+  "disclaimer": "Banco propio original basado en normativa vigente (RDL 6/2015, RD 1428/2003, RD 465/2025, RD 518/2026, RD 818/2009, Reg. CE 561/2006). No afiliado a la DGT.",
   "assets": {
     "B": {
       "file": "questions_b.json",
@@ -29,5 +30,11 @@
       "bytes": 106114,
       "count": 100
     }
+  },
+  "signs": {
+    "file": "senales_espana_2025.json",
+    "sha256": "5d0038ec1c36b12e4656e6d1a2bd2e4d048d51c2a7a4536ce43f431ce7fedc97",
+    "bytes": 49240,
+    "count": 158
   }
 }

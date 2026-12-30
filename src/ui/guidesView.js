@@ -1,5 +1,6 @@
 import {
   ADAS_GUIDE,
+  BASICS_ROAD_PARTS,
   ITV_ZBE_DIGITAL,
   LEGAL_SOURCES,
   ORIGINAL_TRICKS,
@@ -8,18 +9,24 @@ import {
   REFORMS_2026,
   SPEED_MATRIX,
 } from '../data/studyGuides.js';
+import { GLOSSARY, enrichGlossaryTerms } from '../data/glossary.js';
 import { evaluateTachograph, formatMinutes } from '../core/tachograph.js';
+import { ICONS, iconFor } from './icons.js';
+import { buildSignsCatalogElement } from './signsView.js';
 import { escapeHtml } from './utils.js';
 
+// Ordered progressively from Level 1 fundamentals to advanced professional modules
 const GUIDE_TABS = [
-  { id: 'novedades', label: 'Novedades 2026' },
-  { id: 'velocidades', label: 'Velocidades' },
-  { id: 'puntos', label: 'Puntos' },
-  { id: 'itv_zbe', label: 'ITV · ZBE · Digital' },
-  { id: 'adas', label: 'ADAS' },
-  { id: 'trucos', label: '13 Trucos' },
-  { id: 'pro', label: 'C · C+E · CAP' },
-  { id: 'tacografo', label: 'Tacógrafo UE' },
+  { id: 'bases', label: '1. Bases y glosario', icon: 'graduation' },
+  { id: 'senales', label: '2. Señales 2025', icon: 'sign' },
+  { id: 'itv_zbe', label: '3. ITV · ZBE', icon: 'doc' },
+  { id: 'velocidades', label: '4. Velocidades', icon: 'speed' },
+  { id: 'puntos', label: '5. Puntos', icon: 'star' },
+  { id: 'adas', label: '6. ADAS', icon: 'radar' },
+  { id: 'novedades', label: '7. Novedades 2026', icon: 'spark' },
+  { id: 'trucos', label: '8. 13 Trucos', icon: 'bulb' },
+  { id: 'pro', label: '9. C · C+E · CAP', icon: 'truck' },
+  { id: 'tacografo', label: '10. Tacógrafo UE', icon: 'clock' },
 ];
 
 const DEFAULT_TACHO = {
@@ -39,7 +46,7 @@ const DEFAULT_TACHO = {
 };
 
 export function renderGuidesView(state, actions) {
-  const activeTab = state.guideTab || 'novedades';
+  const activeTab = state.guideTab || 'bases';
   const tachoInput = state.tachoInput || DEFAULT_TACHO;
 
   const container = document.createElement('div');
@@ -47,11 +54,11 @@ export function renderGuidesView(state, actions) {
 
   container.innerHTML = `
     <div class="stack-sm">
-      <h1>Temario de repaso rápido</h1>
-      <p class="small muted">Solo contenido útil para aprobar el teórico (edición verificada dic-2026).</p>
-      <div class="tabs" role="tablist" aria-label="Secciones del temario">
+      <h1>Temario ordenado por nivel</h1>
+      <p class="small muted">De los conceptos básicos al nivel examen. Toca cualquier <span class="term-demo">sigla subrayada</span> para ver su explicación.</p>
+      <div class="tabs" id="guide-tabs" role="tablist" aria-label="Secciones del temario">
         ${GUIDE_TABS.map(
-          (t) => `<button type="button" role="tab" aria-selected="${activeTab === t.id}" class="tab-btn ${activeTab === t.id ? 'active' : ''}" data-tab="${t.id}">${escapeHtml(t.label)}</button>`
+          (t) => `<button type="button" role="tab" aria-selected="${activeTab === t.id}" class="tab-btn ${activeTab === t.id ? 'active' : ''}" data-tab="${t.id}">${iconFor(t.icon)}<span>${escapeHtml(t.label)}</span></button>`
         ).join('')}
       </div>
     </div>
@@ -60,61 +67,128 @@ export function renderGuidesView(state, actions) {
 
   const panel = container.querySelector('#guide-panel');
 
-  if (activeTab === 'novedades') {
+  if (activeTab === 'bases') {
+    const query = (state.glossaryQuery || '').trim().toLowerCase();
+    const filteredGlossary = GLOSSARY.filter((g) => {
+      if (!query) return true;
+      return `${g.term} ${g.fullName} ${g.shortDef} ${g.category}`.toLowerCase().includes(query);
+    });
+
+    panel.innerHTML = `
+      <section class="stack-sm">
+        <h2>Lo esencial antes de empezar</h2>
+        <div class="guide-grid">
+          ${BASICS_ROAD_PARTS.map(
+            (item) => `<article class="card stack-sm">
+              <div class="flex-row" style="gap:8px;">
+                <span class="mode-icon">${iconFor(item.icon)}</span>
+                <h3>${escapeHtml(item.title)}</h3>
+              </div>
+              <p class="small muted">${enrichGlossaryTerms(item.body)}</p>
+            </article>`
+          ).join('')}
+        </div>
+      </section>
+
+      <section class="stack-sm">
+        <div class="flex-between">
+          <h2>Glosario de siglas y conceptos (${filteredGlossary.length})</h2>
+          <div class="search-field" style="max-width:300px;">
+            <span class="search-icon">${ICONS.search}</span>
+            <input id="glossary-search" type="search" value="${escapeHtml(state.glossaryQuery || '')}" placeholder="Buscar sigla (MMA, VMP, ADAS…)" aria-label="Buscar en el glosario" />
+          </div>
+        </div>
+        <div class="glossary-grid">
+          ${filteredGlossary
+            .map(
+              (g) => `<article class="card card-tight stack-sm">
+                <div class="flex-between">
+                  <span class="flex-row" style="gap:8px;">
+                    <span class="mode-icon">${iconFor(g.icon)}</span>
+                    <strong>${escapeHtml(g.term)}</strong>
+                  </span>
+                  <span class="count-tag">${escapeHtml(g.category)}</span>
+                </div>
+                <div class="xs" style="font-weight:600;color:var(--accent);">${escapeHtml(g.fullName)}</div>
+                <p class="xs muted">${escapeHtml(g.shortDef)}</p>
+                ${g.example ? `<p class="xs"><strong>Ej.:</strong> ${escapeHtml(g.example)}</p>` : ''}
+              </article>`
+            )
+            .join('')}
+        </div>
+      </section>
+    `;
+
+    const gs = panel.querySelector('#glossary-search');
+    let timer = null;
+    gs?.addEventListener('input', () => {
+      clearTimeout(timer);
+      const val = gs.value;
+      timer = setTimeout(() => actions.setGlossaryQuery(val), 180);
+    });
+  } else if (activeTab === 'senales') {
+    panel.appendChild(buildSignsCatalogElement(state, actions));
+  } else if (activeTab === 'itv_zbe') {
     panel.innerHTML = `
       <div class="guide-grid">
-        ${REFORMS_2026.map(
-          (r) => `<article class="card stack-sm">
-            <div class="flex-between">
-              <span class="count-tag accent">${escapeHtml(r.badge)}</span>
-              <span class="xs muted">${escapeHtml(r.kind)}</span>
+        ${ITV_ZBE_DIGITAL.map(
+          (item) => `<article class="card stack-sm">
+            <div class="flex-row" style="gap:8px;">
+              <span class="mode-icon">${iconFor(item.icon)}</span>
+              <h3>${escapeHtml(item.title)}</h3>
             </div>
-            <h3>${escapeHtml(r.title)}</h3>
-            <p class="small muted">${escapeHtml(r.body)}</p>
+            <p class="small muted">${enrichGlossaryTerms(item.body)}</p>
           </article>`
         ).join('')}
-      </div>
-      <div class="card stack-sm">
-        <h3>Fuentes oficiales consultadas (BOE / DOUE / DGT)</h3>
-        <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;">
-          ${LEGAL_SOURCES.map(
-            (s) => `<li class="small"><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.name)}</a> <span class="xs muted">(${escapeHtml(s.status)}) — ${escapeHtml(s.note)}</span></li>`
-          ).join('')}
-        </ul>
       </div>
     `;
   } else if (activeTab === 'velocidades') {
     panel.innerHTML = `
-      <div class="table-wrap">
-        <table class="data-table">
+      <div class="flex-between">
+        <p class="small muted">Todas las cifras están en <strong>km/h</strong>. Tabla optimizada para verse completa en móvil sin scroll lateral.</p>
+      </div>
+      <div class="table-wrap speed-table-wrap">
+        <table class="data-table speed-table">
           <thead>
             <tr>
-              <th>Vehículo / Vía</th>
-              <th>Autopista / Autovía</th>
-              <th>Convencional / Urbana</th>
-              <th>Mínima / Notas</th>
+              <th>Vehículo / vía</th>
+              <th>Autop.</th>
+              <th>Conv.</th>
+              <th>Mín.</th>
             </tr>
           </thead>
           <tbody>
             ${SPEED_MATRIX.map(
               (row) => `<tr>
-                <td><strong>${escapeHtml(row.group)}</strong></td>
-                <td class="tabular">${escapeHtml(row.autopista)}</td>
-                <td class="tabular">${escapeHtml(row.convencional)}</td>
-                <td class="xs muted">${escapeHtml(row.minima)}</td>
+                <td>
+                  <span class="speed-cell-label">
+                    <span class="mode-icon">${iconFor(row.icon)}</span>
+                    <span>${enrichGlossaryTerms(row.group)}</span>
+                  </span>
+                </td>
+                <td class="tabular speed-num">${escapeHtml(row.autopista)}</td>
+                <td class="tabular speed-num">${escapeHtml(row.convencional)}</td>
+                <td class="speed-min muted">${escapeHtml(row.minima)}</td>
               </tr>`
             ).join('')}
           </tbody>
         </table>
       </div>
       <div class="callout warn">
-        <strong>Recuerda:</strong> Se suprimió el margen de +20 km/h para adelantar en convencionales. Al adelantar a ciclistas fuera de poblado (RD 518/2026) hay que reducir al menos 20 km/h por debajo del límite de la vía. *Los cuadriciclos no ligeros no pueden circular por autopista salvo si cumplen potencia/velocidad mínima reglamentaria.
+        <strong>Recuerda:</strong> Se suprimió el margen de +20 km/h para adelantar en convencionales. Al adelantar a ciclistas fuera de poblado (${enrichGlossaryTerms('RD 518/2026')}) hay que reducir al menos 20 km/h por debajo del límite de la vía. *Los cuadriciclos no ligeros no pueden ir por autopista salvo si cumplen velocidad mínima reglamentaria.
       </div>
     `;
   } else if (activeTab === 'puntos') {
     panel.innerHTML = `
+      <article class="card stack-sm" style="border-color:var(--accent);">
+        <div class="flex-row" style="gap:8px;">
+          <span class="mode-icon">${ICONS.star}</span>
+          <h2>¿Qué es el permiso por puntos?</h2>
+        </div>
+        <p class="small">${enrichGlossaryTerms(POINTS_TABLE.intro)}</p>
+      </article>
       <div class="card stack-sm">
-        <h3>Saldo y recuperación</h3>
+        <h3>Cómo sube y baja tu saldo</h3>
         <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
           ${POINTS_TABLE.progression.map((p) => `<li class="small">${escapeHtml(p)}</li>`).join('')}
         </ul>
@@ -123,8 +197,8 @@ export function renderGuidesView(state, actions) {
         <table class="data-table">
           <thead>
             <tr>
-              <th style="width:140px;">Pérdida</th>
-              <th>Principales infracciones (Anexos II y IV RDL 6/2015)</th>
+              <th style="width:110px;">Pérdida</th>
+              <th>Principales infracciones (${enrichGlossaryTerms('RDL 6/2015')}, Anexos II y IV)</th>
             </tr>
           </thead>
           <tbody>
@@ -132,7 +206,7 @@ export function renderGuidesView(state, actions) {
               .map(
                 (i) => `<tr>
                   <td><span class="count-tag ${i.pts === '6 puntos' ? 'danger' : i.pts === '4 puntos' ? 'warn' : ''}">${escapeHtml(i.pts)}</span></td>
-                  <td class="small">${escapeHtml(i.items)}</td>
+                  <td class="small">${enrichGlossaryTerms(i.items)}</td>
                 </tr>`
               )
               .join('')}
@@ -140,38 +214,56 @@ export function renderGuidesView(state, actions) {
         </table>
       </div>
     `;
-  } else if (activeTab === 'itv_zbe') {
-    panel.innerHTML = `
-      <div class="guide-grid">
-        ${ITV_ZBE_DIGITAL.map(
-          (item) => `<article class="card stack-sm">
-            <h3>${escapeHtml(item.title)}</h3>
-            <p class="small muted">${escapeHtml(item.body)}</p>
-          </article>`
-        ).join('')}
-      </div>
-    `;
   } else if (activeTab === 'adas') {
     panel.innerHTML = `
+      <div class="callout">
+        Los sistemas <strong>${enrichGlossaryTerms('ADAS')}</strong> ayudan a prevenir accidentes. En el examen suelen preguntar si <strong>solo avisan</strong> o si <strong>intervienen</strong> en volante/frenos.
+      </div>
       <div class="table-wrap">
-        <table class="data-table">
+        <table class="data-table speed-table">
           <thead>
             <tr>
-              <th style="width:120px;">Siglas</th>
-              <th style="width:130px;">Actuación</th>
-              <th>Qué hace</th>
+              <th style="width:92px;">Siglas</th>
+              <th style="width:96px;">Tipo</th>
+              <th>Función</th>
             </tr>
           </thead>
           <tbody>
             ${ADAS_GUIDE.map(
               (a) => `<tr>
-                <td><strong>${escapeHtml(a.code)}</strong></td>
+                <td><strong>${enrichGlossaryTerms(a.code)}</strong></td>
                 <td><span class="count-tag ${a.type.includes('Interviene') ? 'accent' : ''}">${escapeHtml(a.type)}</span></td>
                 <td class="small muted">${escapeHtml(a.desc)}</td>
               </tr>`
             ).join('')}
           </tbody>
         </table>
+      </div>
+    `;
+  } else if (activeTab === 'novedades') {
+    panel.innerHTML = `
+      <div class="guide-grid">
+        ${REFORMS_2026.map(
+          (r) => `<article class="card stack-sm">
+            <div class="flex-between">
+              <span class="count-tag accent">${escapeHtml(r.badge)}</span>
+              <span class="xs muted">${escapeHtml(r.kind)}</span>
+            </div>
+            <div class="flex-row" style="gap:8px;">
+              <span class="mode-icon">${iconFor(r.icon)}</span>
+              <h3>${escapeHtml(r.title)}</h3>
+            </div>
+            <p class="small muted">${enrichGlossaryTerms(r.body)}</p>
+          </article>`
+        ).join('')}
+      </div>
+      <div class="card stack-sm">
+        <h3>Fuentes oficiales consultadas (${enrichGlossaryTerms('BOE')} / ${enrichGlossaryTerms('DOUE')} / ${enrichGlossaryTerms('DGT')})</h3>
+        <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;">
+          ${LEGAL_SOURCES.map(
+            (s) => `<li class="small"><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.name)}</a> <span class="xs muted">(${escapeHtml(s.status)}) — ${escapeHtml(s.note)}</span></li>`
+          ).join('')}
+        </ul>
       </div>
     `;
   } else if (activeTab === 'trucos') {
@@ -183,7 +275,7 @@ export function renderGuidesView(state, actions) {
             <div class="trick-num">${tr.n}</div>
             <div class="stack-sm" style="gap:4px;">
               <strong>${escapeHtml(tr.title)}</strong>
-              <p class="small muted">${escapeHtml(tr.rule)}</p>
+              <p class="small muted">${enrichGlossaryTerms(tr.rule)}</p>
             </div>
           </article>`
         ).join('')}
@@ -193,9 +285,12 @@ export function renderGuidesView(state, actions) {
     panel.innerHTML = Object.values(PRO_CARDS)
       .map(
         (card) => `<article class="card stack-sm">
-          <h3>${escapeHtml(card.title)}</h3>
+          <div class="flex-row" style="gap:8px;">
+            <span class="mode-icon">${iconFor(card.icon)}</span>
+            <h3>${escapeHtml(card.title)}</h3>
+          </div>
           <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;">
-            ${card.points.map((p) => `<li class="small muted">${escapeHtml(p)}</li>`).join('')}
+            ${card.points.map((p) => `<li class="small muted">${enrichGlossaryTerms(p)}</li>`).join('')}
           </ul>
         </article>`
       )
@@ -342,6 +437,6 @@ function bindTachoEvents(panel, input, actions) {
       }
       actions.setTachoInput(next);
     };
-    el.addEventListener(el.type === 'range' ? 'change' : 'change', handler);
+    el.addEventListener('change', handler);
   });
 }

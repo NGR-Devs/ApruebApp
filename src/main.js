@@ -17,12 +17,13 @@ import {
   setMeta,
   updateStudyStreakValue,
 } from './core/storage.js';
-import { generateExam, gradeExam } from './core/examEngine.js';
+import { generateExam, generateSignsQuiz, gradeExam } from './core/examEngine.js';
 import { toIsoDay, updateQuestionStat } from './core/spacedRepetition.js';
 import { syncBanksFromGitHub } from './core/syncService.js';
 import { ICONS } from './ui/icons.js';
 import { getTheme, setFontScale, setTheme, syncInitialNativeTheme } from './ui/theme.js';
 import { formatTimer, showToast } from './ui/utils.js';
+import { closeActiveModal, hasOpenModal, showConfirmModal, showTermModal } from './ui/modal.js';
 import { renderHomeView } from './ui/homeView.js';
 import { renderExamView } from './ui/examView.js';
 import { renderGuidesView } from './ui/guidesView.js';
@@ -40,7 +41,12 @@ const state = {
   route: 'inicio',
   activeLicense: 'B',
   quickCount: 10,
-  guideTab: 'novedades',
+  guideTab: 'bases',
+  glossaryQuery: '',
+  signs: [],
+  signsCategory: 'all',
+  signsOnly2025: false,
+  signsQuery: '',
   tachoInput: null,
   banks: { B: [], C: [], 'C+E': [], CAP: [] },
   manifest: null,
@@ -54,6 +60,7 @@ const state = {
 };
 
 let timerInterval = null;
+let ignoreNextHashChange = false;
 const appRoot = document.getElementById('app');
 
 function stopTimer() {
@@ -89,6 +96,85 @@ function startTimerIfNeeded() {
       finishCurrentExam();
     }
   }, 1000);
+}
+
+function setHashQuietly(hash) {
+  const target = hash.startsWith('#') ? hash : `#${hash}`;
+  if (location.hash === target) return;
+  ignoreNextHashChange = true;
+  history.pushState(null, '', target);
+  setTimeout(() => {
+    ignoreNextHashChange = false;
+  }, 0);
+}
+
+function replaceHashQuietly(hash) {
+  const target = hash.startsWith('#') ? hash : `#${hash}`;
+  if (location.hash === target) return;
+  ignoreNextHashChange = true;
+  history.replaceState(null, '', target);
+  setTimeout(() => {
+    ignoreNextHashChange = false;
+  }, 0);
+}
+
+// Preserves horizontal scroll position of tab strips across full re-renders
+// and centers the active tab button smoothly inside its strip.
+function captureHorizontalScrolls() {
+  const map = {};
+  const selectors = ['#guide-tabs', '.signs-cat-tabs', '.license-strip'];
+  for (const sel of selectors) {
+    const el = document.querySelector(sel);
+    if (el) map[sel] = el.scrollLeft;
+  }
+  return map;
+}
+
+function restoreHorizontalScrolls(saved, ensureActiveVisible = false) {
+  for (const [sel, left] of Object.entries(saved)) {
+    const el = document.querySelector(sel);
+    if (!el) continue;
+    el.scrollLeft = left;
+    if (ensureActiveVisible) {
+      const activeBtn = el.querySelector('.active');
+      if (activeBtn) {
+        const targetLeft =
+          activeBtn.offsetLeft - el.clientWidth / 2 + activeBtn.offsetWidth / 2;
+        el.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+      }
+    }
+  }
+}
+
+async function requestExitExam(targetRoute = 'inicio') {
+  const s = state.session;
+  if (!s || s.result) {
+    stopTimer();
+    state.session = null;
+    actions.navigate(targetRoute);
+    return true;
+  }
+  const answered = Object.keys(s.answers).length;
+  if (answered === 0) {
+    stopTimer();
+    state.session = null;
+    showToast('Has salido de la prueba.');
+    actions.navigate(targetRoute);
+    return true;
+  }
+  const confirmed = await showConfirmModal({
+    title: '¿Salir de la prueba en curso?',
+    message: `Perderás el progreso de este intento (${answered} ${answered === 1 ? 'respuesta' : 'respuestas'} sin corregir).`,
+    confirmText: 'Salir y descartar',
+    cancelText: 'Seguir en la prueba',
+    danger: true,
+  });
+  if (!confirmed) return false;
+  stopTimer();
+  state.session = null;
+  showToast('Prueba descartada.');
+  actions.navigate(targetRoute);
+  return true;
 }
 
 function buildShell(mainContentEl) {
@@ -156,9 +242,7 @@ const actions = {
   navigate(route) {
     if (route !== 'test') stopTimer();
     state.route = route;
-    if (location.hash !== `#${route}`) {
-      history.pushState(null, '', `#${route}`);
-    }
+    setHashQuietly(route);
     render();
     window.scrollTo({ top: 0, behavior: 'auto' });
   },
@@ -166,7 +250,7 @@ const actions = {
     if (!LICENSE_ORDER.includes(lic)) return;
     state.activeLicense = lic;
     await setMeta('active_license', lic);
-    render();
+    render({ centerTabs: true });
   },
   setQuickCount(n) {
     state.quickCount = n;
@@ -174,7 +258,20 @@ const actions = {
   },
   setGuideTab(tab) {
     state.guideTab = tab;
-    render();
+    render({ centerTabs: true });
+  },
+  setGlossaryQuery(q) {
+    state.glossaryQuery = q;
+    render({ focusId: 'glossary-search' });
+  },
+  setSignsFilter({ category, only2025, query }) {
+    if (category !== undefined) state.signsCategory = category;
+    if (only2025 !== undefined) state.signsOnly2025 = only2025;
+    if (query !== undefined) state.signsQuery = query;
+    render({
+      centerTabs: category !== undefined,
+      focusId: query !== undefined ? 'signs-search' : null,
+    });
   },
   setTachoInput(next) {
     state.tachoInput = next;
@@ -209,7 +306,7 @@ const actions = {
     state.activeLicense = licenseType;
     state.session = {
       exam,
-      config: { licenseType, mode, topic, count },
+      config: { type: 'exam', licenseType, mode, topic, count },
       answers: {},
       flagged: {},
       currentIndex: 0,
@@ -219,8 +316,34 @@ const actions = {
       reviewFilter: 'all',
     };
     state.route = 'test';
-    if (location.hash !== '#test') history.pushState(null, '', '#test');
+    setHashQuietly('test');
     startTimerIfNeeded();
+    render();
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  },
+  startSignsQuiz({ category = 'all', only2025 = false, count = 15 }) {
+    if (!state.signs || state.signs.length < 3) {
+      showToast('Catálogo de señales no disponible.');
+      return;
+    }
+    const exam = generateSignsQuiz({ signs: state.signs, category, only2025, count });
+    if (exam.questions.length === 0) {
+      showToast('No hay señales para este filtro.');
+      return;
+    }
+    state.session = {
+      exam,
+      config: { type: 'signs', category, only2025, count },
+      answers: {},
+      flagged: {},
+      currentIndex: 0,
+      elapsedSeconds: 0,
+      remainingSeconds: 0,
+      result: null,
+      reviewFilter: 'all',
+    };
+    state.route = 'test';
+    setHashQuietly('test');
     render();
     window.scrollTo({ top: 0, behavior: 'auto' });
   },
@@ -280,7 +403,13 @@ const actions = {
     render();
   },
   async resetProgress() {
-    const ok = window.confirm('¿Seguro que quieres borrar todas tus estadísticas e historial de simulacros?');
+    const ok = await showConfirmModal({
+      title: '¿Borrar todo el progreso?',
+      message: 'Se eliminarán tus estadísticas de aciertos, repetición espaciada e historial de simulacros guardados en este dispositivo.',
+      confirmText: 'Borrar todo',
+      cancelText: 'Cancelar',
+      danger: true,
+    });
     if (!ok) return;
     await resetUserProgress();
     state.statsMap = {};
@@ -302,21 +431,22 @@ async function finishCurrentExam() {
   });
   s.result = res;
 
-  // Update spaced repetition stats for answered questions (and blank in blind official mode)
   const now = new Date();
-  const updatedBatch = [];
-  for (const d of res.details) {
-    if (!d.isAnswered && !s.exam.blind) continue;
-    const prev = state.statsMap[d.questionId];
-    const next = updateQuestionStat(prev, d.questionId, d.isCorrect, now);
-    state.statsMap[d.questionId] = next;
-    updatedBatch.push(next);
+  if (!s.exam.skipGlobalStats) {
+    const updatedBatch = [];
+    for (const d of res.details) {
+      if (!d.isAnswered && !s.exam.blind) continue;
+      const prev = state.statsMap[d.questionId];
+      const next = updateQuestionStat(prev, d.questionId, d.isCorrect, now);
+      state.statsMap[d.questionId] = next;
+      updatedBatch.push(next);
+    }
+    if (updatedBatch.length > 0) {
+      await saveQuestionStatsBatch(updatedBatch);
+    }
+    await saveExamResult(res);
+    state.examHistory = [res, ...state.examHistory];
   }
-  if (updatedBatch.length > 0) {
-    await saveQuestionStatsBatch(updatedBatch);
-  }
-  await saveExamResult(res);
-  state.examHistory = [res, ...state.examHistory];
 
   const today = toIsoDay(now);
   const nextStreak = updateStudyStreakValue(state.studyStreak, today);
@@ -357,25 +487,23 @@ const examCallbacks = {
     state.session.flagged[questionId] = !state.session.flagged[questionId];
     render();
   },
-  onFinish() {
+  async onFinish() {
     const s = state.session;
     if (!s) return;
     const missing = s.exam.questions.length - Object.keys(s.answers).length;
     if (missing > 0 && s.exam.blind) {
-      const ok = window.confirm(
-        `Te quedan ${missing} pregunta(s) sin responder. ¿Quieres corregir el simulacro igualmente?`
-      );
+      const ok = await showConfirmModal({
+        title: '¿Finalizar con preguntas sin responder?',
+        message: `Te quedan ${missing} pregunta(s) en blanco. En modo simulacro cuentan como fallo al corregir.`,
+        confirmText: 'Corregir ahora',
+        cancelText: 'Volver a revisar',
+      });
       if (!ok) return;
     }
     finishCurrentExam();
   },
   onExit() {
-    const s = state.session;
-    if (s && !s.result && Object.keys(s.answers).length > 0) {
-      const ok = window.confirm('¿Salir del test en curso? Las respuestas de esta sesión no se guardarán.');
-      if (!ok) return;
-    }
-    examCallbacks.onExitConfirmed();
+    requestExitExam('inicio');
   },
   onExitConfirmed() {
     stopTimer();
@@ -385,7 +513,8 @@ const examCallbacks = {
   onRetry() {
     const cfg = state.session?.config;
     if (!cfg) return;
-    actions.startExam(cfg);
+    if (cfg.type === 'signs') actions.startSignsQuiz(cfg);
+    else actions.startExam(cfg);
   },
   onSetReviewFilter(filter) {
     if (!state.session) return;
@@ -394,8 +523,10 @@ const examCallbacks = {
   },
 };
 
-function render() {
+function render(opts = {}) {
   if (!appRoot) return;
+  const savedScrolls = captureHorizontalScrolls();
+
   let view;
   if (state.route === 'test' && state.session) {
     view = renderExamView(state.session, examCallbacks);
@@ -413,13 +544,34 @@ function render() {
   appRoot.innerHTML = '';
   appRoot.appendChild(buildShell(view));
 
+  // Restore scroll positions of horizontal tab strips and optionally center active tab
+  restoreHorizontalScrolls(savedScrolls, Boolean(opts.centerTabs));
+
+  if (opts.focusId) {
+    const f = document.getElementById(opts.focusId);
+    if (f) {
+      f.focus();
+      const len = f.value?.length || 0;
+      try {
+        f.setSelectionRange(len, len);
+      } catch {
+        // ignore non-text inputs
+      }
+    }
+  }
+
   appRoot.querySelectorAll('[data-nav]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      if (state.route === 'test' && state.session && !state.session.result && btn.dataset.nav !== 'test') {
-        examCallbacks.onExit();
+      const target = btn.dataset.nav;
+      if (state.route === 'test' && state.session && !state.session.result && target !== 'test') {
+        requestExitExam(target);
         return;
       }
-      actions.navigate(btn.dataset.nav);
+      if (state.route === 'test' && state.session?.result) {
+        stopTimer();
+        state.session = null;
+      }
+      actions.navigate(target);
     });
   });
 
@@ -428,8 +580,18 @@ function render() {
   });
 }
 
+// Global delegated click listener for glossary acronym buttons everywhere
+document.addEventListener('click', (e) => {
+  const termBtn = e.target.closest?.('[data-term]');
+  if (!termBtn) return;
+  e.preventDefault();
+  e.stopPropagation();
+  showTermModal(termBtn.dataset.term);
+});
+
 // Keyboard shortcuts during active exam
 window.addEventListener('keydown', (e) => {
+  if (hasOpenModal()) return;
   const s = state.session;
   if (state.route !== 'test' || !s || s.result) return;
   const tag = document.activeElement?.tagName;
@@ -453,11 +615,15 @@ window.addEventListener('keydown', (e) => {
   }
 });
 
-// Android back button bridge
+// Android hardware/gesture back button bridge
 window.__apruebappHandleBack = () => {
+  if (hasOpenModal()) {
+    closeActiveModal();
+    return true;
+  }
   if (state.route === 'test' && state.session) {
     if (state.session.result) examCallbacks.onExitConfirmed();
-    else examCallbacks.onExit();
+    else requestExitExam('inicio');
     return true;
   }
   if (state.route !== 'inicio') {
@@ -467,10 +633,21 @@ window.__apruebappHandleBack = () => {
   return false;
 };
 
+// Browser Back / Forward handling (fixes getting trapped inside an active exam)
 window.addEventListener('hashchange', () => {
-  const h = location.hash.replace('#', '');
-  if (h === 'inicio' || h === 'temario' || h === 'progreso' || h === 'ajustes') {
-    if (state.route === 'test' && state.session && !state.session.result) return;
+  if (ignoreNextHashChange) return;
+  const h = location.hash.replace('#', '') || 'inicio';
+  if (state.route === 'test' && state.session && !state.session.result && h !== 'test') {
+    // Keep URL on #test while user decides via confirmation modal
+    replaceHashQuietly('test');
+    requestExitExam(['inicio', 'temario', 'progreso', 'ajustes'].includes(h) ? h : 'inicio');
+    return;
+  }
+  if (['inicio', 'temario', 'progreso', 'ajustes'].includes(h)) {
+    if (state.route === 'test' && state.session?.result) {
+      stopTimer();
+      state.session = null;
+    }
     state.route = h;
     render();
   }
@@ -490,13 +667,16 @@ async function bootstrap() {
     state.route = initialHash;
   }
 
-  const [{ banks, manifest }, statsMap, examHistory, activeLicense, studyStreak] =
+  const [{ banks, manifest }, statsMap, examHistory, activeLicense, studyStreak, signs] =
     await Promise.all([
       initAndLoadBanks(),
       loadStatsMap(),
       loadExamHistory(),
       getMeta('active_license', 'B'),
       getMeta('study_streak', { count: 0, lastDay: null }),
+      fetch('./data/senales_espana_2025.json')
+        .then((r) => (r.ok ? r.json() : []))
+        .catch(() => []),
     ]);
 
   state.banks = banks;
@@ -505,8 +685,9 @@ async function bootstrap() {
   state.examHistory = examHistory;
   state.activeLicense = LICENSE_META[activeLicense] ? activeLicense : 'B';
   state.studyStreak = studyStreak;
+  state.signs = Array.isArray(signs) ? signs : [];
 
-  render();
+  render({ centerTabs: true });
 
   // Register Service Worker on web (skip inside Android WebView asset loader)
   const isAndroidAssetHost = location.hostname === 'appassets.androidplatform.net';

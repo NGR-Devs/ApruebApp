@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'apruebapp-v1.0.0';
+const CACHE_VERSION = 'apruebapp-v1.1.0';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -11,6 +11,7 @@ const CORE_ASSETS = [
   './data/questions_c.json',
   './data/questions_ce.json',
   './data/questions_cap.json',
+  './data/senales_espana_2025.json',
 ];
 
 self.addEventListener('install', (event) => {
@@ -44,8 +45,11 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for versioned JSON data so fresh bundled content arrives cleanly.
-  if (url.pathname.includes('/data/') && url.pathname.endsWith('.json')) {
+  // Network-first for HTML navigation and versioned JSON so updates load fresh asset hashes immediately.
+  if (
+    request.mode === 'navigate' ||
+    (url.pathname.includes('/data/') && url.pathname.endsWith('.json'))
+  ) {
     event.respondWith(
       fetch(request)
         .then((response) => {
@@ -55,12 +59,12 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => caches.match(request))
+        .catch(() => caches.match(request).then((m) => m || caches.match('./index.html')))
     );
     return;
   }
 
-  // Cache-first for app shell and hashed Vite assets.
+  // Cache-first for hashed Vite assets, icons, and traffic sign SVGs (cached on demand).
   event.respondWith(
     caches.match(request).then((cached) => {
       if (cached) return cached;
@@ -72,12 +76,7 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => {
-          if (request.mode === 'navigate') {
-            return caches.match('./index.html');
-          }
-          return Response.error();
-        });
+        .catch(() => Response.error());
     })
   );
 });

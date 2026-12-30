@@ -1,7 +1,13 @@
-import { LICENSE_META, LICENSE_ORDER } from '../core/config.js';
+import {
+  LEVEL_META,
+  LICENSE_META,
+  LICENSE_ORDER,
+  TOPICS_BY_LICENSE,
+  getRecommendedStep,
+} from '../core/config.js';
 import { getDueReviewQuestions } from '../core/spacedRepetition.js';
 import { calculateReadiness } from '../core/readiness.js';
-import { ICONS } from './icons.js';
+import { ICONS, iconFor } from './icons.js';
 import { escapeHtml } from './utils.js';
 
 export function renderHomeView(state, actions) {
@@ -14,14 +20,27 @@ export function renderHomeView(state, actions) {
     statsMap: state.statsMap,
     examHistory: state.examHistory,
   });
+  const recommended = getRecommendedStep({ readiness, licenseType: lic });
 
   const dueCount = getDueReviewQuestions(questions, state.statsMap).length;
   const trapCount = questions.filter((q) => q.is_trap).length;
   const updateCount = questions.filter((q) => q.is_update_2026).length;
+  const signsCount = (state.signs || []).length;
   const circumference = 2 * Math.PI * 40;
   const dashOffset = circumference * (1 - readiness.score / 100);
   const quickCount = state.quickCount || 10;
   const streakDays = state.studyStreak?.count || 0;
+
+  // Group topic definitions & live mastery stats by learning level (1 -> 4)
+  const topicMetaList = TOPICS_BY_LICENSE[lic] || [];
+  const statById = new Map(readiness.topicStats.map((t) => [t.id, t]));
+  const levelsMap = new Map();
+  for (const tm of topicMetaList) {
+    const lv = tm.level || 1;
+    if (!levelsMap.has(lv)) levelsMap.set(lv, []);
+    levelsMap.get(lv).push({ ...tm, stat: statById.get(tm.id) });
+  }
+  const orderedLevels = Array.from(levelsMap.keys()).sort((a, b) => a - b);
 
   const container = document.createElement('div');
   container.className = 'stack-lg';
@@ -32,7 +51,8 @@ export function renderHomeView(state, actions) {
         ${LICENSE_ORDER.map((id) => {
           const m = LICENSE_META[id];
           const active = id === lic;
-          return `<button type="button" role="tab" aria-selected="${active}" class="license-pill ${active ? 'active' : ''}" data-license="${id}">${escapeHtml(m.name)}</button>`;
+          const ic = id === 'B' ? ICONS.car : id === 'C' ? ICONS.truck : id === 'C+E' ? ICONS.trailer : ICONS.graduation;
+          return `<button type="button" role="tab" aria-selected="${active}" class="license-pill ${active ? 'active' : ''}" data-license="${id}">${ic}<span>${escapeHtml(m.name)}</span></button>`;
         }).join('')}
       </div>
     </div>
@@ -76,12 +96,35 @@ export function renderHomeView(state, actions) {
       </div>
     </section>
 
+    <section class="next-step-card" aria-label="Siguiente paso recomendado">
+      <div class="next-step-main">
+        <span class="next-step-icon">${ICONS.graduation}</span>
+        <div class="stack-sm" style="gap:2px;">
+          <span class="xs" style="font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:0.04em;">Siguiente paso · Nivel ${recommended.level}</span>
+          <strong>${escapeHtml(recommended.title)}</strong>
+          <span class="xs muted">${escapeHtml(recommended.reason)}</span>
+        </div>
+      </div>
+      <button type="button" class="btn btn-sm btn-primary" data-recommended>
+        <span>${escapeHtml(recommended.cta)}</span>${ICONS.arrowRight}
+      </button>
+    </section>
+
     <section class="stack-sm" aria-label="Modos de práctica">
       <div class="section-header">
         <h2>Modos de estudio</h2>
-        <span class="xs muted">Banco propio · v${escapeHtml(state.manifest?.schema_version || '2026.12.1')}</span>
+        <span class="xs muted">Banco propio · v${escapeHtml(state.manifest?.schema_version || '2026.12.2')}</span>
       </div>
       <div class="modes-grid">
+        <button type="button" class="mode-card" data-open-signs ${signsCount === 0 ? 'disabled' : ''}>
+          <div class="mode-head">
+            <span class="mode-icon">${ICONS.sign}</span>
+            <span class="count-tag accent">${signsCount} SVG</span>
+          </div>
+          <strong>Señales RD 465/2025</strong>
+          <span class="xs muted">Catálogo oficial y test visual</span>
+        </button>
+
         <button type="button" class="mode-card" data-start="review" ${dueCount === 0 ? 'disabled' : ''}>
           <div class="mode-head">
             <span class="mode-icon">${ICONS.repeat}</span>
@@ -106,15 +149,19 @@ export function renderHomeView(state, actions) {
             <span class="count-tag ${updateCount > 0 ? 'accent' : ''}">${updateCount} preg.</span>
           </div>
           <strong>Novedades 2026</strong>
-          <span class="xs muted">Baliza V-16, RD 518/2026 y Dir. UE 2025/2205</span>
+          <span class="xs muted">Baliza V-16, RD 518/2026 y UE 2025/2205</span>
         </button>
+      </div>
 
-        <div class="mode-card" style="cursor:default;">
-          <div class="mode-head">
-            <span class="mode-icon">${ICONS.bolt}</span>
-            <span class="count-tag">Libre</span>
+      <div class="card card-tight quick-row">
+        <div class="flex-row">
+          <span class="mode-icon">${ICONS.bulb}</span>
+          <div>
+            <strong class="small">Test rápido configurable</strong>
+            <div class="xs muted">Elige cuántas preguntas practicar al azar ahora.</div>
           </div>
-          <strong>Test configurable</strong>
+        </div>
+        <div class="flex-row">
           <div class="seg-group" role="group" aria-label="Número de preguntas">
             ${[10, 20, 30]
               .map(
@@ -123,37 +170,59 @@ export function renderHomeView(state, actions) {
               )
               .join('')}
           </div>
+          <button type="button" class="btn btn-sm" data-start="quick">Empezar</button>
         </div>
       </div>
     </section>
 
-    <section class="stack-sm" aria-label="Bloques temáticos">
+    <section class="stack-md" aria-label="Ruta por niveles de aprendizaje">
       <div class="section-header">
-        <h2>Bloques temáticos</h2>
-        <span class="xs muted">${readiness.topicStats.length} bloques · feedback inmediato</span>
+        <h2>Ruta de aprendizaje por niveles</h2>
+        <span class="xs muted">Ordenado de básico a avanzado · feedback inmediato</span>
       </div>
-      <div class="topic-list">
-        ${readiness.topicStats
-          .map((t) => {
-            const barClass =
-              t.attempts === 0 ? '' : t.accuracyPct >= 88 ? 'ok' : t.accuracyPct >= 70 ? 'warn' : 'danger';
-            return `<button type="button" class="topic-row" data-topic="${escapeHtml(t.id)}">
-              <div class="topic-row-top">
-                <span class="topic-title">${escapeHtml(t.label)}</span>
-                <span class="count-tag ${barClass} tabular">${t.attempts > 0 ? `${t.accuracyPct}%` : `${t.total} preg.`}</span>
+
+      ${orderedLevels
+        .map((lv) => {
+          const lm = LEVEL_META[lv] || { label: `Nivel ${lv}`, desc: '' };
+          const items = levelsMap.get(lv);
+          return `<div class="level-group stack-sm">
+            <div class="level-header">
+              <span class="level-badge">N${lv}</span>
+              <div>
+                <h3>${escapeHtml(lm.label)}</h3>
+                <p class="xs muted">${escapeHtml(lm.desc)}</p>
               </div>
-              <div class="progress-bar" aria-hidden="true">
-                <div class="progress-fill ${barClass}" style="width: ${t.attempts > 0 ? t.accuracyPct : 0}%"></div>
-              </div>
-              <span class="xs muted tabular">${t.answeredUnique} de ${t.total} vistas · ${t.attempts} intentos</span>
-            </button>`;
-          })
-          .join('')}
-      </div>
+            </div>
+            <div class="topic-list">
+              ${items
+                .map((tm) => {
+                  const t = tm.stat || { attempts: 0, accuracyPct: 0, answeredUnique: 0, total: 0 };
+                  const barClass =
+                    t.attempts === 0 ? '' : t.accuracyPct >= 88 ? 'ok' : t.accuracyPct >= 70 ? 'warn' : 'danger';
+                  return `<button type="button" class="topic-row" data-topic="${escapeHtml(tm.id)}">
+                    <div class="topic-row-top">
+                      <span class="flex-row" style="gap:9px;min-width:0;">
+                        <span class="mode-icon">${iconFor(tm.icon)}</span>
+                        <span class="topic-title">${escapeHtml(tm.label)}</span>
+                      </span>
+                      <span class="count-tag ${barClass} tabular">${t.attempts > 0 ? `${t.accuracyPct}%` : `${t.total} preg.`}</span>
+                    </div>
+                    <p class="xs muted">${escapeHtml(tm.shortDesc || '')}</p>
+                    <div class="progress-bar" aria-hidden="true">
+                      <div class="progress-fill ${barClass}" style="width: ${t.attempts > 0 ? t.accuracyPct : 0}%"></div>
+                    </div>
+                    <span class="xs muted tabular">${t.answeredUnique} de ${t.total} vistas · ${t.attempts} intentos</span>
+                  </button>`;
+                })
+                .join('')}
+            </div>
+          </div>`;
+        })
+        .join('')}
     </section>
 
     <p class="legal-mini">
-      Proyecto independiente de estudio con banco propio basado en normativa vigente (RDL 6/2015, RD 1428/2003, RD 518/2026, RD 818/2009 y Reg. CE 561/2006). Sin afiliación con la Dirección General de Tráfico (DGT).
+      Proyecto independiente de estudio con banco propio basado en normativa vigente (RDL 6/2015, RD 1428/2003, RD 465/2025, RD 518/2026, RD 818/2009 y Reg. CE 561/2006). Sin afiliación con la Dirección General de Tráfico (DGT).
     </p>
   `;
 
@@ -162,11 +231,20 @@ export function renderHomeView(state, actions) {
   });
 
   container.querySelectorAll('[data-quick]').forEach((btn) => {
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const n = Number(btn.dataset.quick);
-      actions.setQuickCount(n);
-    });
+    btn.addEventListener('click', () => actions.setQuickCount(Number(btn.dataset.quick)));
+  });
+
+  container.querySelector('[data-open-signs]')?.addEventListener('click', () => {
+    actions.setGuideTab('senales');
+    actions.navigate('temario');
+  });
+
+  container.querySelector('[data-recommended]')?.addEventListener('click', () => {
+    if (recommended.type === 'topic') {
+      actions.startExam({ licenseType: lic, mode: 'topic', topic: recommended.topicId });
+    } else {
+      actions.startExam({ licenseType: lic, mode: 'official' });
+    }
   });
 
   container.querySelectorAll('[data-start]').forEach((btn) => {

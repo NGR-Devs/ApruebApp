@@ -44,6 +44,18 @@ const VALID_TOPICS = {
   ]),
 };
 
+const VALID_SIGN_CATS = new Set([
+  'peligro',
+  'prioridad',
+  'prohibicion',
+  'restriccion',
+  'obligacion',
+  'fin_prohibicion',
+  'indicacion',
+  'paneles',
+  'obras',
+]);
+
 const dataDir = path.resolve(process.cwd(), 'public', 'data');
 const manifestPath = path.join(dataDir, 'manifest.json');
 const errors = [];
@@ -142,10 +154,47 @@ for (const spec of EXPECTED_SPECS) {
   }
 }
 
+// Validate RD 465/2025 Spanish traffic signs catalog
+const signsPath = path.join(dataDir, 'senales_espana_2025.json');
+let signCount = 0;
+if (!fs.existsSync(signsPath)) {
+  errors.push('Missing senales_espana_2025.json');
+} else {
+  const raw = fs.readFileSync(signsPath);
+  const sha = crypto.createHash('sha256').update(raw).digest('hex');
+  if (!manifest.signs || manifest.signs.sha256 !== sha) {
+    errors.push('senales_espana_2025.json SHA-256 mismatch with manifest.json');
+  }
+  const signs = JSON.parse(raw.toString('utf8'));
+  if (!Array.isArray(signs) || signs.length < 100) {
+    errors.push(`senales_espana_2025.json has ${signs?.length || 0} signs, expected >= 100`);
+  } else {
+    signCount = signs.length;
+    const seenCodes = new Set();
+    let new2025 = 0;
+    for (const s of signs) {
+      if (!s.codigo || seenCodes.has(s.codigo)) errors.push(`Duplicate/invalid sign code: ${s.codigo}`);
+      seenCodes.add(s.codigo);
+      if (!VALID_SIGN_CATS.has(s.categoria)) errors.push(`Sign ${s.codigo}: invalid category ${s.categoria}`);
+      if (!s.nombre || !s.descripcion) errors.push(`Sign ${s.codigo}: missing nombre/descripcion`);
+      if (typeof s.es_nueva_2025 !== 'boolean') errors.push(`Sign ${s.codigo}: es_nueva_2025 must be boolean`);
+      if (s.es_nueva_2025) new2025 += 1;
+      const svgFile = path.join(dataDir, s.imagen || '');
+      if (!fs.existsSync(svgFile)) {
+        errors.push(`Sign ${s.codigo}: missing SVG file ${s.imagen}`);
+      } else {
+        const svgContent = fs.readFileSync(svgFile, 'utf8');
+        if (/<script\b/i.test(svgContent)) errors.push(`Sign ${s.codigo}: unsafe <script> inside SVG`);
+      }
+    }
+    if (new2025 < 15) errors.push(`Expected >= 15 RD 465/2025 signs, got ${new2025}`);
+  }
+}
+
 if (errors.length > 0) {
   console.error(`Validation failed with ${errors.length} error(s):`);
   for (const err of errors) console.error('  -', err);
   process.exit(1);
 }
 
-console.log(`All question banks validated successfully (${seenIds.size} unique questions).`);
+console.log(`All question banks (${seenIds.size}) and traffic signs (${signCount}) validated successfully.`);

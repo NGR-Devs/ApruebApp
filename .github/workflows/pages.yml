@@ -1,18 +1,6 @@
 name: Deploy GitHub Pages
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'index.html'
-      - 'vite.config.js'
-      - 'package.json'
-      - 'package-lock.json'
-      - 'src/**'
-      - 'public/**'
-      - 'scripts/**'
-      - 'tests/**'
-      - '.github/workflows/pages.yml'
   workflow_dispatch:
 
 permissions:

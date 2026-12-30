@@ -1,0 +1,31 @@
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { describe, expect, it } from 'vitest';
+
+const DATA_DIR = path.resolve(process.cwd(), 'public', 'data');
+const manifest = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'manifest.json'), 'utf8'));
+
+describe('RD 465/2025 Spanish traffic signs catalog', () => {
+  it('matches manifest SHA-256 and contains >= 100 signs with RD 465/2025 entries', () => {
+    const raw = fs.readFileSync(path.join(DATA_DIR, 'senales_espana_2025.json'));
+    const sha = crypto.createHash('sha256').update(raw).digest('hex');
+    expect(manifest.signs.sha256).toBe(sha);
+
+    const signs = JSON.parse(raw.toString('utf8'));
+    expect(Array.isArray(signs)).toBe(true);
+    expect(signs.length).toBeGreaterThanOrEqual(100);
+    expect(manifest.signs.count).toBe(signs.length);
+
+    const seen = new Set();
+    let new2025 = 0;
+    for (const s of signs) {
+      expect(seen.has(s.codigo)).toBe(false);
+      seen.add(s.codigo);
+      expect(s.imagen).toMatch(/^svg\/.+\.svg$/);
+      expect(fs.existsSync(path.join(DATA_DIR, s.imagen))).toBe(true);
+      if (s.es_nueva_2025) new2025 += 1;
+    }
+    expect(new2025).toBeGreaterThanOrEqual(15);
+  });
+});

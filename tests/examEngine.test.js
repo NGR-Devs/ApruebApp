@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { generateExam, gradeExam } from '../src/core/examEngine.js';
+import { generateExam, generateSignsQuiz, gradeExam } from '../src/core/examEngine.js';
 
 const DATA_DIR = path.resolve(process.cwd(), 'public', 'data');
 const loadBank = (file) => JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), 'utf8'));
@@ -71,5 +71,19 @@ describe('examEngine', () => {
     expect(res.unanswered).toBe(20);
     expect(res.passed).toBe(true);
     expect(res.passedSafeMargin).toBe(false);
+  });
+
+  it('generates visual traffic signs quiz with 3 options and SVG image paths', () => {
+    const signs = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'senales_espana_2025.json'), 'utf8'));
+    const quiz = generateSignsQuiz({ signs, count: 10, rng: seededRng(9) });
+    expect(quiz.questions.length).toBe(10);
+    expect(quiz.mode).toBe('signs');
+    expect(quiz.blind).toBe(false);
+    expect(quiz.skipGlobalStats).toBe(true);
+    for (const q of quiz.questions) {
+      expect(q.options.length).toBe(3);
+      expect(q.sign_svg).toMatch(/^svg\/.+\.svg$/);
+      expect(q.options.some((o) => o.key === q.correct_key)).toBe(true);
+    }
   });
 });

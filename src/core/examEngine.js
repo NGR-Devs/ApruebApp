@@ -336,3 +336,108 @@ export function gradeExam({ exam, answers, elapsedSeconds = 0 }) {
     finishedAt: new Date().toISOString(),
   };
 }
+
+const CATEGORY_HINTS = {
+  peligro: 'Triángulo rojo = peligro próximo (precaución y moderar velocidad).',
+  prioridad: 'Forma única (octógono/triángulo invertido) = regla de prioridad.',
+  prohibicion: 'Círculo con borde rojo = prohibición de entrada, maniobra o acción.',
+  restriccion: 'Círculo rojo con cifra/flecha = restricción de paso (peso, ancho, alto, largo).',
+  obligacion: 'Círculo azul = obligación de sentido, usuario o equipamiento.',
+  fin_prohibicion: 'Círculo blanco tachado en negro = fin de prohibición o restricción.',
+  indicacion: 'Cuadrado/rectángulo azul o blanco = información e indicación útil.',
+  paneles: 'Panel complementario = precisa distancia, extensión o tipo de usuario.',
+  obras: 'Fondo amarillo = señalización provisional de obras (prevalece sobre la fija).',
+};
+
+/**
+ * Generates a visual traffic signs quiz from the RD 465/2025 catalog.
+ */
+export function generateSignsQuiz({
+  signs = [],
+  category = 'all',
+  only2025 = false,
+  count = 15,
+  rng = Math.random,
+  now = new Date(),
+}) {
+  let pool = signs.slice();
+  if (category && category !== 'all') pool = pool.filter((s) => s.categoria === category);
+  if (only2025) pool = pool.filter((s) => s.es_nueva_2025);
+
+  const selected = shuffle(pool, rng).slice(0, Math.min(count, pool.length));
+  const questions = selected.map((sign) => {
+    const sameCat = signs.filter(
+      (s) => s.categoria === sign.categoria && s.codigo !== sign.codigo && s.nombre !== sign.nombre
+    );
+    const otherCat = signs.filter((s) => s.categoria !== sign.categoria && s.nombre !== sign.nombre);
+    const distractors = [];
+    const usedNames = new Set([sign.nombre.toLowerCase()]);
+
+    for (const cand of [...shuffle(sameCat, rng), ...shuffle(otherCat, rng)]) {
+      if (distractors.length >= 2) break;
+      const key = cand.nombre.toLowerCase();
+      if (usedNames.has(key)) continue;
+      usedNames.add(key);
+      distractors.push(cand);
+    }
+
+    const rawOpts = shuffle(
+      [
+        { text: sign.nombre, correct: true },
+        ...distractors.map((d) => ({ text: d.nombre, correct: false })),
+      ],
+      rng
+    );
+    const keys = ['A', 'B', 'C'];
+    let correctKey = 'A';
+    const options = rawOpts.map((o, i) => {
+      if (o.correct) correctKey = keys[i];
+      return { key: keys[i], text: o.text };
+    });
+
+    return {
+      id: `SIGN-${sign.codigo}`,
+      license_type: 'B',
+      topic: 'senales_visuales',
+      is_trap: false,
+      is_update_2026: Boolean(sign.es_nueva_2025),
+      sign_code: sign.codigo,
+      sign_svg: sign.imagen,
+      law_ref: sign.es_nueva_2025
+        ? 'RD 465/2025 (BOE-A-2025-12199) · Catálogo vigente'
+        : 'RGCir (RD 1428/2003) · Catálogo de señales',
+      question_text: `¿Qué indica esta señal de tráfico?`,
+      options,
+      correct_key: correctKey,
+      explanation: `${sign.codigo} — ${sign.nombre}. ${sign.descripcion}`,
+      mnemonic_trick: CATEGORY_HINTS[sign.categoria] || 'Observa forma y color antes de leer el pictograma.',
+    };
+  });
+
+  const label =
+    only2025
+      ? 'Test visual: Señales nuevas 2025'
+      : category && category !== 'all'
+        ? `Test visual: ${category}`
+        : 'Test visual de señales (RD 465/2025)';
+
+  return {
+    id: `SIGNS-${category}-${now.getTime()}`,
+    licenseType: 'B',
+    mode: 'signs',
+    topic: 'senales_visuales',
+    title: label,
+    blind: false,
+    skipGlobalStats: true,
+    durationSeconds: 0,
+    createdAt: now.toISOString(),
+    officialRule: {
+      scoringType: 'errors',
+      maxErrors: Math.max(1, Math.floor(questions.length * 0.15)),
+      safeMaxErrors: Math.max(0, Math.floor(questions.length * 0.1)),
+      penalty: 0,
+    },
+    questions,
+  };
+}
+

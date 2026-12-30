@@ -12,12 +12,15 @@ import android.view.Window;
 import android.view.WindowInsets;
 import android.view.WindowInsetsController;
 import android.webkit.JavascriptInterface;
+import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
+import android.window.OnBackInvokedCallback;
+import android.window.OnBackInvokedDispatcher;
 import androidx.webkit.WebViewAssetLoader;
 
 public class MainActivity extends Activity {
@@ -26,6 +29,7 @@ public class MainActivity extends Activity {
     private static final String START_URL = "https://" + ASSET_HOST + "/assets/www/index.html";
 
     private WebView webView;
+    private OnBackInvokedCallback backCallback;
 
     @SuppressLint("SetJavaScriptEnabled")
     @Override
@@ -72,6 +76,7 @@ public class MainActivity extends Activity {
         settings.setCacheMode(WebSettings.LOAD_DEFAULT);
 
         webView.addJavascriptInterface(new ThemeBridge(root), "ApruebAppAndroid");
+        webView.setWebChromeClient(new WebChromeClient());
 
         webView.setWebViewClient(new WebViewClient() {
             @Override
@@ -94,11 +99,34 @@ public class MainActivity extends Activity {
             }
         });
 
+        // Android 13+ (API 33+) predictive back gesture support
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            backCallback = this::dispatchBackToWeb;
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
+                    OnBackInvokedDispatcher.PRIORITY_DEFAULT,
+                    backCallback
+            );
+        }
+
         if (savedInstanceState != null) {
             webView.restoreState(savedInstanceState);
         } else {
             webView.loadUrl(START_URL);
         }
+    }
+
+    private void dispatchBackToWeb() {
+        if (webView == null) {
+            finish();
+            return;
+        }
+        webView.evaluateJavascript(
+                "(function(){return window.__apruebappHandleBack ? window.__apruebappHandleBack() : false;})()",
+                value -> {
+                    if (!"true".equals(value)) {
+                        runOnUiThread(this::finish);
+                    }
+                });
     }
 
     @Override
@@ -110,7 +138,12 @@ public class MainActivity extends Activity {
     }
 
     @Override
+    @SuppressWarnings("deprecation")
     public void onBackPressed() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            dispatchBackToWeb();
+            return;
+        }
         if (webView == null) {
             super.onBackPressed();
             return;
@@ -126,6 +159,10 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && backCallback != null) {
+            getOnBackInvokedDispatcher().unregisterOnBackInvokedCallback(backCallback);
+            backCallback = null;
+        }
         if (webView != null) {
             webView.destroy();
             webView = null;

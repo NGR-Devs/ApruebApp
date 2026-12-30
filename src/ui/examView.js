@@ -1,4 +1,5 @@
 import { getTopicLabel } from '../core/config.js';
+import { enrichGlossaryTerms } from '../data/glossary.js';
 import { SIGNS_SVG } from '../data/signsSvg.js';
 import { ICONS } from './icons.js';
 import { escapeHtml, formatTimer } from './utils.js';
@@ -20,6 +21,7 @@ export function renderExamView(session, callbacks) {
   const showInstantFeedback = !exam.blind && isAnswered;
   const isFlagged = Boolean(flagged[q.id]);
   const sign = q.sign_id ? SIGNS_SVG[q.sign_id] : null;
+  const signSvgPath = q.sign_svg ? `./data/${q.sign_svg}` : null;
   const answeredCount = Object.keys(answers).length;
   const urgent = exam.durationSeconds > 0 && remainingSeconds <= 180;
 
@@ -52,19 +54,23 @@ export function renderExamView(session, callbacks) {
     <article class="card question-card" aria-labelledby="q-stem">
       <div class="question-tags">
         <span class="count-tag">${escapeHtml(getTopicLabel(exam.licenseType, q.topic))}</span>
-        ${q.is_update_2026 ? '<span class="count-tag accent">Novedad 2026</span>' : ''}
+        ${q.is_update_2026 ? `<span class="count-tag accent">${q.sign_svg ? 'RD 465/2025' : 'Novedad 2026'}</span>` : ''}
         ${!exam.blind && q.is_trap ? '<span class="count-tag warn">Pregunta trampa</span>' : ''}
       </div>
 
-      <h2 id="q-stem" class="question-text">${escapeHtml(q.question_text)}</h2>
+      <h2 id="q-stem" class="question-text">${enrichGlossaryTerms(q.question_text)}</h2>
 
       ${
-        sign
+        signSvgPath
           ? `<figure class="sign-box" style="margin:0;">
-              ${sign.svg}
-              <figcaption class="xs muted" style="text-align:center;">${escapeHtml(sign.title)} — ${escapeHtml(sign.caption)}</figcaption>
+              <img src="${escapeHtml(signSvgPath)}" alt="Señal de tráfico a identificar" class="sign-img" />
             </figure>`
-          : ''
+          : sign
+            ? `<figure class="sign-box" style="margin:0;">
+                ${sign.svg}
+                <figcaption class="xs muted" style="text-align:center;">${escapeHtml(sign.title)} — ${escapeHtml(sign.caption)}</figcaption>
+              </figure>`
+            : ''
       }
 
       <div class="options-list" role="radiogroup" aria-label="Opciones de respuesta">
@@ -91,9 +97,9 @@ export function renderExamView(session, callbacks) {
         showInstantFeedback
           ? `<div class="feedback-panel ${isCorrect ? 'ok' : 'wrong'}" role="status" aria-live="polite">
               <div class="feedback-title">${isCorrect ? 'Correcto' : `Incorrecto · La respuesta correcta es ${escapeHtml(q.correct_key)}`}</div>
-              <p class="small">${escapeHtml(q.explanation)}</p>
-              <div class="trick-note"><strong>Regla para recordar:</strong> ${escapeHtml(q.mnemonic_trick)}</div>
-              <div class="xs muted">Base legal: ${escapeHtml(q.law_ref)}</div>
+              <p class="small">${enrichGlossaryTerms(q.explanation)}</p>
+              <div class="trick-note"><strong>Regla para recordar:</strong> ${enrichGlossaryTerms(q.mnemonic_trick)}</div>
+              <div class="xs muted">Base legal: ${enrichGlossaryTerms(q.law_ref)}</div>
             </div>`
           : ''
       }
@@ -237,22 +243,25 @@ function renderResultView(container, session, callbacks) {
                 const d = detailById[q.id];
                 const userAns = answers[q.id];
                 const sign = q.sign_id ? SIGNS_SVG[q.sign_id] : null;
+                const signSvgPath = q.sign_svg ? `./data/${q.sign_svg}` : null;
                 return `<article class="card stack-sm">
                   <div class="flex-between">
                     <span class="xs muted">${escapeHtml(getTopicLabel(exam.licenseType, q.topic))}</span>
                     <span class="count-tag ${d.isCorrect ? 'ok' : 'danger'}">${d.isCorrect ? 'Acertada' : d.isAnswered ? 'Fallada' : 'En blanco'}</span>
                   </div>
                   <h3 style="font-size:1rem;">${escapeHtml(q.question_text)}</h3>
-                  ${sign ? `<div class="sign-box">${sign.svg}</div>` : ''}
+                  ${
+                    signSvgPath
+                      ? `<div class="sign-box"><img src="${escapeHtml(signSvgPath)}" alt="Señal ${escapeHtml(q.sign_code || '')}" class="sign-img" /></div>`
+                      : sign
+                        ? `<div class="sign-box">${sign.svg}</div>`
+                        : ''
+                  }
                   <div class="small">
-                    ${
-                      userAns
-                        ? `Tu respuesta: <strong>${escapeHtml(userAns)}</strong> · `
-                        : 'Sin responder · '
-                    }Correcta: <strong>${escapeHtml(q.correct_key)} — ${escapeHtml(q.options.find((o) => o.key === q.correct_key)?.text || '')}</strong>
+                    ${userAns ? `Tu respuesta: <strong>${escapeHtml(userAns)}</strong> · ` : 'Sin responder · '}Correcta: <strong>${escapeHtml(q.correct_key)} — ${escapeHtml(q.options.find((o) => o.key === q.correct_key)?.text || '')}</strong>
                   </div>
-                  <p class="small muted">${escapeHtml(q.explanation)}</p>
-                  <div class="xs"><strong>Regla:</strong> ${escapeHtml(q.mnemonic_trick)} · <span class="muted">${escapeHtml(q.law_ref)}</span></div>
+                  <p class="small muted">${enrichGlossaryTerms(q.explanation)}</p>
+                  <div class="xs"><strong>Regla:</strong> ${enrichGlossaryTerms(q.mnemonic_trick)} · <span class="muted">${enrichGlossaryTerms(q.law_ref)}</span></div>
                 </article>`;
               })
               .join('')

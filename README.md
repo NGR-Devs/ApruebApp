@@ -1,13 +1,13 @@
 # ApruebApp
 
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-0F6E6E.svg)](LICENSE)
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-1.0.0-0F6E6E.svg)](https://github.com/NGR-Devs/ApruebApp/releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-1.1.0-0F6E6E.svg)](https://github.com/NGR-Devs/ApruebApp/raw/main/downloads/ApruebApp.apk)
 [![Plataformas](https://img.shields.io/badge/plataformas-Web%20PWA%20%7C%20Android%20APK-2BB5B0.svg)](https://ngr-devs.github.io/ApruebApp/)
-[![Banco de preguntas](https://img.shields.io/badge/preguntas-311%20(v2026.12.1)-1B6E42.svg)](public/data/manifest.json)
+[![Contenido](https://img.shields.io/badge/contenido-311%20preguntas%20%2B%20se%C3%B1ales%20RD%20465%2F2025-1B6E42.svg)](public/data/manifest.json)
 
-**ApruebApp** es una aplicación web (PWA) y Android (APK) diseñada para estudiar y practicar el teórico del carnet de conducir en España: permisos **B** (prioritario), **C**, **C+E** y **CAP Mercancías**. Incluye modo estudio por bloques, simulacros con las mismas reglas que el examen oficial, repaso de fallos con repetición espaciada, explicación razonada con referencia legal, señales en SVG, simulador de tacógrafo UE y tres temas visuales (**Claro**, **Oscuro** y **Noche** sin luz azul).
+**ApruebApp** es una aplicación web (PWA) y Android (APK) diseñada para estudiar y practicar el teórico del carnet de conducir en España: permisos **B** (prioritario), **C**, **C+E** y **CAP Mercancías**. Incluye ruta ordenada por **niveles de aprendizaje (1 → 4)**, **glosario interactivo de acrónimos**, **catálogo oficial de señales de tráfico en SVG (RD 465/2025)** con test visual, simulacros con las reglas exactas del examen oficial, repaso de fallos con repetición espaciada, simulador de tacógrafo UE y tres temas visuales (**Claro**, **Oscuro** y **Noche** sin luz azul).
 
-Funciona **offline-first** (el banco de preguntas y el progreso se guardan en local) y se actualiza mediante **GitHub Releases** con verificación **SHA-256**, de modo que las preguntas y la normativa se renuevan sin reinstalar la app ni borrar tu progreso. El contenido se centra exclusivamente en lo útil para aprobar el teórico (sin directorios de autoescuelas ni tablas de tasas administrativas).
+Funciona **offline-first** (el banco de preguntas, las señales y el progreso se guardan en local) y se actualiza mediante **GitHub Releases** con verificación **SHA-256**, sin reinstalar la app ni borrar tu progreso. El contenido se centra exclusivamente en lo útil para aprobar el teórico (sin directorios de autoescuelas ni tablas de tasas administrativas).
 
 > **Objetivo:** que aprobar el teórico sea cuestión de práctica diaria, no de suerte.
 
@@ -15,23 +15,25 @@ Funciona **offline-first** (el banco de preguntas y el progreso se guardan en lo
 
 ## ✨ Funcionalidades
 
-- **Permisos cubiertos en v1:** B (126 preguntas en 9 bloques), C (45), C+E (40) y CAP Mercancías (100: 75 comunes + 25 específicas).
+- **Permisos cubiertos en v1:** B (126 preguntas en 9 bloques ordenados en Niveles 1–4), C (45), C+E (40) y CAP Mercancías (100: 75 comunes + 25 específicas).
+- **Ruta guiada por niveles + «Siguiente paso»:** empieza por fundamentos (documentación, ITV, ZBE, glosario y señales) y sube hasta circulación diaria, maniobras/seguridad/puntos y reforma 2026.
+- **Catálogo oficial de señales (RD 465/2025):** SVG en Dominio Público (Wikipedia ES / Wikimedia Commons) con guía de formas y colores, buscador por código o palabra, filtro «Solo RD 465/2025», vista ampliada y **test visual de señales**.
+- **Glosario interactivo de acrónimos:** más de 55 términos explicados desde cero (`MMA`, `VMP`, `RGCir`, `RD 465/2025`, `Permiso por puntos`, `SOA`, `FIVA`, `ADAS`, `ABS`, `ADR`, `CMR`, etc.) pulsables directamente desde temario y explicaciones.
 - **Simulacros oficiales exactos:**
   - **B:** 30 preguntas · 3 opciones · 30 min · máx. 3 fallos (sin penalización).
   - **C / C+E:** 20 preguntas · 3 opciones · 20 min · máx. 2 fallos (sin penalización).
   - **CAP Mercancías:** 100 preguntas (75+25) · 4 opciones · 120 min · +1 / −0,5 / 0 en blanco · mín. 50 pts (más modo exprés de 25 preguntas).
 - **Índice de preparación (0–100%):** 4 criterios bloqueantes (cobertura ≥ 95%, racha de 10 simulacros oficiales con margen de seguridad, dominio de trampas y novedades 2026 ≥ 95%, y cero bloques < 88%).
-- **Señales y diagramas SVG offline:** V-16, R-108, R-120 (ZBE), R-201, peligro + velocidad, amarillo intermitente + STOP, S-430/440/450, V-20, V-6, ADR y pasillo de emergencia.
-- **Temario de repaso rápido:** novedades 2026 verificadas, matriz de velocidades, tabla completa del permiso por puntos, ITV/seguro/ZBE/permiso móvil UE, guía ADAS (aviso vs. intervención), 13 trucos mnemotécnicos originales, fichas C/C+E/CAP (incluida renovación de 35 h/5 años) y **Simulador interactivo de Tacógrafo UE** (`Reg. (CE) 561/2006`).
-- **3 temas visuales WCAG 2.2 AA:** **Claro** (papel cálido), **Oscuro** (pizarra neutra con teal, sin violetas) y **Noche** (carbón sepia con ámbar para reducir luz azul) + opción de texto grande y atajos de teclado (`1`–`4`, `←`/`→`, `F`, `Enter`).
-- **Backup local JSON:** exporta e importa tu progreso entre la web y el móvil.
+- **Temario de repaso rápido (tabs 1 → 10):** bases y glosario, señales 2025, ITV/ZBE/digital, velocidades (compacta sin scroll lateral en móvil), permiso por puntos explicado desde cero, ADAS, novedades 2026, 13 trucos originales, fichas C/C+E/CAP (incluida renovación 35 h/5 años) y **Simulador interactivo de Tacógrafo UE** (`Reg. (CE) 561/2006`).
+- **3 temas visuales WCAG 2.2 AA:** **Claro** (papel cálido), **Oscuro** (pizarra neutra con teal, sin violetas) y **Noche** (carbón sepia con ámbar para reducir luz azul) + texto grande, modales de confirmación accesibles al salir de un test y atajos de teclado (`1`–`4`, `←`/`→`, `F`, `Enter`).
+- **Iconografía ligera 100% SVG propia (MIT):** sin fuentes externas pesadas ni licencias comerciales.
 
 ---
 
 ## 📱 Plataformas (Web + APK)
 
-- **Web / PWA (GitHub Pages):** accesible desde cualquier navegador moderno, instalable en móvil/escritorio y funcional sin conexión gracias al Service Worker.
-- **Android (APK ultraligera):** wrapper nativo mínimo (`Activity` + `WebViewAssetLoader` + `androidx.webkit`) con R8 activado, ajuste *edge-to-edge* (`WindowInsets`), barra de estado sincronizada con el tema elegido y navegación con el botón físico Atrás. Sin permisos invasivos (solo `INTERNET` y `ACCESS_NETWORK_STATE`).
+- **Web / PWA (GitHub Pages):** accesible en `https://ngr-devs.github.io/ApruebApp/`, instalable y funcional offline gracias al Service Worker.
+- **Android (APK ultraligera):** wrapper nativo mínimo (`Activity` + `WebViewAssetLoader` + `androidx.webkit`) con R8, ajuste *edge-to-edge* (`WindowInsets`), barra de estado sincronizada con el tema y soporte de gesto Atrás en Android 13+ (`OnBackInvokedCallback`). Descarga directa: [ApruebApp.apk](https://github.com/NGR-Devs/ApruebApp/raw/main/downloads/ApruebApp.apk).
 
 ---
 

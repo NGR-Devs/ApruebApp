@@ -1,4 +1,4 @@
-import { APP_VERSION, GITHUB_REPO, GITHUB_RELEASES_URL } from '../core/config.js';
+import { APP_VERSION, DIRECT_APK_URL, GITHUB_REPO, GITHUB_RELEASES_URL } from '../core/config.js';
 import { LEGAL_SOURCES } from '../data/studyGuides.js';
 import { getFontScale, getTheme } from './theme.js';
 import { escapeHtml } from './utils.js';
@@ -55,9 +55,9 @@ export function renderSettingsView(state, actions) {
       <h2>Actualizaciones del banco (GitHub Releases)</h2>
       <div class="setting-row">
         <div>
-          <strong>Versión del banco local: v${escapeHtml(manifest.schema_version || '2026.12.1')}</strong>
+          <strong>Versión del banco local: v${escapeHtml(manifest.schema_version || '2026.12.2')}</strong>
           <div class="xs muted">
-            ${escapeHtml(String(manifest.total_questions || 311))} preguntas totales · App v${APP_VERSION} · Repositorio: ${GITHUB_REPO}
+            ${escapeHtml(String(manifest.total_questions || 311))} preguntas · ${escapeHtml(String((state.signs || []).length))} señales RD 465/2025 · App v${APP_VERSION} · ${GITHUB_REPO}
           </div>
           ${state.syncStatusText ? `<div class="xs" style="margin-top:6px;color:var(--accent);font-weight:600;">${escapeHtml(state.syncStatusText)}</div>` : ''}
         </div>
@@ -91,11 +91,12 @@ export function renderSettingsView(state, actions) {
           ? `<div class="setting-row">
               <div>
                 <strong>Instalar app (PWA o Android APK)</strong>
-                <div class="xs muted">Accede offline desde la pantalla de inicio o descarga la APK desde GitHub Releases.</div>
+                <div class="xs muted">Accede offline desde la pantalla de inicio o descarga la APK directamente desde GitHub.</div>
               </div>
               <div class="flex-row">
                 ${state.installPromptEvent ? `<button type="button" class="btn btn-sm btn-primary" data-action="install-pwa">Instalar PWA</button>` : ''}
-                <a class="btn btn-sm" href="${GITHUB_RELEASES_URL}" target="_blank" rel="noopener noreferrer">Descargar APK</a>
+                <a class="btn btn-sm btn-primary" href="${DIRECT_APK_URL}" target="_blank" rel="noopener noreferrer">Descargar APK</a>
+                <a class="btn btn-sm" href="${GITHUB_RELEASES_URL}" target="_blank" rel="noopener noreferrer">Releases</a>
               </div>
             </div>`
           : `<div class="setting-row">
