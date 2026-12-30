@@ -7,7 +7,7 @@
 
 **ApruebApp** es una aplicación web (PWA) y Android (APK) diseñada para estudiar y practicar el teórico del carnet de conducir en España: permisos **B** (prioritario), **C**, **C+E** y **CAP Mercancías**. Incluye ruta ordenada por **niveles de aprendizaje (1 → 4)**, **glosario interactivo de acrónimos**, **catálogo oficial de señales de tráfico en SVG (RD 465/2025)** con test visual, simulacros con las reglas exactas del examen oficial, repaso de fallos con repetición espaciada, simulador de tacógrafo UE y tres temas visuales (**Claro**, **Oscuro** y **Noche** sin luz azul).
 
-Funciona **offline-first** (el banco de preguntas, las señales y el progreso se guardan en local) y se actualiza mediante **GitHub Releases** con verificación **SHA-256**, sin reinstalar la app ni borrar tu progreso. El contenido se centra exclusivamente en lo útil para aprobar el teórico (sin directorios de autoescuelas ni tablas de tasas administrativas).
+Funciona **offline-first** (el banco de preguntas, las señales y el progreso se guardan en local) y se actualiza mediante **GitHub Releases** con verificación **SHA-256**, sin reinstalar la app ni borrar tu progreso. El contenido se centra exclusivamente en lo útil para aprobar el teórico.
 
 > **Objetivo:** que aprobar el teórico sea cuestión de práctica diaria, no de suerte.
 
