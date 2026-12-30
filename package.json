@@ -1,0 +1,27 @@
+{
+  "name": "apruebapp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aplicación web PWA y Android offline-first para preparar el teórico de conducir en España (B, C, C+E y CAP).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NGR-Devs/ApruebApp.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "generate:icons": "node scripts/generate-icons.mjs",
+    "build:manifest": "node scripts/build-content-manifest.mjs",
+    "validate:data": "node scripts/validate-questions.mjs",
+    "sync:android": "node scripts/sync-android-assets.mjs"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0",
+    "vitest": "^3.0.7"
+  }
+}

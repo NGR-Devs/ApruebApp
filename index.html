@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>ApruebApp — Teórico de conducir en España (B, C, C+E y CAP)</title>
+    <meta
+      name="description"
+      content="Estudia y practica el examen teórico del carnet de conducir en España: permisos B, C, C+E y CAP. Simulacros oficiales, repaso de fallos, novedades 2026 y modo offline."
+    />
+    <meta name="theme-color" content="#F7F6F2" id="meta-theme-color" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('apruebapp_theme');
+          if (!t) {
+            t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          if (t !== 'light' && t !== 'dark' && t !== 'night') t = 'light';
+          document.documentElement.setAttribute('data-theme', t);
+          var colors = { light: '#F7F6F2', dark: '#0E141B', night: '#0C0A08' };
+          var m = document.getElementById('meta-theme-color');
+          if (m) m.setAttribute('content', colors[t]);
+          var fs = localStorage.getItem('apruebapp_font_scale');
+          if (fs === 'large') document.documentElement.setAttribute('data-font-scale', 'large');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    <div id="app" class="app-shell">
+      <div class="boot-fallback" role="status">Cargando ApruebApp…</div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,2 +1,143 @@
 # ApruebApp
-App web y Android para estudiar y practicar el examen teórico del carnet de conducir en España. Simulacros cronometrados, banco de preguntas, trucos anti-trampa y seguimiento de progreso. Online y offline
+
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-0F6E6E.svg)](LICENSE)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-1.0.0-0F6E6E.svg)](https://github.com/NGR-Devs/ApruebApp/releases)
+[![Plataformas](https://img.shields.io/badge/plataformas-Web%20PWA%20%7C%20Android%20APK-2BB5B0.svg)](https://ngr-devs.github.io/ApruebApp/)
+[![Banco de preguntas](https://img.shields.io/badge/preguntas-311%20(v2026.12.1)-1B6E42.svg)](public/data/manifest.json)
+
+**ApruebApp** es una aplicación web (PWA) y Android (APK) diseñada para estudiar y practicar el teórico del carnet de conducir en España: permisos **B** (prioritario), **C**, **C+E** y **CAP Mercancías**. Incluye modo estudio por bloques, simulacros con las mismas reglas que el examen oficial, repaso de fallos con repetición espaciada, explicación razonada con referencia legal, señales en SVG, simulador de tacógrafo UE y tres temas visuales (**Claro**, **Oscuro** y **Noche** sin luz azul).
+
+Funciona **offline-first** (el banco de preguntas y el progreso se guardan en local) y se actualiza mediante **GitHub Releases** con verificación **SHA-256**, de modo que las preguntas y la normativa se renuevan sin reinstalar la app ni borrar tu progreso. El contenido se centra exclusivamente en lo útil para aprobar el teórico (sin directorios de autoescuelas ni tablas de tasas administrativas).
+
+> **Objetivo:** que aprobar el teórico sea cuestión de práctica diaria, no de suerte.
+
+---
+
+## ✨ Funcionalidades
+
+- **Permisos cubiertos en v1:** B (126 preguntas en 9 bloques), C (45), C+E (40) y CAP Mercancías (100: 75 comunes + 25 específicas).
+- **Simulacros oficiales exactos:**
+  - **B:** 30 preguntas · 3 opciones · 30 min · máx. 3 fallos (sin penalización).
+  - **C / C+E:** 20 preguntas · 3 opciones · 20 min · máx. 2 fallos (sin penalización).
+  - **CAP Mercancías:** 100 preguntas (75+25) · 4 opciones · 120 min · +1 / −0,5 / 0 en blanco · mín. 50 pts (más modo exprés de 25 preguntas).
+- **Índice de preparación (0–100%):** 4 criterios bloqueantes (cobertura ≥ 95%, racha de 10 simulacros oficiales con margen de seguridad, dominio de trampas y novedades 2026 ≥ 95%, y cero bloques < 88%).
+- **Señales y diagramas SVG offline:** V-16, R-108, R-120 (ZBE), R-201, peligro + velocidad, amarillo intermitente + STOP, S-430/440/450, V-20, V-6, ADR y pasillo de emergencia.
+- **Temario de repaso rápido:** novedades 2026 verificadas, matriz de velocidades, tabla completa del permiso por puntos, ITV/seguro/ZBE/permiso móvil UE, guía ADAS (aviso vs. intervención), 13 trucos mnemotécnicos originales, fichas C/C+E/CAP (incluida renovación de 35 h/5 años) y **Simulador interactivo de Tacógrafo UE** (`Reg. (CE) 561/2006`).
+- **3 temas visuales WCAG 2.2 AA:** **Claro** (papel cálido), **Oscuro** (pizarra neutra con teal, sin violetas) y **Noche** (carbón sepia con ámbar para reducir luz azul) + opción de texto grande y atajos de teclado (`1`–`4`, `←`/`→`, `F`, `Enter`).
+- **Backup local JSON:** exporta e importa tu progreso entre la web y el móvil.
+
+---
+
+## 📱 Plataformas (Web + APK)
+
+- **Web / PWA (GitHub Pages):** accesible desde cualquier navegador moderno, instalable en móvil/escritorio y funcional sin conexión gracias al Service Worker.
+- **Android (APK ultraligera):** wrapper nativo mínimo (`Activity` + `WebViewAssetLoader` + `androidx.webkit`) con R8 activado, ajuste *edge-to-edge* (`WindowInsets`), barra de estado sincronizada con el tema elegido y navegación con el botón físico Atrás. Sin permisos invasivos (solo `INTERNET` y `ACCESS_NETWORK_STATE`).
+
+---
+
+## 🧠 Cómo se estudia (modos)
+
+1. **Simulacro oficial (ciego):** temporizador oficial, sin pistas hasta terminar y revisión filtrable (`Todas / Falladas / Acertadas`) con veredicto **APTO / NO APTO**.
+2. **Test rápido configurable:** elige 10, 20 o 30 preguntas aleatorias con corrección inmediata.
+3. **Estudio por bloques temáticos:** refuerza los bloques más flojos viendo explicación, base legal y regla mnemotécnica al instante.
+4. **Repaso de fallos (repetición espaciada):** intervalos de **1, 3, 7 y 14 días**; una pregunta se marca como dominada tras **3 aciertos consecutivos** y vuelve a cero si se falla.
+5. **Solo trampas** y **Novedades 2026:** práctica específica de matices de examen y reformas vigentes.
+
+---
+
+## 📚 Contenido normativo y versionado
+
+Verificado a **diciembre de 2026** (se distinguen normas ya vigentes de reformas y borradores):
+
+| Norma | Estado a dic-2026 | Aplicación en ApruebApp |
+| --- | --- | --- |
+| [RDL 6/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722) | Vigente | Permiso por puntos (Anexos II y IV), art. 14 pruebas alcohol/drogas |
+| [RD 1428/2003 (RGCir)](https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514) | Vigente (consolidado) | Velocidades, alumbrado, señales, carga (art. 15) y maniobras |
+| [RD 518/2026, de 24 de junio](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-13889) | Vigente desde 01/10/2026 | Usuarios vulnerables, -20 km/h a ciclistas fuera de poblado, casco bici y cinturón sin exenciones previas, VMP, motos por arcén señalizado (≤ 30 km/h), pasillo de emergencia |
+| [RD 159/2021 / V-16 conectada](https://www.dgt.es/comunicacion/notas-de-prensa/20260930-reforma-del-reglamento-de-circulacion-usuarios-vulnerables/) | Obligatoria desde 01/01/2026 | Sustitución definitiva de triángulos por baliza V-16 conectada (DGT 3.0) |
+| [Directiva (UE) 2025/2205](https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=OJ:L_202502205) | DOUE 05/11/2025 · transposición hasta 26/11/2028 | Ficha sobre Permiso Móvil Europeo en la Cartera Digital UE frente a `miDGT` (solo España) |
+| [RD 818/2009 (RGCon)](https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481) | Vigente | Permisos B, C, C+E y maniobras de circuito cerrado (Anexo V) |
+| [Reglamento (CE) 561/2006](https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX:32006R0561) | Vigente UE | Tiempos de conducción, pausas (15+30) y descansos (simulador interactivo) |
+| Propuesta alcoholemia 0,10 mg/l | Borrador no aprobado | Informativo únicamente; en examen rigen `0,25 / 0,15 / 0,0` |
+
+> **Versionado:** `public/data/manifest.json` guarda `schema_version`, número de preguntas y el hash `SHA-256` de cada archivo `questions_*.json`. Al sincronizar desde GitHub Releases solo se descargan los bancos modificados.
+
+---
+
+## 🏗️ Arquitectura
+
+- **Frontend:** Vanilla JS (ES Modules) + Vanilla CSS + Vite (`base: './'`) + Vitest. Sin frameworks pesados ni fuentes bloqueantes.
+- **Almacenamiento offline-first:** IndexedDB (`apruebapp_db`: `banks`, `question_stats`, `exam_history`, `meta`) con fallback automático en memoria y `localStorage` para tema/preferencias.
+- **Sincronización incremental:** consulta `https://api.github.com/repos/NGR-Devs/ApruebApp/releases/latest`, compara `schema_version` y `SHA-256`, valida integridad antes de guardar y conserva estadísticas e historial.
+- **Esquema JSON por pregunta:**
+  ```json
+  {
+    "id": "B-VEL-001",
+    "license_type": "B",
+    "topic": "velocidades",
+    "is_trap": true,
+    "is_update_2026": true,
+    "law_ref": "Art. 85 RGCir mod. por RD 518/2026 (BOE-A-2026-13889)",
+    "sign_id": null,
+    "question_text": "...",
+    "options": [
+      { "key": "A", "text": "..." },
+      { "key": "B", "text": "..." },
+      { "key": "C", "text": "..." }
+    ],
+    "correct_key": "A",
+    "explanation": "...",
+    "mnemonic_trick": "...",
+    "content_version": "2026.12.1"
+  }
+  ```
+- **GitHub Actions de bajo consumo:**
+  - `ci.yml`: solo en PRs y ramas distintas de `main` (tests + validación + build, 0 artefactos).
+  - `pages.yml`: solo al cambiar web/datos en `main` o ejecución manual (despliegue directo a GitHub Pages).
+  - `release-apk.yml`: **únicamente en tags `v*.*.*` o manual**, con `--no-daemon --no-build-cache` y publicación directa en **GitHub Releases** (0 MB de cuota de artefactos de Actions).
+
+---
+
+## 🚀 Instalación / descarga
+
+### Web (GitHub Pages)
+Activa **Settings → Pages → Source: GitHub Actions** en el repositorio y abre `https://ngr-devs.github.io/ApruebApp/`.
+
+### Android (APK)
+Descarga la última APK desde [GitHub Releases](https://github.com/NGR-Devs/ApruebApp/releases) e instálala en tu dispositivo Android (habilitando instalación desde orígenes desconocidos para tu navegador o gestor de archivos).
+
+> Si deseas firmar las releases con tu propio keystore en GitHub Actions, define los secretos `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` y `KEY_PASSWORD`. Si no están definidos, el workflow firma con clave de depuración para que la APK siga siendo instalable.
+
+### Desarrollo local
+```bash
+npm install
+npm run build:manifest   # recalcula manifest.json + SHA-256
+npm run validate:data    # valida esquema, unicidad y hashes
+npm test                 # suite Vitest
+npm run dev              # servidor local de desarrollo
+npm run build            # genera dist/ (incluye .nojekyll)
+npm run sync:android     # copia dist/ a android/app/src/main/assets/www/
+```
+
+---
+
+## 🗺️ Roadmap
+
+- Permisos adicionales fuera de alcance v1: **AM, A1, A2, A, B+E, D y D+E** (+ CAP Viajeros).
+- Ampliación progresiva del banco de preguntas revisado por instructores y changelog de erratas.
+- Soporte multi-idioma: castellano (v1), catalán, euskera, gallego y valenciano.
+- Notificaciones locales opcionales de repaso espaciado en Android.
+
+---
+
+## ⚖️ Aviso legal y licencia
+
+- **No afiliación:** ApruebApp es un proyecto independiente y no tiene afiliación, patrocinio ni relación oficial con la Dirección General de Tráfico (DGT) ni con ningún organismo público.
+- **Banco propio:** las preguntas oficiales de examen de la DGT no son de dominio público. Todas las preguntas, explicaciones y reglas mnemotécnicas incluidas en este repositorio son redacción original basada en normativa pública (BOE / DOUE).
+- **Privacidad (RGPD):** no se usan cuentas obligatorias, cookies de seguimiento ni analítica de terceros. El progreso permanece exclusivamente en el dispositivo del usuario.
+- **Licencia:** distribuido bajo [Licencia MIT](LICENSE).
+
+---
+
+### Topics sugeridos para el repositorio
+`dgt` · `carnet-de-conducir` · `teorico-dgt` · `examen-teorico` · `simulacro` · `autoescuela` · `permiso-b` · `permiso-c` · `cap` · `españa` · `pwa` · `android` · `apk` · `offline-first` · `study-app` · `quiz`
