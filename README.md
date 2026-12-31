@@ -1,7 +1,7 @@
 # ApruebApp
 
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-0F6E6E.svg)](LICENSE)
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-1.1.0-0F6E6E.svg)](https://github.com/NGR-Devs/ApruebApp/raw/main/downloads/ApruebApp.apk)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-1.1.1-0F6E6E.svg)](https://github.com/NGR-Devs/ApruebApp/releases/latest)
 [![Plataformas](https://img.shields.io/badge/plataformas-Web%20PWA%20%7C%20Android%20APK-2BB5B0.svg)](https://ngr-devs.github.io/ApruebApp/)
 [![Contenido](https://img.shields.io/badge/contenido-311%20preguntas%20%2B%20se%C3%B1ales%20RD%20465%2F2025-1B6E42.svg)](public/data/manifest.json)
 
@@ -33,7 +33,7 @@ Funciona **offline-first** (el banco de preguntas, las señales y el progreso se
 ## 📱 Plataformas (Web + APK)
 
 - **Web / PWA (GitHub Pages):** accesible en `https://ngr-devs.github.io/ApruebApp/`, instalable y funcional offline gracias al Service Worker.
-- **Android (APK ultraligera):** wrapper nativo mínimo (`Activity` + `WebViewAssetLoader` + `androidx.webkit`) con R8, ajuste *edge-to-edge* (`WindowInsets`), barra de estado sincronizada con el tema y soporte de gesto Atrás en Android 13+ (`OnBackInvokedCallback`). Descarga directa: [ApruebApp.apk](https://github.com/NGR-Devs/ApruebApp/raw/main/downloads/ApruebApp.apk).
+- **Android (APK ultraligera):** wrapper nativo mínimo (`Activity` + `WebViewAssetLoader` + `androidx.webkit`) con R8, ajuste *edge-to-edge* (`WindowInsets`), barra de estado sincronizada con el tema y soporte de gesto Atrás en Android 13+ (`OnBackInvokedCallback`). Descarga directa: [ApruebApp.apk](https://github.com/NGR-Devs/ApruebApp/releases/latest/download/ApruebApp.apk).
 
 ---
 

@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       tag_name:
-        description: 'Tag de la release (ej. v1.0.0)'
+        description: 'Tag de la release (ej. v1.1.1)'
         required: true
-        default: 'v1.0.0'
+        default: 'v1.1.1'
 
 permissions:
   contents: write
@@ -65,8 +65,10 @@ jobs:
           fi
           mkdir -p release-assets
           cp android/app/build/outputs/apk/release/app-release.apk "release-assets/ApruebApp-${TAG}.apk"
+          cp android/app/build/outputs/apk/release/app-release.apk "release-assets/ApruebApp.apk"
           cp public/data/manifest.json release-assets/
           cp public/data/questions_*.json release-assets/
+          cp public/data/senales_espana_2025.json release-assets/
           echo "RELEASE_TAG=${TAG}" >> "$GITHUB_ENV"
 
       - name: Publish to GitHub Releases (0 MB Actions artifact storage)

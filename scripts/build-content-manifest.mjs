@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const SCHEMA_VERSION = '2026.12.2';
+const SCHEMA_VERSION = '2026.12.3';
 const RELEASE_DATE = '2026-12-30';
 const REPO = 'NGR-Devs/ApruebApp';
 

@@ -23,7 +23,17 @@ describe('RD 465/2025 Spanish traffic signs catalog', () => {
       expect(seen.has(s.codigo)).toBe(false);
       seen.add(s.codigo);
       expect(s.imagen).toMatch(/^svg\/.+\.svg$/);
-      expect(fs.existsSync(path.join(DATA_DIR, s.imagen))).toBe(true);
+      const svgPath = path.join(DATA_DIR, s.imagen);
+      expect(fs.existsSync(svgPath)).toBe(true);
+      const svgContent = fs.readFileSync(svgPath, 'utf8').trim();
+      expect(svgContent, `${s.codigo} should start with <svg`).toMatch(/^<svg\b/i);
+      expect(svgContent, `${s.codigo} should end with </svg>`).toMatch(/<\/svg>$/i);
+      expect(svgContent, `${s.codigo} missing xmlns`).toContain('xmlns="http://www.w3.org/2000/svg"');
+      expect(svgContent, `${s.codigo} missing viewBox`).toMatch(/\bviewBox\s*=/i);
+      expect(svgContent, `${s.codigo} has entity/DOCTYPE`).not.toMatch(/<!ENTITY|\]>|&ns_/i);
+      expect(svgContent, `${s.codigo} has <script>`).not.toMatch(/<script\b/i);
+      expect(svgContent, `${s.codigo} has <image>`).not.toMatch(/<image\b/i);
+      expect(svgContent, `${s.codigo} has unbound editor tag`).not.toMatch(/<\/?(?:sodipodi|inkscape):/i);
       if (s.es_nueva_2025) new2025 += 1;
     }
     expect(new2025).toBeGreaterThanOrEqual(15);

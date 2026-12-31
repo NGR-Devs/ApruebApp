@@ -1,4 +1,10 @@
-import { APP_VERSION, DIRECT_APK_URL, GITHUB_REPO, GITHUB_RELEASES_URL } from '../core/config.js';
+import {
+  APP_VERSION,
+  DEFAULT_SCHEMA_VERSION,
+  DIRECT_APK_URL,
+  GITHUB_REPO,
+  GITHUB_RELEASES_URL,
+} from '../core/config.js';
 import { LEGAL_SOURCES } from '../data/studyGuides.js';
 import { getFontScale, getTheme } from './theme.js';
 import { escapeHtml } from './utils.js';
@@ -52,10 +58,10 @@ export function renderSettingsView(state, actions) {
     </section>
 
     <section class="card stack-sm">
-      <h2>Actualizaciones del banco (GitHub Releases)</h2>
+      <h2>Actualizaciones (GitHub Releases)</h2>
       <div class="setting-row">
         <div>
-          <strong>Versión del banco local: v${escapeHtml(manifest.schema_version || '2026.12.2')}</strong>
+          <strong>Versión del banco local: v${escapeHtml(manifest.schema_version || DEFAULT_SCHEMA_VERSION)}</strong>
           <div class="xs muted">
             ${escapeHtml(String(manifest.total_questions || 311))} preguntas · ${escapeHtml(String((state.signs || []).length))} señales RD 465/2025 · App v${APP_VERSION} · ${GITHUB_REPO}
           </div>
@@ -65,6 +71,17 @@ export function renderSettingsView(state, actions) {
           ${state.syncing ? 'Comprobando…' : 'Buscar actualizaciones'}
         </button>
       </div>
+      ${
+        state.availableAppUpdate?.available
+          ? `<div class="callout ok flex-between">
+              <div>
+                <strong>Nueva APK disponible: v${escapeHtml(state.availableAppUpdate.version)}</strong>
+                <div class="xs muted">Actualiza la app para instalar las últimas mejoras y señales.</div>
+              </div>
+              <a class="btn btn-sm btn-primary" href="${escapeHtml(state.availableAppUpdate.apkUrl)}" target="_blank" rel="noopener noreferrer">Descargar APK v${escapeHtml(state.availableAppUpdate.version)}</a>
+            </div>`
+          : ''
+      }
       <div class="xs muted">
         Las actualizaciones validan integridad SHA-256 antes de guardarse y no borran tu historial ni tus rachas.
       </div>
@@ -91,7 +108,7 @@ export function renderSettingsView(state, actions) {
           ? `<div class="setting-row">
               <div>
                 <strong>Instalar app (PWA o Android APK)</strong>
-                <div class="xs muted">Accede offline desde la pantalla de inicio o descarga la APK directamente desde GitHub.</div>
+                <div class="xs muted">Accede offline desde la pantalla de inicio o descarga la APK directamente desde GitHub Releases.</div>
               </div>
               <div class="flex-row">
                 ${state.installPromptEvent ? `<button type="button" class="btn btn-sm btn-primary" data-action="install-pwa">Instalar PWA</button>` : ''}
@@ -104,7 +121,10 @@ export function renderSettingsView(state, actions) {
                 <strong>Aplicación Android</strong>
                 <div class="xs muted">Estás usando la versión APK nativa offline-first.</div>
               </div>
-              <span class="count-tag ok">v${APP_VERSION}</span>
+              <div class="flex-row">
+                <span class="count-tag ok">v${APP_VERSION}</span>
+                <a class="btn btn-sm" href="${GITHUB_RELEASES_URL}" target="_blank" rel="noopener noreferrer">Releases</a>
+              </div>
             </div>`
       }
 

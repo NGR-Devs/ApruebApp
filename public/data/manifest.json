@@ -1,5 +1,5 @@
 {
-  "schema_version": "2026.12.2",
+  "schema_version": "2026.12.3",
   "release_date": "2026-12-30",
   "repo": "NGR-Devs/ApruebApp",
   "total_questions": 311,
@@ -33,8 +33,8 @@
   },
   "signs": {
     "file": "senales_espana_2025.json",
-    "sha256": "5d0038ec1c36b12e4656e6d1a2bd2e4d048d51c2a7a4536ce43f431ce7fedc97",
-    "bytes": 49240,
+    "sha256": "3f987ee11eb06f606313f0b34547bd249b26965f347e3cd50f8edddf532a0303",
+    "bytes": 48984,
     "count": 158
   }
 }

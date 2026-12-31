@@ -1229,6 +1229,74 @@
   }
 }
 
+/* Compact ADAS table — wide left-aligned Función column with zero horizontal scroll */
+.adas-table-wrap {
+  overflow-x: hidden;
+}
+
+.adas-table {
+  width: 100%;
+  table-layout: fixed;
+  font-size: 0.82rem;
+}
+
+.adas-table th,
+.adas-table td {
+  padding: 10px 8px;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.adas-table th:nth-child(1),
+.adas-table td:nth-child(1) {
+  width: 66px;
+}
+
+.adas-table th:nth-child(2),
+.adas-table td:nth-child(2) {
+  width: 98px;
+}
+
+.adas-table th:nth-child(3),
+.adas-table td:nth-child(3) {
+  width: auto;
+  text-align: left;
+}
+
+.adas-table .count-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  padding: 2px 7px;
+  line-height: 1.25;
+  max-width: 100%;
+  white-space: normal;
+}
+
+@media (min-width: 640px) {
+  .adas-table {
+    font-size: var(--text-sm);
+  }
+  .adas-table th,
+  .adas-table td {
+    padding: 11px 12px;
+  }
+  .adas-table th:nth-child(1),
+  .adas-table td:nth-child(1) {
+    width: 116px;
+  }
+  .adas-table th:nth-child(2),
+  .adas-table td:nth-child(2) {
+    width: 128px;
+  }
+  .adas-table .count-tag {
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    white-space: nowrap;
+  }
+}
+
 /* Interactive glossary term buttons */
 .term-link {
   display: inline;

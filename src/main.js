@@ -56,6 +56,7 @@ const state = {
   session: null,
   syncing: false,
   syncStatusText: '',
+  availableAppUpdate: null,
   installPromptEvent: null,
 };
 
@@ -260,9 +261,11 @@ const actions = {
     state.guideTab = tab;
     render({ centerTabs: true });
   },
-  setGlossaryQuery(q) {
+  setGlossaryQuery(q, opts = {}) {
     state.glossaryQuery = q;
-    render({ focusId: 'glossary-search' });
+    if (!opts.silent) {
+      render({ focusId: 'glossary-search' });
+    }
   },
   setSignsFilter({ category, only2025, query }) {
     if (category !== undefined) state.signsCategory = category;
@@ -360,6 +363,7 @@ const actions = {
     });
     state.syncing = false;
     state.syncStatusText = res.message;
+    state.availableAppUpdate = res.appUpdate?.available ? res.appUpdate : null;
     if (res.status === 'updated' && res.downloadedBanks) {
       for (const [k, list] of Object.entries(res.downloadedBanks)) {
         state.banks[k] = list;

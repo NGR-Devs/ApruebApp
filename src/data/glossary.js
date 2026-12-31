@@ -511,6 +511,26 @@ export function findGlossaryEntry(term) {
   return GLOSSARY_BY_TERM.get(String(term).toUpperCase()) || null;
 }
 
+export function normalizeSearchText(value) {
+  return String(value ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
+
+export function filterGlossary(query, list = GLOSSARY) {
+  const normalized = normalizeSearchText(query);
+  if (!normalized) return list;
+  const tokens = normalized.split(/\s+/).filter(Boolean);
+  return list.filter((g) => {
+    const hay = normalizeSearchText(
+      `${g.term} ${g.fullName} ${g.shortDef} ${g.example || ''} ${g.category}`
+    );
+    return tokens.every((tok) => hay.includes(tok));
+  });
+}
+
 /**
  * Escapes HTML safely and wraps recognized acronyms/terms in accessible
  * clickable buttons that open the glossary definition modal.

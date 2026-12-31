@@ -1,13 +1,22 @@
-import { GITHUB_RELEASES_API, LICENSE_ORDER } from './config.js';
+import {
+  APP_VERSION,
+  GITHUB_RELEASES_API,
+  GITHUB_RELEASES_URL,
+  LICENSE_ORDER,
+} from './config.js';
 import { sha256Hex } from './sha256.js';
 import { compareVersions, getManifest, saveBank, saveManifest } from './storage.js';
 
 /**
- * Checks GitHub Releases for a newer manifest.json and incrementally updates
- * only the question banks whose SHA-256 changed, validating integrity before
- * writing and never touching user progress or exam history.
+ * Checks GitHub Releases for a newer app APK release and/or manifest.json and
+ * incrementally updates only the question banks whose SHA-256 changed,
+ * validating integrity before writing and never touching user progress.
  */
-export async function syncBanksFromGitHub({ fetchFn = fetch, onProgress = null } = {}) {
+export async function syncBanksFromGitHub({
+  fetchFn = fetch,
+  onProgress = null,
+  currentAppVersion = APP_VERSION,
+} = {}) {
   const notify = (msg) => {
     if (typeof onProgress === 'function') onProgress(msg);
   };
@@ -52,12 +61,37 @@ export async function syncBanksFromGitHub({ fetchFn = fetch, onProgress = null }
 
   const release = await releaseResp.json();
   const assets = Array.isArray(release.assets) ? release.assets : [];
+  const remoteAppVersion = String(release.tag_name || '').replace(/^v/i, '');
+  const apkAsset =
+    assets.find((a) => a.name === 'ApruebApp.apk') ||
+    assets.find((a) => typeof a.name === 'string' && a.name.endsWith('.apk'));
+  const hasAppUpdate =
+    Boolean(remoteAppVersion) && compareVersions(remoteAppVersion, currentAppVersion) > 0;
+  const appUpdate = hasAppUpdate
+    ? {
+        available: true,
+        version: remoteAppVersion,
+        tagName: release.tag_name,
+        apkUrl: apkAsset?.browser_download_url || release.html_url || GITHUB_RELEASES_URL,
+        releaseUrl: release.html_url || GITHUB_RELEASES_URL,
+      }
+    : { available: false, version: currentAppVersion };
+
   const manifestAsset = assets.find((a) => a.name === 'manifest.json');
   if (!manifestAsset?.browser_download_url) {
+    if (appUpdate.available) {
+      return {
+        status: 'app_update_available',
+        updated: [],
+        appUpdate,
+        message: `Nueva versión de ApruebApp disponible (v${appUpdate.version}). Descarga la APK para actualizar.`,
+      };
+    }
     return {
       status: 'no_manifest',
       message: `La release ${release.tag_name || ''} no incluye manifest.json de datos.`,
       updated: [],
+      appUpdate,
     };
   }
 
@@ -68,6 +102,7 @@ export async function syncBanksFromGitHub({ fetchFn = fetch, onProgress = null }
       status: 'error',
       message: 'No se pudo descargar el manifest.json de la release.',
       updated: [],
+      appUpdate,
     };
   }
   const remoteManifest = await mResp.json();
@@ -81,11 +116,21 @@ export async function syncBanksFromGitHub({ fetchFn = fetch, onProgress = null }
   });
 
   if (versionDiff <= 0 && changedKeys.length === 0) {
+    if (appUpdate.available) {
+      return {
+        status: 'app_update_available',
+        schema_version: localManifest.schema_version,
+        updated: [],
+        appUpdate,
+        message: `Nueva versión de ApruebApp disponible (v${appUpdate.version}). Descarga la APK para actualizar.`,
+      };
+    }
     return {
       status: 'up_to_date',
       schema_version: localManifest.schema_version,
       message: `Ya tienes el banco más reciente (v${localManifest.schema_version}).`,
       updated: [],
+      appUpdate,
     };
   }
 
@@ -100,6 +145,7 @@ export async function syncBanksFromGitHub({ fetchFn = fetch, onProgress = null }
         status: 'error',
         message: `Falta el archivo ${meta.file} en la release ${release.tag_name || ''}.`,
         updated: [],
+        appUpdate,
       };
     }
 
@@ -110,6 +156,7 @@ export async function syncBanksFromGitHub({ fetchFn = fetch, onProgress = null }
         status: 'error',
         message: `Error al descargar ${meta.file} (HTTP ${fileResp.status}).`,
         updated: [],
+        appUpdate,
       };
     }
     const rawText = await fileResp.text();
@@ -119,6 +166,7 @@ export async function syncBanksFromGitHub({ fetchFn = fetch, onProgress = null }
         status: 'checksum_error',
         message: `Integridad SHA-256 inválida en ${meta.file}. Actualización cancelada sin modificar tu banco.`,
         updated: [],
+        appUpdate,
       };
     }
 
@@ -128,6 +176,7 @@ export async function syncBanksFromGitHub({ fetchFn = fetch, onProgress = null }
         status: 'error',
         message: `El archivo ${meta.file} no contiene un array válido de preguntas.`,
         updated: [],
+        appUpdate,
       };
     }
 
@@ -138,11 +187,18 @@ export async function syncBanksFromGitHub({ fetchFn = fetch, onProgress = null }
 
   await saveManifest(remoteManifest);
 
+  const bankMsg = updated.length
+    ? `Banco actualizado a v${remoteManifest.schema_version} (${updated.join(', ')}) conservando tu progreso.`
+    : `Versión de datos actualizada a v${remoteManifest.schema_version}.`;
+
   return {
     status: 'updated',
     schema_version: remoteManifest.schema_version,
     updated,
     downloadedBanks,
-    message: `Banco actualizado a v${remoteManifest.schema_version} (${updated.join(', ')}) conservando tu progreso.`,
+    appUpdate,
+    message: appUpdate.available
+      ? `${bankMsg} También hay una nueva APK (v${appUpdate.version}).`
+      : bankMsg,
   };
 }

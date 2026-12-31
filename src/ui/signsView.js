@@ -1,3 +1,4 @@
+import { normalizeSearchText } from '../data/glossary.js';
 import { SIGN_SHAPES_GUIDE } from '../data/studyGuides.js';
 import { ICONS, iconFor } from './icons.js';
 import { showSignModal } from './modal.js';
@@ -22,7 +23,8 @@ export function buildSignsCatalogElement(state, actions) {
   const signs = state.signs || [];
   const filterCat = state.signsCategory || 'all';
   const only2025 = Boolean(state.signsOnly2025);
-  const query = (state.signsQuery || '').trim().toLowerCase();
+  const query = normalizeSearchText(state.signsQuery || '');
+  const queryTokens = query ? query.split(/\s+/).filter(Boolean) : [];
 
   const wrap = document.createElement('div');
   wrap.className = 'stack-md';
@@ -30,9 +32,9 @@ export function buildSignsCatalogElement(state, actions) {
   const filtered = signs.filter((s) => {
     if (filterCat !== 'all' && s.categoria !== filterCat) return false;
     if (only2025 && !s.es_nueva_2025) return false;
-    if (query) {
-      const hay = `${s.codigo} ${s.nombre} ${s.descripcion} ${s.categoria}`.toLowerCase();
-      if (!hay.includes(query)) return false;
+    if (queryTokens.length > 0) {
+      const hay = normalizeSearchText(`${s.codigo} ${s.nombre} ${s.descripcion} ${s.categoria}`);
+      if (!queryTokens.every((tok) => hay.includes(tok))) return false;
     }
     return true;
   });

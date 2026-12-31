@@ -1,9 +1,9 @@
-export const APP_VERSION = '1.1.0';
-export const DEFAULT_SCHEMA_VERSION = '2026.12.2';
+export const APP_VERSION = '1.1.1';
+export const DEFAULT_SCHEMA_VERSION = '2026.12.3';
 export const GITHUB_REPO = 'NGR-Devs/ApruebApp';
 export const GITHUB_RELEASES_API = `https://api.github.com/repos/${GITHUB_REPO}/releases/latest`;
 export const GITHUB_RELEASES_URL = `https://github.com/${GITHUB_REPO}/releases/latest`;
-export const DIRECT_APK_URL = `https://github.com/${GITHUB_REPO}/raw/main/downloads/ApruebApp.apk`;
+export const DIRECT_APK_URL = `https://github.com/${GITHUB_REPO}/releases/latest/download/ApruebApp.apk`;
 
 /** @typedef {'B' | 'C' | 'C+E' | 'CAP'} LicenseType */
 

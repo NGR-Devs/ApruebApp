@@ -1002,7 +1002,7 @@
   {
     "codigo": "S-7",
     "categoria": "indicacion",
-    "nombre": "[[Anexo:Señales de velocidad máxima aconsejada|Velocidad máxima aconsejada",
+    "nombre": "Velocidad máxima aconsejada",
     "descripcion": "Recomienda una velocidad aproximada de circulación, en kilómetros por hora, que se aconseja no sobrepasar, aunque las condiciones meteorológicas y ambientales de la vía y de la circulación sean favorables. Cuando está colocada bajo una señal de advertencia de peligro, la recomendación se refiere al tramo en que dicho peligro subsista.",
     "imagen": "svg/S-7.svg",
     "es_nueva_2025": false
@@ -1202,8 +1202,8 @@
   {
     "codigo": "S-991c",
     "categoria": "paneles",
-    "nombre": "Control de semáforo en rojo S-991c Indica la existencia de un dispositivo de control de paso con semáforo en rojo. Se podrán añadir subcarteles superiores o inferiores con información adicional.",
-    "descripcion": "Control de semáforo en rojo S-991c Indica la existencia de un dispositivo de control de paso con semáforo en rojo. Se podrán añadir subcarteles superiores o inferiores con información adicional.",
+    "nombre": "Control de semáforo en rojo",
+    "descripcion": "Indica la existencia de un dispositivo de control de paso con semáforo en rojo. Se podrán añadir subcarteles superiores o inferiores con información adicional.",
     "imagen": "svg/S-991c.svg",
     "es_nueva_2025": true
   },

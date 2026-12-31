@@ -9,7 +9,7 @@ import {
   REFORMS_2026,
   SPEED_MATRIX,
 } from '../data/studyGuides.js';
-import { GLOSSARY, enrichGlossaryTerms } from '../data/glossary.js';
+import { enrichGlossaryTerms, filterGlossary } from '../data/glossary.js';
 import { evaluateTachograph, formatMinutes } from '../core/tachograph.js';
 import { ICONS, iconFor } from './icons.js';
 import { buildSignsCatalogElement } from './signsView.js';
@@ -68,11 +68,8 @@ export function renderGuidesView(state, actions) {
   const panel = container.querySelector('#guide-panel');
 
   if (activeTab === 'bases') {
-    const query = (state.glossaryQuery || '').trim().toLowerCase();
-    const filteredGlossary = GLOSSARY.filter((g) => {
-      if (!query) return true;
-      return `${g.term} ${g.fullName} ${g.shortDef} ${g.category}`.toLowerCase().includes(query);
-    });
+    const query = state.glossaryQuery || '';
+    const filteredGlossary = filterGlossary(query);
 
     panel.innerHTML = `
       <section class="stack-sm">
@@ -92,39 +89,29 @@ export function renderGuidesView(state, actions) {
 
       <section class="stack-sm">
         <div class="flex-between">
-          <h2>Glosario de siglas y conceptos (${filteredGlossary.length})</h2>
-          <div class="search-field" style="max-width:300px;">
+          <h2 id="glossary-heading">Glosario de siglas y conceptos (${filteredGlossary.length})</h2>
+          <div class="search-field" style="max-width:340px;">
             <span class="search-icon">${ICONS.search}</span>
-            <input id="glossary-search" type="search" value="${escapeHtml(state.glossaryQuery || '')}" placeholder="Buscar sigla (MMA, VMP, ADAS…)" aria-label="Buscar en el glosario" />
+            <input id="glossary-search" type="search" value="${escapeHtml(query)}" placeholder="Buscar sigla o descripción (MMA, freno, patinete…)" aria-label="Buscar por sigla o descripción en el glosario" />
           </div>
         </div>
-        <div class="glossary-grid">
-          ${filteredGlossary
-            .map(
-              (g) => `<article class="card card-tight stack-sm">
-                <div class="flex-between">
-                  <span class="flex-row" style="gap:8px;">
-                    <span class="mode-icon">${iconFor(g.icon)}</span>
-                    <strong>${escapeHtml(g.term)}</strong>
-                  </span>
-                  <span class="count-tag">${escapeHtml(g.category)}</span>
-                </div>
-                <div class="xs" style="font-weight:600;color:var(--accent);">${escapeHtml(g.fullName)}</div>
-                <p class="xs muted">${escapeHtml(g.shortDef)}</p>
-                ${g.example ? `<p class="xs"><strong>Ej.:</strong> ${escapeHtml(g.example)}</p>` : ''}
-              </article>`
-            )
-            .join('')}
-        </div>
+        <div id="glossary-results">${buildGlossaryResultsHtml(filteredGlossary, query)}</div>
       </section>
     `;
 
     const gs = panel.querySelector('#glossary-search');
-    let timer = null;
+    const headingEl = panel.querySelector('#glossary-heading');
+    const resultsEl = panel.querySelector('#glossary-results');
     gs?.addEventListener('input', () => {
-      clearTimeout(timer);
       const val = gs.value;
-      timer = setTimeout(() => actions.setGlossaryQuery(val), 180);
+      actions.setGlossaryQuery(val, { silent: true });
+      const next = filterGlossary(val);
+      if (headingEl) {
+        headingEl.textContent = `Glosario de siglas y conceptos (${next.length})`;
+      }
+      if (resultsEl) {
+        resultsEl.innerHTML = buildGlossaryResultsHtml(next, val);
+      }
     });
   } else if (activeTab === 'senales') {
     panel.appendChild(buildSignsCatalogElement(state, actions));
@@ -219,12 +206,12 @@ export function renderGuidesView(state, actions) {
       <div class="callout">
         Los sistemas <strong>${enrichGlossaryTerms('ADAS')}</strong> ayudan a prevenir accidentes. En el examen suelen preguntar si <strong>solo avisan</strong> o si <strong>intervienen</strong> en volante/frenos.
       </div>
-      <div class="table-wrap">
-        <table class="data-table speed-table">
+      <div class="table-wrap adas-table-wrap">
+        <table class="data-table adas-table">
           <thead>
             <tr>
-              <th style="width:92px;">Siglas</th>
-              <th style="width:96px;">Tipo</th>
+              <th>Siglas</th>
+              <th>Tipo</th>
               <th>Función</th>
             </tr>
           </thead>
@@ -439,4 +426,28 @@ function bindTachoEvents(panel, input, actions) {
     };
     el.addEventListener('change', handler);
   });
+}
+
+function buildGlossaryResultsHtml(filteredGlossary, query) {
+  if (filteredGlossary.length === 0) {
+    return `<div class="callout">No se encontraron siglas ni descripciones para «${escapeHtml(query.trim())}».</div>`;
+  }
+  return `<div class="glossary-grid">
+    ${filteredGlossary
+      .map(
+        (g) => `<article class="card card-tight stack-sm">
+          <div class="flex-between">
+            <span class="flex-row" style="gap:8px;">
+              <span class="mode-icon">${iconFor(g.icon)}</span>
+              <strong>${escapeHtml(g.term)}</strong>
+            </span>
+            <span class="count-tag">${escapeHtml(g.category)}</span>
+          </div>
+          <div class="xs" style="font-weight:600;color:var(--accent);">${escapeHtml(g.fullName)}</div>
+          <p class="xs muted">${escapeHtml(g.shortDef)}</p>
+          ${g.example ? `<p class="xs"><strong>Ej.:</strong> ${escapeHtml(g.example)}</p>` : ''}
+        </article>`
+      )
+      .join('')}
+  </div>`;
 }

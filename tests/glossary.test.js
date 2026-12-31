@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { GLOSSARY, enrichGlossaryTerms, findGlossaryEntry } from '../src/data/glossary.js';
+import {
+  GLOSSARY,
+  enrichGlossaryTerms,
+  filterGlossary,
+  findGlossaryEntry,
+  normalizeSearchText,
+} from '../src/data/glossary.js';
 
 describe('glossary', () => {
   it('contains 45+ unique terms including Permiso por puntos, MMA, VMP and RD 465/2025', () => {
@@ -18,5 +24,34 @@ describe('glossary', () => {
     expect(out).toContain('data-term="VMP"');
     // Only first occurrence of MMA wrapped
     expect((out.match(/data-term="MMA"/g) || []).length).toBe(1);
+  });
+
+  it('normalizes diacritics and case for search', () => {
+    expect(normalizeSearchText('  Tráfico · Camión / Neumático — Hollín  ')).toBe(
+      'trafico · camion / neumatico — hollin'
+    );
+  });
+
+  it('filters across acronyms, fullName, shortDef, example, and category accent-insensitively', () => {
+    expect(filterGlossary('').length).toBe(GLOSSARY.length);
+    expect(filterGlossary('   ').length).toBe(GLOSSARY.length);
+
+    expect(filterGlossary('MMA').some((g) => g.term === 'MMA')).toBe(true);
+    expect(filterGlossary('masa maxima').some((g) => g.term === 'MMA')).toBe(true);
+    expect(filterGlossary('trafico').some((g) => g.term === 'DGT')).toBe(true);
+    expect(filterGlossary('camion').some((g) => g.term === 'EBS')).toBe(true);
+    expect(filterGlossary('neumatico').some((g) => g.term === 'TPMS')).toBe(true);
+    expect(filterGlossary('hollin').some((g) => g.term === 'DPF')).toBe(true);
+
+    // Description & example matches
+    expect(filterGlossary('caja negra').some((g) => g.term === 'EDR')).toBe(true);
+    expect(filterGlossary('13889').some((g) => g.term === 'BOE')).toBe(true);
+
+    // Multi-word across fields
+    expect(filterGlossary('patinete casco').some((g) => g.term === 'VMP')).toBe(true);
+    expect(filterGlossary('baliza techo').some((g) => g.term === 'V-16')).toBe(true);
+
+    // No match
+    expect(filterGlossary('xyznonexistentterm999')).toEqual([]);
   });
 });

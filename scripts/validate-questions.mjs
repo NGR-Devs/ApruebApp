@@ -183,8 +183,24 @@ if (!fs.existsSync(signsPath)) {
       if (!fs.existsSync(svgFile)) {
         errors.push(`Sign ${s.codigo}: missing SVG file ${s.imagen}`);
       } else {
-        const svgContent = fs.readFileSync(svgFile, 'utf8');
+        const svgContent = fs.readFileSync(svgFile, 'utf8').trim();
+        if (!/^<svg\b/i.test(svgContent) || !/<\/svg>$/i.test(svgContent)) {
+          errors.push(`Sign ${s.codigo}: SVG must start with <svg and end with </svg>`);
+        }
+        if (!svgContent.includes('xmlns="http://www.w3.org/2000/svg"')) {
+          errors.push(`Sign ${s.codigo}: SVG missing xmlns="http://www.w3.org/2000/svg"`);
+        }
+        if (!/\bviewBox\s*=/i.test(svgContent)) {
+          errors.push(`Sign ${s.codigo}: SVG missing viewBox attribute`);
+        }
+        if (/<!ENTITY|\]>|&ns_/i.test(svgContent)) {
+          errors.push(`Sign ${s.codigo}: SVG contains dangling DOCTYPE/entity markup`);
+        }
         if (/<script\b/i.test(svgContent)) errors.push(`Sign ${s.codigo}: unsafe <script> inside SVG`);
+        if (/<image\b/i.test(svgContent)) errors.push(`Sign ${s.codigo}: external/embedded <image> inside SVG`);
+        if (/<\/?(?:sodipodi|inkscape):/i.test(svgContent)) {
+          errors.push(`Sign ${s.codigo}: SVG contains unbound sodipodi/inkscape tags`);
+        }
       }
     }
     if (new2025 < 15) errors.push(`Expected >= 15 RD 465/2025 signs, got ${new2025}`);

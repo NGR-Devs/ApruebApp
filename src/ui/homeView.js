@@ -1,4 +1,5 @@
 import {
+  DEFAULT_SCHEMA_VERSION,
   LEVEL_META,
   LICENSE_META,
   LICENSE_ORDER,
@@ -113,7 +114,7 @@ export function renderHomeView(state, actions) {
     <section class="stack-sm" aria-label="Modos de práctica">
       <div class="section-header">
         <h2>Modos de estudio</h2>
-        <span class="xs muted">Banco propio · v${escapeHtml(state.manifest?.schema_version || '2026.12.2')}</span>
+        <span class="xs muted">Banco propio · v${escapeHtml(state.manifest?.schema_version || DEFAULT_SCHEMA_VERSION)}</span>
       </div>
       <div class="modes-grid">
         <button type="button" class="mode-card" data-open-signs ${signsCount === 0 ? 'disabled' : ''}>
