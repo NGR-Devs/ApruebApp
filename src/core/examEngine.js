@@ -222,6 +222,15 @@ export function generateExam({
     const target = Math.min(count || 20, pool.length);
     selected = shuffle(pool, rng).slice(0, target);
     title = `Novedades 2026 · ${meta.shortName}`;
+  } else if (mode === 'unseen') {
+    const pool = questions.filter((q) => !statsMap[q.id] || statsMap[q.id].attempts === 0);
+    const target = Math.min(count || 20, pool.length);
+    selected = shuffle(pool, rng).slice(0, target);
+    title = `Preguntas no vistas · ${meta.shortName}`;
+  } else if (mode === 'quick_review') {
+    const target = Math.min(count || 20, questions.length);
+    selected = shuffle(questions, rng).slice(0, target);
+    title = `Modo Repaso (lectura rápida) · ${meta.shortName}`;
   } else if (mode === 'topic' || (mode === 'study' && topic)) {
     const pool = questions.filter((q) => q.topic === topic);
     const target = count ? Math.min(count, pool.length) : pool.length;
@@ -242,6 +251,7 @@ export function generateExam({
     topic,
     title,
     blind,
+    revealAnswer: mode === 'quick_review',
     durationSeconds: durationMinutes * 60,
     createdAt: now.toISOString(),
     officialRule,

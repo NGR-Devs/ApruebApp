@@ -10,6 +10,7 @@ import {
   SPEED_MATRIX,
 } from '../data/studyGuides.js';
 import { enrichGlossaryTerms, filterGlossary } from '../data/glossary.js';
+import { DGT_MANEUVERS } from '../data/maneuvers.js';
 import { evaluateTachograph, formatMinutes } from '../core/tachograph.js';
 import { ICONS, iconFor } from './icons.js';
 import { buildSignsCatalogElement } from './signsView.js';
@@ -285,6 +286,30 @@ export function renderGuidesView(state, actions) {
   } else if (activeTab === 'tacografo') {
     panel.innerHTML = buildTachoHtml(tachoInput);
     bindTachoEvents(panel, tachoInput, actions);
+  } else if (activeTab === 'maniobras') {
+    panel.innerHTML = `
+      <section class="stack-sm">
+        <h2>Maniobras en circuito cerrado (Anexo V RGCon)</h2>
+        <p class="small muted">Fichas visuales orientativas de las maniobras del examen práctico para permisos B, C, C+E y motos (AM / A1 / A2 / A).</p>
+        <div class="guide-grid">
+          ${DGT_MANEUVERS.map(
+            (m) => `<article class="card stack-sm">
+              <div class="flex-between">
+                <h3>${escapeHtml(m.code)} · ${escapeHtml(m.title)}</h3>
+                <span class="count-tag accent">${escapeHtml(m.group)}</span>
+              </div>
+              <div style="width:100%;max-width:420px;margin:0 auto;">${m.svg}</div>
+              <div class="xs muted"><strong>Dimensiones:</strong> ${escapeHtml(m.dimensions)}</div>
+              <p class="small muted">${escapeHtml(m.summary)}</p>
+              <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;">
+                ${m.tips.map((t) => `<li class="xs">${escapeHtml(t)}</li>`).join('')}
+              </ul>
+              <div class="callout warn xs"><strong>Error eliminatorio:</strong> ${escapeHtml(m.eliminatory)}</div>
+            </article>`
+          ).join('')}
+        </div>
+      </section>
+    `;
   }
 
   container.querySelectorAll('[data-tab]').forEach((btn) => {

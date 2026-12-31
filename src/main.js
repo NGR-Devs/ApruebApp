@@ -18,6 +18,7 @@ import {
   updateStudyStreakValue,
 } from './core/storage.js';
 import { generateExam, generateSignsQuiz, gradeExam } from './core/examEngine.js';
+import { generateParametricExam } from './core/parametricQuiz.js';
 import { toIsoDay, updateQuestionStat } from './core/spacedRepetition.js';
 import { syncBanksFromGitHub } from './core/syncService.js';
 import { ICONS } from './ui/icons.js';
@@ -289,19 +290,24 @@ const actions = {
     render();
   },
   startExam({ licenseType, mode, topic = null, count = null }) {
-    const bank = state.banks[licenseType] || [];
-    if (bank.length === 0) {
-      showToast('No hay preguntas cargadas para este permiso.');
-      return;
+    let exam;
+    if (mode === 'parametric') {
+      exam = generateParametricExam({ licenseType, count: count || 15 });
+    } else {
+      const bank = state.banks[licenseType] || [];
+      if (bank.length === 0) {
+        showToast('No hay preguntas cargadas para este permiso.');
+        return;
+      }
+      exam = generateExam({
+        questions: bank,
+        licenseType,
+        mode,
+        topic,
+        count,
+        statsMap: state.statsMap,
+      });
     }
-    const exam = generateExam({
-      questions: bank,
-      licenseType,
-      mode,
-      topic,
-      count,
-      statsMap: state.statsMap,
-    });
     if (exam.questions.length === 0) {
       showToast('No hay preguntas disponibles para este modo.');
       return;
@@ -355,23 +361,30 @@ const actions = {
     state.syncing = true;
     state.syncStatusText = 'Comprobando…';
     render();
-    const res = await syncBanksFromGitHub({
-      onProgress: (msg) => {
-        state.syncStatusText = msg;
-        render();
-      },
-    });
-    state.syncing = false;
-    state.syncStatusText = res.message;
-    state.availableAppUpdate = res.appUpdate?.available ? res.appUpdate : null;
-    if (res.status === 'updated' && res.downloadedBanks) {
-      for (const [k, list] of Object.entries(res.downloadedBanks)) {
-        state.banks[k] = list;
+    try {
+      const res = await syncBanksFromGitHub({
+        onProgress: (msg) => {
+          state.syncStatusText = msg;
+          render();
+        },
+      });
+      state.syncStatusText = res.message;
+      state.availableAppUpdate = res.appUpdate?.available ? res.appUpdate : null;
+      if (res.status === 'updated' && res.downloadedBanks) {
+        for (const [k, list] of Object.entries(res.downloadedBanks)) {
+          state.banks[k] = list;
+        }
+        state.manifest = (await getManifest()) || state.manifest;
       }
-      state.manifest = (await getManifest()) || state.manifest;
+      showToast(res.message);
+    } catch (err) {
+      const msg = `Error al comprobar actualizaciones: ${err?.message || 'fallo de red o bloqueo CORS en WebView'}.`;
+      state.syncStatusText = msg;
+      showToast(msg);
+    } finally {
+      state.syncing = false;
+      render();
     }
-    showToast(res.message);
-    render();
   },
   async exportData() {
     const payload = await exportProgress();

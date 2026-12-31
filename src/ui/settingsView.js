@@ -4,6 +4,7 @@ import {
   DIRECT_APK_URL,
   GITHUB_REPO,
   GITHUB_RELEASES_URL,
+  KOFI_URL,
 } from '../core/config.js';
 import { LEGAL_SOURCES } from '../data/studyGuides.js';
 import { getFontScale, getTheme } from './theme.js';
@@ -134,6 +135,17 @@ export function renderSettingsView(state, actions) {
           <div class="xs muted">Borra estadísticas, repetición espaciada e historial de simulacros.</div>
         </div>
         <button type="button" class="btn btn-sm btn-danger" data-action="reset">Borrar progreso</button>
+      </div>
+    </section>
+
+    <section class="card stack-sm">
+      <h2>Apoya el desarrollo gratuito</h2>
+      <div class="setting-row">
+        <div>
+          <strong>ApruebApp es 100% gratis, sin anuncios y de código abierto</strong>
+          <div class="xs muted">Si te ayuda a aprobar, puedes invitar a un café en Ko-fi para seguir manteniendo el banco y las actualizaciones.</div>
+        </div>
+        <a class="btn btn-primary" href="${KOFI_URL}" target="_blank" rel="noopener noreferrer">☕ Apoyar en Ko-fi</a>
       </div>
     </section>
 

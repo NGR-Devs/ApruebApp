@@ -1,5 +1,6 @@
 import {
   DEFAULT_SCHEMA_VERSION,
+  KOFI_URL,
   LEVEL_META,
   LICENSE_META,
   LICENSE_ORDER,
@@ -24,6 +25,7 @@ export function renderHomeView(state, actions) {
   const recommended = getRecommendedStep({ readiness, licenseType: lic });
 
   const dueCount = getDueReviewQuestions(questions, state.statsMap).length;
+  const unseenCount = questions.filter((q) => !state.statsMap[q.id] || state.statsMap[q.id].attempts === 0).length;
   const trapCount = questions.filter((q) => q.is_trap).length;
   const updateCount = questions.filter((q) => q.is_update_2026).length;
   const signsCount = (state.signs || []).length;
@@ -152,6 +154,42 @@ export function renderHomeView(state, actions) {
           <strong>Novedades 2026</strong>
           <span class="xs muted">Baliza V-16, RD 518/2026 y UE 2025/2205</span>
         </button>
+
+        <button type="button" class="mode-card" data-start="unseen" ${unseenCount === 0 ? 'disabled' : ''}>
+          <div class="mode-head">
+            <span class="mode-icon">${ICONS.graduation}</span>
+            <span class="count-tag ${unseenCount > 0 ? 'accent' : 'ok'}">${unseenCount} sin ver</span>
+          </div>
+          <strong>No vistas</strong>
+          <span class="xs muted">Cubre el 100% del banco</span>
+        </button>
+
+        <button type="button" class="mode-card" data-start="quick_review">
+          <div class="mode-head">
+            <span class="mode-icon">${ICONS.bulb}</span>
+            <span class="count-tag ok">Lectura fácil</span>
+          </div>
+          <strong>Modo Repaso</strong>
+          <span class="xs muted">Respuesta correcta visible y audio TTS</span>
+        </button>
+
+        <button type="button" class="mode-card" data-start="parametric">
+          <div class="mode-head">
+            <span class="mode-icon">${ICONS.bolt}</span>
+            <span class="count-tag accent">Ilimitado</span>
+          </div>
+          <strong>Práctica infinita</strong>
+          <span class="xs muted">Velocidades, alcohol, puntos, ITV y carga</span>
+        </button>
+
+        <button type="button" class="mode-card" data-open-maneuvers>
+          <div class="mode-head">
+            <span class="mode-icon">${ICONS.car}</span>
+            <span class="count-tag accent">Anexo V</span>
+          </div>
+          <strong>Maniobras DGT</strong>
+          <span class="xs muted">Fichas visuales G, I, K, M y A–F</span>
+        </button>
       </div>
 
       <div class="card card-tight quick-row">
@@ -222,9 +260,12 @@ export function renderHomeView(state, actions) {
         .join('')}
     </section>
 
-    <p class="legal-mini">
-      Proyecto independiente de estudio con banco propio basado en normativa vigente (RDL 6/2015, RD 1428/2003, RD 465/2025, RD 518/2026, RD 818/2009 y Reg. CE 561/2006). Sin afiliación con la Dirección General de Tráfico (DGT).
-    </p>
+    <div class="legal-mini" style="display:flex;flex-direction:column;gap:8px;align-items:center;">
+      <p style="margin:0;">
+        Proyecto independiente de estudio con banco propio basado en normativa vigente (RDL 6/2015, RD 1428/2003, RD 465/2025, RD 518/2026, RD 818/2009 y Reg. CE 561/2006). Sin afiliación con la Dirección General de Tráfico (DGT).
+      </p>
+      <a class="btn btn-sm" href="${KOFI_URL}" target="_blank" rel="noopener noreferrer">☕ Apoyar el desarrollo gratuito en Ko-fi</a>
+    </div>
   `;
 
   container.querySelectorAll('[data-license]').forEach((btn) => {
@@ -237,6 +278,11 @@ export function renderHomeView(state, actions) {
 
   container.querySelector('[data-open-signs]')?.addEventListener('click', () => {
     actions.setGuideTab('senales');
+    actions.navigate('temario');
+  });
+
+  container.querySelector('[data-open-maneuvers]')?.addEventListener('click', () => {
+    actions.setGuideTab('maniobras');
     actions.navigate('temario');
   });
 

@@ -1,8 +1,30 @@
-import { getTopicLabel } from '../core/config.js';
+import { GITHUB_REPO, getTopicLabel } from '../core/config.js';
 import { enrichGlossaryTerms } from '../data/glossary.js';
 import { SIGNS_SVG } from '../data/signsSvg.js';
 import { ICONS } from './icons.js';
 import { escapeHtml, formatTimer } from './utils.js';
+
+function buildIssueReportUrl(q) {
+  const title = encodeURIComponent(`[Pregunta ${q.id}] Errata o norma desactualizada`);
+  const body = encodeURIComponent(
+    `### Datos de la pregunta\n- **ID:** ${q.id}\n- **Versión:** ${q.content_version || 'desconocida'}\n- **Base legal:** ${q.law_ref || 'sin referencia'}\n\n### Enunciado\n> ${q.question_text}\n\n### ¿Qué está mal o ha cambiado?\n(Describe aquí la errata o la norma vigente)`
+  );
+  return `https://github.com/${GITHUB_REPO}/issues/new?title=${title}&body=${body}`;
+}
+
+function speakQuestion(q) {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+  try {
+    window.speechSynthesis.cancel();
+    const opts = q.options.map((o) => `Opción ${o.key}: ${o.text}`).join('. ');
+    const utter = new SpeechSynthesisUtterance(`${q.question_text}. ${opts}`);
+    utter.lang = 'es-ES';
+    utter.rate = 0.98;
+    window.speechSynthesis.speak(utter);
+  } catch {
+    // Ignore speech synthesis errors on restricted WebViews
+  }
+}
 
 export function renderExamView(session, callbacks) {
   const { exam, answers, flagged, currentIndex, remainingSeconds, result } = session;
@@ -18,12 +40,14 @@ export function renderExamView(session, callbacks) {
   const selectedKey = answers[q.id] ?? null;
   const isAnswered = selectedKey !== null;
   const isCorrect = isAnswered && selectedKey === q.correct_key;
-  const showInstantFeedback = !exam.blind && isAnswered;
+  const revealOnly = Boolean(exam.revealAnswer);
+  const showInstantFeedback = revealOnly || (!exam.blind && isAnswered);
   const isFlagged = Boolean(flagged[q.id]);
   const sign = q.sign_id ? SIGNS_SVG[q.sign_id] : null;
   const signSvgPath = q.sign_svg ? `./data/${q.sign_svg}` : null;
   const answeredCount = Object.keys(answers).length;
   const urgent = exam.durationSeconds > 0 && remainingSeconds <= 180;
+  const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
   container.innerHTML = `
     <div class="exam-header">
@@ -52,10 +76,17 @@ export function renderExamView(session, callbacks) {
     </div>
 
     <article class="card question-card" aria-labelledby="q-stem">
-      <div class="question-tags">
-        <span class="count-tag">${escapeHtml(getTopicLabel(exam.licenseType, q.topic))}</span>
-        ${q.is_update_2026 ? `<span class="count-tag accent">${q.sign_svg ? 'RD 465/2025' : 'Novedad 2026'}</span>` : ''}
-        ${!exam.blind && q.is_trap ? '<span class="count-tag warn">Pregunta trampa</span>' : ''}
+      <div class="question-tags" style="justify-content:space-between;align-items:center;">
+        <div class="flex-row" style="flex-wrap:wrap;gap:6px;">
+          <span class="count-tag">${escapeHtml(getTopicLabel(exam.licenseType, q.topic))}</span>
+          ${q.is_update_2026 ? `<span class="count-tag accent">${q.sign_svg ? 'RD 465/2025' : 'Novedad 2026'}</span>` : ''}
+          ${!exam.blind && q.is_trap ? '<span class="count-tag warn">Pregunta trampa</span>' : ''}
+          ${revealOnly ? '<span class="count-tag ok">Modo Repaso</span>' : ''}
+        </div>
+        <div class="flex-row" style="gap:6px;">
+          ${canSpeak ? `<button type="button" class="btn btn-sm btn-ghost" data-action="speak" title="Leer pregunta en voz alta">🔊 Leer</button>` : ''}
+          <a class="btn btn-sm btn-ghost" href="${escapeHtml(buildIssueReportUrl(q))}" target="_blank" rel="noopener noreferrer" title="Reportar error o norma desactualizada en GitHub">🚩 Reportar</a>
+        </div>
       </div>
 
       <h2 id="q-stem" class="question-text">${enrichGlossaryTerms(q.question_text)}</h2>
@@ -95,8 +126,9 @@ export function renderExamView(session, callbacks) {
 
       ${
         showInstantFeedback
-          ? `<div class="feedback-panel ${isCorrect ? 'ok' : 'wrong'}" role="status" aria-live="polite">
-              <div class="feedback-title">${isCorrect ? 'Correcto' : `Incorrecto · La respuesta correcta es ${escapeHtml(q.correct_key)}`}</div>
+          ? `<div class="feedback-panel ${revealOnly || isCorrect ? 'ok' : 'wrong'}" role="status" aria-live="polite">
+              <div class="feedback-title">${revealOnly ? `Respuesta correcta: ${escapeHtml(q.correct_key)}` : isCorrect ? 'Correcto' : `Incorrecto · La respuesta correcta es ${escapeHtml(q.correct_key)}`}</div>
+              ${q.plain_explanation ? `<div class="small" style="font-weight:600;margin-bottom:4px;">💡 Lectura fácil: ${escapeHtml(q.plain_explanation)}</div>` : ''}
               <p class="small">${enrichGlossaryTerms(q.explanation)}</p>
               <div class="trick-note"><strong>Regla para recordar:</strong> ${enrichGlossaryTerms(q.mnemonic_trick)}</div>
               <div class="xs muted">Base legal: ${enrichGlossaryTerms(q.law_ref)}</div>
@@ -150,6 +182,7 @@ export function renderExamView(session, callbacks) {
   container.querySelectorAll('[data-opt]').forEach((btn) => {
     btn.addEventListener('click', () => callbacks.onAnswer(q.id, btn.dataset.opt));
   });
+  container.querySelector('[data-action="speak"]')?.addEventListener('click', () => speakQuestion(q));
   container.querySelector('[data-action="prev"]')?.addEventListener('click', callbacks.onPrev);
   container.querySelector('[data-action="next"]')?.addEventListener('click', callbacks.onNext);
   container.querySelector('[data-action="finish"]')?.addEventListener('click', callbacks.onFinish);
@@ -260,8 +293,12 @@ function renderResultView(container, session, callbacks) {
                   <div class="small">
                     ${userAns ? `Tu respuesta: <strong>${escapeHtml(userAns)}</strong> · ` : 'Sin responder · '}Correcta: <strong>${escapeHtml(q.correct_key)} — ${escapeHtml(q.options.find((o) => o.key === q.correct_key)?.text || '')}</strong>
                   </div>
+                  ${q.plain_explanation ? `<div class="xs" style="font-weight:600;">💡 Lectura fácil: ${escapeHtml(q.plain_explanation)}</div>` : ''}
                   <p class="small muted">${enrichGlossaryTerms(q.explanation)}</p>
-                  <div class="xs"><strong>Regla:</strong> ${enrichGlossaryTerms(q.mnemonic_trick)} · <span class="muted">${enrichGlossaryTerms(q.law_ref)}</span></div>
+                  <div class="flex-between" style="flex-wrap:wrap;gap:6px;">
+                    <div class="xs"><strong>Regla:</strong> ${enrichGlossaryTerms(q.mnemonic_trick)} · <span class="muted">${enrichGlossaryTerms(q.law_ref)}</span></div>
+                    <a class="xs" href="${escapeHtml(buildIssueReportUrl(q))}" target="_blank" rel="noopener noreferrer">🚩 Reportar error</a>
+                  </div>
                 </article>`;
               })
               .join('')

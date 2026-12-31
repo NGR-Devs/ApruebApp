@@ -1,11 +1,48 @@
 import {
   APP_VERSION,
+  GITHUB_REPO,
   GITHUB_RELEASES_API,
   GITHUB_RELEASES_URL,
   LICENSE_ORDER,
 } from './config.js';
 import { sha256Hex } from './sha256.js';
 import { compareVersions, getManifest, saveBank, saveManifest } from './storage.js';
+
+const FETCH_TIMEOUT_MS = 15000;
+
+/**
+ * Wraps fetch with an AbortController timeout so slow/blocked redirects
+ * on Android WebView never leave the UI stuck in "Descargando…".
+ */
+async function fetchWithTimeout(fetchFn, url, options = {}, timeoutMs = FETCH_TIMEOUT_MS) {
+  if (typeof AbortController === 'undefined') {
+    return fetchFn(url, options);
+  }
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetchFn(url, { ...options, signal: controller.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/**
+ * Fetches a release asset with fallback to raw.githubusercontent.com when
+ * GitHub's 302 redirect to objects.githubusercontent.com fails (e.g. CORS in Android WebView).
+ */
+async function fetchAssetWithFallback(fetchFn, primaryUrl, fallbackUrl) {
+  try {
+    const resp = await fetchWithTimeout(fetchFn, primaryUrl, { cache: 'no-cache' });
+    if (resp && resp.ok) return resp;
+  } catch {
+    // Fall through to raw GitHub fallback
+  }
+  if (fallbackUrl) {
+    return fetchWithTimeout(fetchFn, fallbackUrl, { cache: 'no-cache' });
+  }
+  throw new Error('asset_fetch_failed');
+}
 
 /**
  * Checks GitHub Releases for a newer app APK release and/or manifest.json and
@@ -32,7 +69,7 @@ export async function syncBanksFromGitHub({
   notify('Consultando la última versión en GitHub Releases…');
   let releaseResp;
   try {
-    releaseResp = await fetchFn(GITHUB_RELEASES_API, {
+    releaseResp = await fetchWithTimeout(fetchFn, GITHUB_RELEASES_API, {
       headers: { Accept: 'application/vnd.github+json' },
       cache: 'no-cache',
     });
@@ -59,9 +96,23 @@ export async function syncBanksFromGitHub({
     };
   }
 
-  const release = await releaseResp.json();
+  let release;
+  try {
+    release = await releaseResp.json();
+  } catch {
+    return {
+      status: 'error',
+      message: 'La respuesta de GitHub Releases no es válida. Inténtalo más tarde.',
+      updated: [],
+    };
+  }
+
   const assets = Array.isArray(release.assets) ? release.assets : [];
-  const remoteAppVersion = String(release.tag_name || '').replace(/^v/i, '');
+  const tagName = String(release.tag_name || '');
+  const remoteAppVersion = tagName.replace(/^v/i, '');
+  const rawBaseUrl = tagName
+    ? `https://raw.githubusercontent.com/${GITHUB_REPO}/${encodeURIComponent(tagName)}/public/data`
+    : null;
   const apkAsset =
     assets.find((a) => a.name === 'ApruebApp.apk') ||
     assets.find((a) => typeof a.name === 'string' && a.name.endsWith('.apk'));
@@ -71,7 +122,7 @@ export async function syncBanksFromGitHub({
     ? {
         available: true,
         version: remoteAppVersion,
-        tagName: release.tag_name,
+        tagName,
         apkUrl: apkAsset?.browser_download_url || release.html_url || GITHUB_RELEASES_URL,
         releaseUrl: release.html_url || GITHUB_RELEASES_URL,
       }
@@ -89,23 +140,49 @@ export async function syncBanksFromGitHub({
     }
     return {
       status: 'no_manifest',
-      message: `La release ${release.tag_name || ''} no incluye manifest.json de datos.`,
+      message: `La release ${tagName || ''} no incluye manifest.json de datos.`,
       updated: [],
       appUpdate,
     };
   }
 
   notify('Descargando manifest.json remoto…');
-  const mResp = await fetchFn(manifestAsset.browser_download_url, { cache: 'no-cache' });
-  if (!mResp.ok) {
+  let mResp;
+  try {
+    mResp = await fetchAssetWithFallback(
+      fetchFn,
+      manifestAsset.browser_download_url,
+      rawBaseUrl ? `${rawBaseUrl}/manifest.json` : null
+    );
+  } catch {
     return {
       status: 'error',
-      message: 'No se pudo descargar el manifest.json de la release.',
+      message: 'No se pudo descargar el manifest.json remoto (tiempo de espera agotado o bloqueo CORS en WebView).',
       updated: [],
       appUpdate,
     };
   }
-  const remoteManifest = await mResp.json();
+  if (!mResp.ok) {
+    return {
+      status: 'error',
+      message: `No se pudo descargar el manifest.json de la release (HTTP ${mResp.status}).`,
+      updated: [],
+      appUpdate,
+    };
+  }
+
+  let remoteManifest;
+  try {
+    remoteManifest = await mResp.json();
+  } catch {
+    return {
+      status: 'error',
+      message: 'El archivo manifest.json remoto no es un JSON válido.',
+      updated: [],
+      appUpdate,
+    };
+  }
+
   const localManifest = (await getManifest()) || { schema_version: '0.0.0', assets: {} };
 
   const versionDiff = compareVersions(remoteManifest.schema_version, localManifest.schema_version);
@@ -143,14 +220,28 @@ export async function syncBanksFromGitHub({
     if (!fileAsset?.browser_download_url) {
       return {
         status: 'error',
-        message: `Falta el archivo ${meta.file} en la release ${release.tag_name || ''}.`,
+        message: `Falta el archivo ${meta.file} en la release ${tagName || ''}.`,
         updated: [],
         appUpdate,
       };
     }
 
     notify(`Descargando y verificando ${meta.file}…`);
-    const fileResp = await fetchFn(fileAsset.browser_download_url, { cache: 'no-cache' });
+    let fileResp;
+    try {
+      fileResp = await fetchAssetWithFallback(
+        fetchFn,
+        fileAsset.browser_download_url,
+        rawBaseUrl ? `${rawBaseUrl}/${encodeURIComponent(meta.file)}` : null
+      );
+    } catch {
+      return {
+        status: 'error',
+        message: `No se pudo descargar ${meta.file}. Comprueba tu conexión e inténtalo de nuevo.`,
+        updated: [],
+        appUpdate,
+      };
+    }
     if (!fileResp.ok) {
       return {
         status: 'error',
@@ -170,7 +261,17 @@ export async function syncBanksFromGitHub({
       };
     }
 
-    const parsed = JSON.parse(rawText);
+    let parsed;
+    try {
+      parsed = JSON.parse(rawText);
+    } catch {
+      return {
+        status: 'error',
+        message: `El archivo ${meta.file} no contiene un JSON válido.`,
+        updated: [],
+        appUpdate,
+      };
+    }
     if (!Array.isArray(parsed) || parsed.length === 0) {
       return {
         status: 'error',

@@ -9,9 +9,18 @@
     "sign_id": null,
     "question_text": "Fuera de poblado, en una carretera convencional limitada a 90 km/h, ¿a qué velocidad máxima puede adelantar un turismo a un ciclista?",
     "options": [
-      { "key": "A", "text": "A 70 km/h como máximo, reduciendo al menos 20 km/h el límite de la vía." },
-      { "key": "B", "text": "A 90 km/h, sin poder superarlo pero sin obligación de reducirlo." },
-      { "key": "C", "text": "A 110 km/h, usando el margen de 20 km/h para adelantar." }
+      {
+        "key": "A",
+        "text": "A 70 km/h como máximo, reduciendo al menos 20 km/h el límite de la vía."
+      },
+      {
+        "key": "B",
+        "text": "A 90 km/h, sin poder superarlo pero sin obligación de reducirlo."
+      },
+      {
+        "key": "C",
+        "text": "A 110 km/h, usando el margen de 20 km/h para adelantar."
+      }
     ],
     "correct_key": "A",
     "explanation": "El RD 518/2026 (en vigor desde el 1 de octubre de 2026) exige reducir la velocidad al menos 20 km/h por debajo del límite de la vía al adelantar a ciclistas fuera de poblado, además de mantener 1,5 m de separación lateral.",
@@ -28,9 +37,18 @@
     "sign_id": null,
     "question_text": "Circula con su turismo por una vía urbana de dos carriles en su sentido, pero el carril derecho está reservado a bus-taxi. ¿Cuál es su límite genérico?",
     "options": [
-      { "key": "A", "text": "50 km/h, porque la calzada tiene dos carriles en ese sentido." },
-      { "key": "B", "text": "30 km/h, porque solo un carril es utilizable por turismos." },
-      { "key": "C", "text": "20 km/h, al coexistir con transporte público." }
+      {
+        "key": "A",
+        "text": "50 km/h, porque la calzada tiene dos carriles en ese sentido."
+      },
+      {
+        "key": "B",
+        "text": "30 km/h, porque solo un carril es utilizable por turismos."
+      },
+      {
+        "key": "C",
+        "text": "20 km/h, al coexistir con transporte público."
+      }
     ],
     "correct_key": "B",
     "explanation": "Para aplicar la regla 20/30/50 en ciudad no cuentan los carriles reservados (bus-taxi o bici). Al quedar solo un carril utilizable por turismos en su sentido, el límite es de 30 km/h.",
@@ -47,9 +65,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la velocidad máxima genérica para cualquier vehículo en una travesía, salvo señalización específica?",
     "options": [
-      { "key": "A", "text": "30 km/h si solo tiene un carril por sentido." },
-      { "key": "B", "text": "90 km/h por ser continuación de carretera convencional." },
-      { "key": "C", "text": "50 km/h con carácter general." }
+      {
+        "key": "A",
+        "text": "30 km/h si solo tiene un carril por sentido."
+      },
+      {
+        "key": "B",
+        "text": "90 km/h por ser continuación de carretera convencional."
+      },
+      {
+        "key": "C",
+        "text": "50 km/h con carácter general."
+      }
     ],
     "correct_key": "C",
     "explanation": "En las travesías el límite genérico es siempre de 50 km/h, independientemente del número de carriles por sentido, salvo que una señal fije otro límite inferior o superior.",
@@ -66,9 +93,18 @@
     "sign_id": null,
     "question_text": "¿A qué velocidad máxima puede circular un turismo con remolque ligero por una autopista que discurre dentro de poblado?",
     "options": [
-      { "key": "A", "text": "50 km/h." },
-      { "key": "B", "text": "90 km/h." },
-      { "key": "C", "text": "80 km/h." }
+      {
+        "key": "A",
+        "text": "50 km/h."
+      },
+      {
+        "key": "B",
+        "text": "90 km/h."
+      },
+      {
+        "key": "C",
+        "text": "80 km/h."
+      }
     ],
     "correct_key": "C",
     "explanation": "En autopistas y autovías dentro de poblado el límite genérico es de 80 km/h para todos los vehículos (incluidos turismos con remolque), salvo señalización en contrario.",
@@ -85,9 +121,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la velocidad máxima genérica de un turismo con remolque de 750 kg de MMA en una carretera convencional?",
     "options": [
-      { "key": "A", "text": "80 km/h." },
-      { "key": "B", "text": "90 km/h." },
-      { "key": "C", "text": "70 km/h." }
+      {
+        "key": "A",
+        "text": "80 km/h."
+      },
+      {
+        "key": "B",
+        "text": "90 km/h."
+      },
+      {
+        "key": "C",
+        "text": "70 km/h."
+      }
     ],
     "correct_key": "A",
     "explanation": "Todo vehículo que arrastre un remolque (ligero o pesado) pertenece al grupo inferior de velocidades: 90 km/h en autopista/autovía y 80 km/h en carretera convencional.",
@@ -104,9 +149,18 @@
     "sign_id": null,
     "question_text": "Un turismo desea adelantar a un camión en una carretera convencional de un carril por sentido con límite de 90 km/h. ¿Puede alcanzar los 110 km/h?",
     "options": [
-      { "key": "A", "text": "Sí, si la visibilidad es buena y no viene tráfico de frente." },
-      { "key": "B", "text": "No, el margen de +20 km/h para adelantar quedó suprimido." },
-      { "key": "C", "text": "Solo si el camión circula por debajo de 70 km/h." }
+      {
+        "key": "A",
+        "text": "Sí, si la visibilidad es buena y no viene tráfico de frente."
+      },
+      {
+        "key": "B",
+        "text": "No, el margen de +20 km/h para adelantar quedó suprimido."
+      },
+      {
+        "key": "C",
+        "text": "Solo si el camión circula por debajo de 70 km/h."
+      }
     ],
     "correct_key": "B",
     "explanation": "Desde la reforma de marzo de 2022, los turismos y motocicletas ya no pueden rebasar en 20 km/h el límite genérico de las carreteras convencionales para adelantar.",
@@ -123,9 +177,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la velocidad máxima genérica de una furgoneta en autopista?",
     "options": [
-      { "key": "A", "text": "90 km/h." },
-      { "key": "B", "text": "100 km/h." },
-      { "key": "C", "text": "120 km/h." }
+      {
+        "key": "A",
+        "text": "90 km/h."
+      },
+      {
+        "key": "B",
+        "text": "100 km/h."
+      },
+      {
+        "key": "C",
+        "text": "120 km/h."
+      }
     ],
     "correct_key": "A",
     "explanation": "Los furgones y furgonetas tienen un límite máximo genérico de 90 km/h en autopista/autovía y 80 km/h en carretera convencional, no de 100 km/h (que corresponde a autobuses, mixtos y derivados de turismo).",
@@ -142,9 +205,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la velocidad máxima en carretera convencional para un cuadriciclo NO ligero?",
     "options": [
-      { "key": "A", "text": "45 km/h." },
-      { "key": "B", "text": "90 km/h." },
-      { "key": "C", "text": "70 km/h." }
+      {
+        "key": "A",
+        "text": "45 km/h."
+      },
+      {
+        "key": "B",
+        "text": "90 km/h."
+      },
+      {
+        "key": "C",
+        "text": "70 km/h."
+      }
     ],
     "correct_key": "C",
     "explanation": "El cuadriciclo ligero se equipara a ciclomotor (máximo 45 km/h). El cuadriciclo no ligero tiene limitada su velocidad máxima a 70 km/h fuera de poblado.",
@@ -161,9 +233,18 @@
     "sign_id": null,
     "question_text": "¿Qué velocidad máxima tiene un pick-up en autopista y en carretera convencional?",
     "options": [
-      { "key": "A", "text": "100 km/h en autopista y 90 km/h en convencional." },
-      { "key": "B", "text": "120 km/h en autopista y 90 km/h en convencional." },
-      { "key": "C", "text": "90 km/h en autopista y 80 km/h en convencional." }
+      {
+        "key": "A",
+        "text": "100 km/h en autopista y 90 km/h en convencional."
+      },
+      {
+        "key": "B",
+        "text": "120 km/h en autopista y 90 km/h en convencional."
+      },
+      {
+        "key": "C",
+        "text": "90 km/h en autopista y 80 km/h en convencional."
+      }
     ],
     "correct_key": "B",
     "explanation": "Los vehículos pick-up comparten el grupo superior de velocidades con turismos, motocicletas y autocaravanas de hasta 3.500 kg de MMA: 120 km/h en autopista/autovía y 90 km/h en convencional.",
@@ -180,9 +261,18 @@
     "sign_id": null,
     "question_text": "En una calle urbana con plataforma única de calzada y acera al mismo nivel, ¿cuál es el límite genérico de velocidad?",
     "options": [
-      { "key": "A", "text": "20 km/h." },
-      { "key": "B", "text": "30 km/h." },
-      { "key": "C", "text": "10 km/h." }
+      {
+        "key": "A",
+        "text": "20 km/h."
+      },
+      {
+        "key": "B",
+        "text": "30 km/h."
+      },
+      {
+        "key": "C",
+        "text": "10 km/h."
+      }
     ],
     "correct_key": "A",
     "explanation": "Cuando no hay separación en altura entre acera y calzada (plataforma única), la velocidad máxima genérica es de 20 km/h para proteger a los peatones.",
@@ -199,9 +289,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la velocidad mínima anormalmente reducida en autopista o autovía para un turismo, salvo causa justificada?",
     "options": [
-      { "key": "A", "text": "50 km/h." },
-      { "key": "B", "text": "60 km/h." },
-      { "key": "C", "text": "45 km/h." }
+      {
+        "key": "A",
+        "text": "50 km/h."
+      },
+      {
+        "key": "B",
+        "text": "60 km/h."
+      },
+      {
+        "key": "C",
+        "text": "45 km/h."
+      }
     ],
     "correct_key": "B",
     "explanation": "En autopistas y autovías la velocidad mínima es de 60 km/h para todos los vehículos, independientemente de su velocidad máxima genérica.",
@@ -218,9 +317,18 @@
     "sign_id": null,
     "question_text": "¿A qué velocidad máxima puede circular un vehículo mixto adaptable en autovía?",
     "options": [
-      { "key": "A", "text": "90 km/h." },
-      { "key": "B", "text": "120 km/h." },
-      { "key": "C", "text": "100 km/h." }
+      {
+        "key": "A",
+        "text": "90 km/h."
+      },
+      {
+        "key": "B",
+        "text": "120 km/h."
+      },
+      {
+        "key": "C",
+        "text": "100 km/h."
+      }
     ],
     "correct_key": "C",
     "explanation": "Los autobuses, vehículos derivados de turismo y vehículos mixtos adaptables tienen un límite genérico de 100 km/h en autopista/autovía y 90 km/h en carretera convencional.",
@@ -237,9 +345,18 @@
     "sign_id": null,
     "question_text": "Un vehículo especial que carece de señalización de frenado no puede superar en ningún caso:",
     "options": [
-      { "key": "A", "text": "25 km/h." },
-      { "key": "B", "text": "40 km/h." },
-      { "key": "C", "text": "70 km/h." }
+      {
+        "key": "A",
+        "text": "25 km/h."
+      },
+      {
+        "key": "B",
+        "text": "40 km/h."
+      },
+      {
+        "key": "C",
+        "text": "70 km/h."
+      }
     ],
     "correct_key": "A",
     "explanation": "Los vehículos especiales que no disponen de luz de freno, arrastran remolque o son motocultores tienen limitada su velocidad máxima a 25 km/h.",
@@ -256,16 +373,24 @@
     "sign_id": null,
     "question_text": "En una carretera convencional fuera de poblado con separación física entre ambos sentidos, el titular de la vía puede fijar un límite de hasta:",
     "options": [
-      { "key": "A", "text": "120 km/h para todos los vehículos." },
-      { "key": "B", "text": "100 km/h para turismos, motos y pick-up." },
-      { "key": "C", "text": "110 km/h para turismos." }
+      {
+        "key": "A",
+        "text": "120 km/h para todos los vehículos."
+      },
+      {
+        "key": "B",
+        "text": "100 km/h para turismos, motos y pick-up."
+      },
+      {
+        "key": "C",
+        "text": "110 km/h para turismos."
+      }
     ],
     "correct_key": "B",
     "explanation": "Cuando una carretera convencional cuenta con separación física de los dos sentidos de circulación, la autoridad titular puede elevar la velocidad máxima de turismos y motocicletas hasta 100 km/h mediante señal.",
     "mnemonic_trick": "Convencional con mediana física puede subir de 90 a 100 si lo marca la señal.",
     "content_version": "2026.12.1"
   },
-
   {
     "id": "B-SEN-001",
     "license_type": "B",
@@ -276,9 +401,18 @@
     "sign_id": "r2_amarillo",
     "question_text": "Se aproxima a un cruce con un semáforo amarillo intermitente y, en el mismo poste, una señal vertical de STOP. ¿Cómo debe actuar?",
     "options": [
-      { "key": "A", "text": "Respetar la señal de STOP y detenerse antes de la línea de detención." },
-      { "key": "B", "text": "Pasar con precaución sin detenerse porque el semáforo prevalece." },
-      { "key": "C", "text": "Detenerse solo si circulan peatones." }
+      {
+        "key": "A",
+        "text": "Respetar la señal de STOP y detenerse antes de la línea de detención."
+      },
+      {
+        "key": "B",
+        "text": "Pasar con precaución sin detenerse porque el semáforo prevalece."
+      },
+      {
+        "key": "C",
+        "text": "Detenerse solo si circulan peatones."
+      }
     ],
     "correct_key": "A",
     "explanation": "La luz amarilla intermitente advierte precaución pero no exime de cumplir otras señales. En presencia de un STOP, debes detenerte obligatoriamente; solo un semáforo verde fijo prevalecería sobre la señal vertical.",
@@ -295,9 +429,18 @@
     "sign_id": "r108",
     "question_text": "Ante la señal R-108 (prohibida la entrada a vehículos con remolque que no sea semirremolque o de un solo eje), ¿puede entrar un turismo con remolque de un solo eje de 2,5 t?",
     "options": [
-      { "key": "A", "text": "No, si supera las 2 t de MMA." },
-      { "key": "B", "text": "No, ningún vehículo con remolque puede pasar." },
-      { "key": "C", "text": "Sí, la prohibición no afecta a remolques de un solo eje ni a semirremolques." }
+      {
+        "key": "A",
+        "text": "No, si supera las 2 t de MMA."
+      },
+      {
+        "key": "B",
+        "text": "No, ningún vehículo con remolque puede pasar."
+      },
+      {
+        "key": "C",
+        "text": "Sí, la prohibición no afecta a remolques de un solo eje ni a semirremolques."
+      }
     ],
     "correct_key": "C",
     "explanation": "Si la señal R-108 no lleva cifra adicional que limite el remolque permitido, se exceptúan los semirremolques y los remolques de un solo eje.",
@@ -314,9 +457,18 @@
     "sign_id": "r301_p1",
     "question_text": "Encuentra en el mismo poste una señal de peligro y debajo un límite de 60 km/h, precedidos de prohibido adelantar. Al superar el peligro, ¿qué finaliza?",
     "options": [
-      { "key": "A", "text": "Tanto el límite de 60 km/h como la prohibición de adelantar." },
-      { "key": "B", "text": "Únicamente la limitación de velocidad de 60 km/h." },
-      { "key": "C", "text": "Ninguna hasta llegar a la señal de fin de prohibiciones." }
+      {
+        "key": "A",
+        "text": "Tanto el límite de 60 km/h como la prohibición de adelantar."
+      },
+      {
+        "key": "B",
+        "text": "Únicamente la limitación de velocidad de 60 km/h."
+      },
+      {
+        "key": "C",
+        "text": "Ninguna hasta llegar a la señal de fin de prohibiciones."
+      }
     ],
     "correct_key": "B",
     "explanation": "Cuando una señal de prohibición de velocidad máxima comparte poste con una de peligro, el límite termina al finalizar el peligro señalado. Esto solo aplica a la velocidad, no a otras prohibiciones como adelantar.",
@@ -333,9 +485,18 @@
     "sign_id": "r201_tonelaje",
     "question_text": "La señal R-201 muestra únicamente la cifra «5,5 t» dentro de un círculo rojo sin dibujo de camión. ¿A qué se refiere?",
     "options": [
-      { "key": "A", "text": "A la masa máxima autorizada (MMA) que figure en la ficha técnica." },
-      { "key": "B", "text": "A la tara en vacío del vehículo." },
-      { "key": "C", "text": "A la masa real en carga en el momento de pasar." }
+      {
+        "key": "A",
+        "text": "A la masa máxima autorizada (MMA) que figure en la ficha técnica."
+      },
+      {
+        "key": "B",
+        "text": "A la tara en vacío del vehículo."
+      },
+      {
+        "key": "C",
+        "text": "A la masa real en carga en el momento de pasar."
+      }
     ],
     "correct_key": "C",
     "explanation": "Cuando la señal de restricción de peso muestra solo una cifra sin silueta de camión, limita la masa en carga (peso real en ese instante). Si aparece el dibujo del camión junto a la cifra, se refiere a la MMA documental.",
@@ -352,9 +513,18 @@
     "sign_id": null,
     "question_text": "En el orden de prioridad entre señales, ¿qué prevalece si una marca vial longitudinal contradice una señal vertical de prohibición?",
     "options": [
-      { "key": "A", "text": "La señal vertical." },
-      { "key": "B", "text": "La marca vial." },
-      { "key": "C", "text": "La que sea más restrictiva." }
+      {
+        "key": "A",
+        "text": "La señal vertical."
+      },
+      {
+        "key": "B",
+        "text": "La marca vial."
+      },
+      {
+        "key": "C",
+        "text": "La que sea más restrictiva."
+      }
     ],
     "correct_key": "A",
     "explanation": "El orden jerárquico es: 1.º Agentes, 2.º Señalización circunstancial y balizamiento, 3.º Semáforos, 4.º Señales verticales y 5.º Marcas viales. La señal vertical prevalece sobre la marca en el asfalto.",
@@ -371,9 +541,18 @@
     "sign_id": null,
     "question_text": "¿Qué ordena un agente de circulación al emitir toques cortos y frecuentes con su silbato?",
     "options": [
-      { "key": "A", "text": "Aumentar la velocidad." },
-      { "key": "B", "text": "Detener el vehículo." },
-      { "key": "C", "text": "Reanudar la marcha." }
+      {
+        "key": "A",
+        "text": "Aumentar la velocidad."
+      },
+      {
+        "key": "B",
+        "text": "Detener el vehículo."
+      },
+      {
+        "key": "C",
+        "text": "Reanudar la marcha."
+      }
     ],
     "correct_key": "B",
     "explanation": "Según el Art. 143 RGCir, los toques cortos y frecuentes con silbato ordenan detenerse; un toque largo ordena reanudar la marcha.",
@@ -390,9 +569,18 @@
     "sign_id": "s430_450",
     "question_text": "Según el catálogo oficial de señales de identificación de carreteras (S-430, S-440 y S-450), ¿de qué color suele ser el fondo de una carretera autonómica de primer, segundo y tercer nivel?",
     "options": [
-      { "key": "A", "text": "Verde, azul y rojo." },
-      { "key": "B", "text": "Amarillo, blanco y azul." },
-      { "key": "C", "text": "Naranja (1.er nivel), marrón (2.º nivel) y amarillo (3.er nivel)." }
+      {
+        "key": "A",
+        "text": "Verde, azul y rojo."
+      },
+      {
+        "key": "B",
+        "text": "Amarillo, blanco y azul."
+      },
+      {
+        "key": "C",
+        "text": "Naranja (1.er nivel), marrón (2.º nivel) y amarillo (3.er nivel)."
+      }
     ],
     "correct_key": "C",
     "explanation": "En el catálogo del RGCir, S-430 (naranja) identifica 1.er nivel, S-440 (marrón) 2.º nivel y S-450 (amarillo) 3.er nivel. Conviene recordar que pueden existir variantes según la comunidad autónoma.",
@@ -409,9 +597,18 @@
     "sign_id": "r101_r400",
     "question_text": "¿Qué diferencia existe entre una señal redonda roja de prohibición y una azul de obligación con un mismo pictograma de vehículo agrícola?",
     "options": [
-      { "key": "A", "text": "La roja afecta a todos los vehículos agrícolas; la azul solo a tractores agrícolas." },
-      { "key": "B", "text": "Ambas se aplican exactamente al mismo grupo de vehículos." },
-      { "key": "C", "text": "La azul incluye también a todos los vehículos de obras." }
+      {
+        "key": "A",
+        "text": "La roja afecta a todos los vehículos agrícolas; la azul solo a tractores agrícolas."
+      },
+      {
+        "key": "B",
+        "text": "Ambas se aplican exactamente al mismo grupo de vehículos."
+      },
+      {
+        "key": "C",
+        "text": "La azul incluye también a todos los vehículos de obras."
+      }
     ],
     "correct_key": "A",
     "explanation": "Regla general de señales circulares: el círculo rojo de prohibición abarca al grupo amplio (todos los de motor o todos los agrícolas), mientras el azul de obligación se ciñe al subgrupo específico (automóviles o tractores agrícolas).",
@@ -428,9 +625,18 @@
     "sign_id": null,
     "question_text": "En un estrechamiento sin señales de prioridad donde se encuentran un turismo y un camión rígido, ambos sin dificultad parecida para maniobrar, ¿quién pasa primero?",
     "options": [
-      { "key": "A", "text": "El turismo por tener mayor agilidad." },
-      { "key": "B", "text": "El camión, por tener mayor dificultad de maniobra." },
-      { "key": "C", "text": "El que circule en sentido descendente." }
+      {
+        "key": "A",
+        "text": "El turismo por tener mayor agilidad."
+      },
+      {
+        "key": "B",
+        "text": "El camión, por tener mayor dificultad de maniobra."
+      },
+      {
+        "key": "C",
+        "text": "El que circule en sentido descendente."
+      }
     ],
     "correct_key": "B",
     "explanation": "A falta de señalización y cuando no sea evidente quién entró primero, tiene preferencia el vehículo con mayor dificultad de maniobra (camiones y vehículos de mayores dimensiones tienen prioridad frente a turismos). En pendiente, la preferencia es del que sube salvo que tenga apartadero.",
@@ -447,9 +653,18 @@
     "sign_id": null,
     "question_text": "En una intersección sin señalizar entre una vía pavimentada y un camino sin pavimentar, ¿quién tiene prioridad de paso?",
     "options": [
-      { "key": "A", "text": "El vehículo que salga por la derecha aunque venga del camino." },
-      { "key": "B", "text": "El vehículo que circule a mayor velocidad." },
-      { "key": "C", "text": "El vehículo que circula por la vía pavimentada." }
+      {
+        "key": "A",
+        "text": "El vehículo que salga por la derecha aunque venga del camino."
+      },
+      {
+        "key": "B",
+        "text": "El vehículo que circule a mayor velocidad."
+      },
+      {
+        "key": "C",
+        "text": "El vehículo que circula por la vía pavimentada."
+      }
     ],
     "correct_key": "C",
     "explanation": "La regla de prioridad a la derecha tiene excepciones: los vehículos que circulan por vía pavimentada tienen preferencia sobre los que acceden desde una vía sin pavimentar.",
@@ -466,9 +681,18 @@
     "sign_id": null,
     "question_text": "Aun teniendo el semáforo en verde, ¿cuándo está prohibido entrar en una intersección o paso de peatones?",
     "options": [
-      { "key": "A", "text": "Cuando sea previsible quedar detenido obstruyendo la circulación transversal." },
-      { "key": "B", "text": "Cuando circulen motocicletas por delante." },
-      { "key": "C", "text": "Solo si hay señal vertical de STOP junto al semáforo." }
+      {
+        "key": "A",
+        "text": "Cuando sea previsible quedar detenido obstruyendo la circulación transversal."
+      },
+      {
+        "key": "B",
+        "text": "Cuando circulen motocicletas por delante."
+      },
+      {
+        "key": "C",
+        "text": "Solo si hay señal vertical de STOP junto al semáforo."
+      }
     ],
     "correct_key": "A",
     "explanation": "Incluso con prioridad o luz verde, está prohibido penetrar en un cruce o paso si por las condiciones del tráfico se prevé quedar inmovilizado impidiendo el paso a otros vehículos o peatones.",
@@ -485,9 +709,18 @@
     "sign_id": null,
     "question_text": "Si dos señales del mismo tipo (por ejemplo, dos señales verticales) entran en contradicción en un mismo punto, ¿cuál debe obedecerse?",
     "options": [
-      { "key": "A", "text": "La más antigua." },
-      { "key": "B", "text": "La más restrictiva." },
-      { "key": "C", "text": "La situada más a la derecha." }
+      {
+        "key": "A",
+        "text": "La más antigua."
+      },
+      {
+        "key": "B",
+        "text": "La más restrictiva."
+      },
+      {
+        "key": "C",
+        "text": "La situada más a la derecha."
+      }
     ],
     "correct_key": "B",
     "explanation": "Ante contradicción entre señales del mismo rango o prioridad, el conductor debe obedecer siempre la más restrictiva.",
@@ -504,9 +737,18 @@
     "sign_id": null,
     "question_text": "¿Qué significa una marca vial amarilla en zigzag junto al bordillo?",
     "options": [
-      { "key": "A", "text": "Prohibición de estacionar, permitiéndose parar si no se obstaculiza." },
-      { "key": "B", "text": "Prohibición tanto de parar como de estacionar." },
-      { "key": "C", "text": "Zona exclusiva de carga y descarga nocturna." }
+      {
+        "key": "A",
+        "text": "Prohibición de estacionar, permitiéndose parar si no se obstaculiza."
+      },
+      {
+        "key": "B",
+        "text": "Prohibición tanto de parar como de estacionar."
+      },
+      {
+        "key": "C",
+        "text": "Zona exclusiva de carga y descarga nocturna."
+      }
     ],
     "correct_key": "A",
     "explanation": "La línea amarilla en zigzag (y la amarilla discontinua) prohíben el estacionamiento, no la parada. La amarilla continua prohíbe ambas (parar y estacionar).",
@@ -523,16 +765,24 @@
     "sign_id": null,
     "question_text": "La señal de prioridad R-2 (STOP) con luz roja fija de un semáforo encima, ¿qué indica cuando el semáforo cambia a verde fijo?",
     "options": [
-      { "key": "A", "text": "Debe realizarse el STOP igualmente." },
-      { "key": "B", "text": "Prevalece el semáforo verde y no es necesario detenerse ante el STOP." },
-      { "key": "C", "text": "Debe cederse el paso solo a la izquierda." }
+      {
+        "key": "A",
+        "text": "Debe realizarse el STOP igualmente."
+      },
+      {
+        "key": "B",
+        "text": "Prevalece el semáforo verde y no es necesario detenerse ante el STOP."
+      },
+      {
+        "key": "C",
+        "text": "Debe cederse el paso solo a la izquierda."
+      }
     ],
     "correct_key": "B",
     "explanation": "En la jerarquía de señales los semáforos están por encima de las señales verticales. Con verde fijo prevalece el semáforo.",
     "mnemonic_trick": "Verde fijo apaga al STOP; amarillo intermitente lo mantiene vivo.",
     "content_version": "2026.12.1"
   },
-
   {
     "id": "B-ALU-001",
     "license_type": "B",
@@ -543,9 +793,18 @@
     "sign_id": null,
     "question_text": "¿En qué caso de lluvia es obligatorio encender la luz antiniebla trasera?",
     "options": [
-      { "key": "A", "text": "Con lluvia intensa normal." },
-      { "key": "B", "text": "Solo con lluvia muy intensa." },
-      { "key": "C", "text": "Con cualquier precipitación fuera de poblado." }
+      {
+        "key": "A",
+        "text": "Con lluvia intensa normal."
+      },
+      {
+        "key": "B",
+        "text": "Solo con lluvia muy intensa."
+      },
+      {
+        "key": "C",
+        "text": "Con cualquier precipitación fuera de poblado."
+      }
     ],
     "correct_key": "B",
     "explanation": "La luz antiniebla trasera solo es obligatoria en condiciones especialmente desfavorables: niebla espesa, fuerte nevada, nubes densas de polvo o humo y lluvia MUY intensa (con lluvia intensa normal solo se permite la delantera).",
@@ -562,9 +821,18 @@
     "sign_id": "v16",
     "question_text": "Su turismo sufre una avería de noche en el arcén de una vía interurbana. Además de activar la baliza V-16 conectada y las luces de emergencia, ¿qué alumbrado debe mantener encendido?",
     "options": [
-      { "key": "A", "text": "La luz de cruce." },
-      { "key": "B", "text": "La luz antiniebla trasera." },
-      { "key": "C", "text": "La luz de posición." }
+      {
+        "key": "A",
+        "text": "La luz de cruce."
+      },
+      {
+        "key": "B",
+        "text": "La luz antiniebla trasera."
+      },
+      {
+        "key": "C",
+        "text": "La luz de posición."
+      }
     ],
     "correct_key": "C",
     "explanation": "Todo vehículo inmovilizado entre la puesta y la salida del sol en calzada o arcén fuera de poblado debe mantener encendidas las luces de posición, además de señalizar la avería con la V-16 conectada (obligatoria desde enero de 2026) y emergencia si procede.",
@@ -581,9 +849,18 @@
     "sign_id": null,
     "question_text": "Al entrar en un túnel iluminado de día con su turismo, ¿qué alumbrado es obligatorio llevar encendido como mínimo?",
     "options": [
-      { "key": "A", "text": "Luz de posición y luz de cruce (corto alcance)." },
-      { "key": "B", "text": "Solo las luces de circulación diurna (DRL)." },
-      { "key": "C", "text": "Luz de largo alcance si no viene nadie de frente." }
+      {
+        "key": "A",
+        "text": "Luz de posición y luz de cruce (corto alcance)."
+      },
+      {
+        "key": "B",
+        "text": "Solo las luces de circulación diurna (DRL)."
+      },
+      {
+        "key": "C",
+        "text": "Luz de largo alcance si no viene nadie de frente."
+      }
     ],
     "correct_key": "A",
     "explanation": "En todos los túneles, pasos inferiores y tramos afectados por la señal S-5, aunque estén iluminados y sea de día, debe encenderse la luz de posición y la de cruce.",
@@ -600,9 +877,18 @@
     "sign_id": null,
     "question_text": "¿Cuándo se permite encender la luz de largo alcance (carretera) dentro de poblado?",
     "options": [
-      { "key": "A", "text": "Cuando sea de noche y no haya tráfico de frente." },
-      { "key": "B", "text": "Nunca, está prohibida en cualquier vía urbana o travesía." },
-      { "key": "C", "text": "Solo en calles estrechas con curvas sin visibilidad." }
+      {
+        "key": "A",
+        "text": "Cuando sea de noche y no haya tráfico de frente."
+      },
+      {
+        "key": "B",
+        "text": "Nunca, está prohibida en cualquier vía urbana o travesía."
+      },
+      {
+        "key": "C",
+        "text": "Solo en calles estrechas con curvas sin visibilidad."
+      }
     ],
     "correct_key": "B",
     "explanation": "La luz de largo alcance está prohibida en poblado y en travesías, incluso aunque estén insuficientemente iluminadas, salvo para advertencias ópticas breves a modo de destellos.",
@@ -619,9 +905,18 @@
     "sign_id": null,
     "question_text": "Circula de noche por una carretera de montaña estrecha (menos de 6,5 m de anchura) con muchas curvas señalizadas. ¿Puede usar la luz antiniebla delantera?",
     "options": [
-      { "key": "A", "text": "No, solo puede utilizarse con niebla o lluvia." },
-      { "key": "B", "text": "Sí, aunque no haya niebla, para mejorar la visibilidad lateral." },
-      { "key": "C", "text": "Solo si también activa la antiniebla trasera." }
+      {
+        "key": "A",
+        "text": "No, solo puede utilizarse con niebla o lluvia."
+      },
+      {
+        "key": "B",
+        "text": "Sí, aunque no haya niebla, para mejorar la visibilidad lateral."
+      },
+      {
+        "key": "C",
+        "text": "Solo si también activa la antiniebla trasera."
+      }
     ],
     "correct_key": "B",
     "explanation": "La luz antiniebla delantera es opcional de noche en vías estrechas (calzada igual o inferior a 6,50 m) con sucesión de curvas próximas señalizadas mediante la señal de curvas peligrosas.",
@@ -638,9 +933,18 @@
     "sign_id": null,
     "question_text": "Estaciona de noche en la calzada de una travesía insuficientemente iluminada. ¿Qué luces debe dejar encendidas?",
     "options": [
-      { "key": "A", "text": "Ninguna si la calle tiene acera." },
-      { "key": "B", "text": "La luz de cruce." },
-      { "key": "C", "text": "La luz de posición o la de estacionamiento del lado de la calzada." }
+      {
+        "key": "A",
+        "text": "Ninguna si la calle tiene acera."
+      },
+      {
+        "key": "B",
+        "text": "La luz de cruce."
+      },
+      {
+        "key": "C",
+        "text": "La luz de posición o la de estacionamiento del lado de la calzada."
+      }
     ],
     "correct_key": "C",
     "explanation": "En travesías insuficientemente iluminadas, al estacionar en calzada o arcén se requiere dejar las luces de posición o las de estacionamiento correspondientes al lado de la calzada.",
@@ -657,9 +961,18 @@
     "sign_id": null,
     "question_text": "En carretera interurbana insuficientemente iluminada, circula a 50 km/h de noche sin riesgo de deslumbrar a nadie. ¿Debe llevar la luz de largo alcance?",
     "options": [
-      { "key": "A", "text": "Sí, es obligatoria si supera los 40 km/h en vía insuficientemente iluminada." },
-      { "key": "B", "text": "No, solo a partir de 70 km/h." },
-      { "key": "C", "text": "No, es siempre opcional." }
+      {
+        "key": "A",
+        "text": "Sí, es obligatoria si supera los 40 km/h en vía insuficientemente iluminada."
+      },
+      {
+        "key": "B",
+        "text": "No, solo a partir de 70 km/h."
+      },
+      {
+        "key": "C",
+        "text": "No, es siempre opcional."
+      }
     ],
     "correct_key": "A",
     "explanation": "Fuera de poblado, en vías insuficientemente iluminadas y circulando a más de 40 km/h, es obligatorio llevar la luz de largo alcance (carretera) siempre que no se produzca deslumbramiento.",
@@ -676,9 +989,18 @@
     "sign_id": null,
     "question_text": "Si el conductor que circula por delante lleva encendido el alumbrado de corto alcance y usted se aproxima con las largas, ¿cuándo debe cambiar a cruce?",
     "options": [
-      { "key": "A", "text": "Al rebasar al vehículo." },
-      { "key": "B", "text": "Solo cuando el otro conductor active los intermitentes." },
-      { "key": "C", "text": "Cuando exista posibilidad de deslumbrarlo a través de sus espejos retrovisores." }
+      {
+        "key": "A",
+        "text": "Al rebasar al vehículo."
+      },
+      {
+        "key": "B",
+        "text": "Solo cuando el otro conductor active los intermitentes."
+      },
+      {
+        "key": "C",
+        "text": "Cuando exista posibilidad de deslumbrarlo a través de sus espejos retrovisores."
+      }
     ],
     "correct_key": "C",
     "explanation": "La luz de largo alcance debe sustituirse por la de cruce siempre que exista riesgo de deslumbrar a usuarios que vengan de frente o que circulen delante por sus retrovisores.",
@@ -695,9 +1017,18 @@
     "sign_id": null,
     "question_text": "Durante el día, ¿qué vehículo debe llevar siempre encendida la luz de cruce al circular por cualquier vía?",
     "options": [
-      { "key": "A", "text": "Las motocicletas." },
-      { "key": "B", "text": "Los turismos matriculados antes de 2011." },
-      { "key": "C", "text": "Los ciclomotores eléctricos únicamente." }
+      {
+        "key": "A",
+        "text": "Las motocicletas."
+      },
+      {
+        "key": "B",
+        "text": "Los turismos matriculados antes de 2011."
+      },
+      {
+        "key": "C",
+        "text": "Los ciclomotores eléctricos únicamente."
+      }
     ],
     "correct_key": "A",
     "explanation": "Las motocicletas están obligadas a circular con la luz de corto alcance (cruce) encendida durante todo el día en cualquier tipo de vía para aumentar su visibilidad.",
@@ -714,9 +1045,18 @@
     "sign_id": null,
     "question_text": "¿Qué debe hacer un conductor que es deslumbrado por las luces de un vehículo en sentido contrario?",
     "options": [
-      { "key": "A", "text": "Acelerar para salir antes de la zona y mirar directamente a los faros." },
-      { "key": "B", "text": "Reducir la velocidad, llegar a detenerse si es preciso, y desviar la vista hacia el borde derecho." },
-      { "key": "C", "text": "Apagar las luces de cruce para no deslumbrar." }
+      {
+        "key": "A",
+        "text": "Acelerar para salir antes de la zona y mirar directamente a los faros."
+      },
+      {
+        "key": "B",
+        "text": "Reducir la velocidad, llegar a detenerse si es preciso, y desviar la vista hacia el borde derecho."
+      },
+      {
+        "key": "C",
+        "text": "Apagar las luces de cruce para no deslumbrar."
+      }
     ],
     "correct_key": "B",
     "explanation": "Ante un deslumbramiento, se reduce la velocidad (incluso hasta detenerse dentro del carril si pierde visión) y se fija la vista en la línea derecha del borde de la calzada.",
@@ -733,9 +1073,18 @@
     "sign_id": null,
     "question_text": "La luz de gálibo, ¿en qué vehículos es obligatoria?",
     "options": [
-      { "key": "A", "text": "En vehículos de más de 2,10 m de anchura." },
-      { "key": "B", "text": "En todos los turismos con baca." },
-      { "key": "C", "text": "Solo en vehículos de más de 12 m de longitud." }
+      {
+        "key": "A",
+        "text": "En vehículos de más de 2,10 m de anchura."
+      },
+      {
+        "key": "B",
+        "text": "En todos los turismos con baca."
+      },
+      {
+        "key": "C",
+        "text": "Solo en vehículos de más de 12 m de longitud."
+      }
     ],
     "correct_key": "A",
     "explanation": "La luz de gálibo es obligatoria en vehículos cuya anchura supere los 2,10 metros (y opcional entre 1,80 y 2,10 m) para señalar su anchura total.",
@@ -752,9 +1101,18 @@
     "sign_id": null,
     "question_text": "Si indica con el brazo extendido horizontalmente y la palma hacia abajo con movimientos de arriba abajo, ¿qué advierte?",
     "options": [
-      { "key": "A", "text": "Giro a la izquierda." },
-      { "key": "B", "text": "Que va a dar marcha atrás." },
-      { "key": "C", "text": "Que va a reducir considerablemente la marcha o inmovilizar el vehículo." }
+      {
+        "key": "A",
+        "text": "Giro a la izquierda."
+      },
+      {
+        "key": "B",
+        "text": "Que va a dar marcha atrás."
+      },
+      {
+        "key": "C",
+        "text": "Que va a reducir considerablemente la marcha o inmovilizar el vehículo."
+      }
     ],
     "correct_key": "C",
     "explanation": "Mover el brazo extendido de arriba abajo con movimientos cortos y rápidos advierte de la intención de frenar bruscamente o detenerse.",
@@ -771,9 +1129,18 @@
     "sign_id": null,
     "question_text": "¿Cómo debe interpretarse si un conductor lleva simultáneamente el intermitente y hace una señal diferente con el brazo?",
     "options": [
-      { "key": "A", "text": "Prevalece la señal realizada con el brazo, si es clara y perceptible." },
-      { "key": "B", "text": "Prevalece siempre el intermitente luminoso." },
-      { "key": "C", "text": "No existe ninguna prioridad entre ambas." }
+      {
+        "key": "A",
+        "text": "Prevalece la señal realizada con el brazo, si es clara y perceptible."
+      },
+      {
+        "key": "B",
+        "text": "Prevalece siempre el intermitente luminoso."
+      },
+      {
+        "key": "C",
+        "text": "No existe ninguna prioridad entre ambas."
+      }
     ],
     "correct_key": "A",
     "explanation": "Las advertencias realizadas con el brazo anulan cualquier otra indicación óptica que las contradiga.",
@@ -790,16 +1157,24 @@
     "sign_id": "v16",
     "question_text": "Desde el 1 de enero de 2026, ¿es válido seguir llevando únicamente los triángulos de emergencia en un turismo matriculado en España?",
     "options": [
-      { "key": "A", "text": "Sí, si el coche tiene más de 10 años." },
-      { "key": "B", "text": "No, la baliza V-16 conectada y geolocalizada sustituye definitivamente a los triángulos." },
-      { "key": "C", "text": "Sí, siempre que sean dos triángulos homologados." }
+      {
+        "key": "A",
+        "text": "Sí, si el coche tiene más de 10 años."
+      },
+      {
+        "key": "B",
+        "text": "No, la baliza V-16 conectada y geolocalizada sustituye definitivamente a los triángulos."
+      },
+      {
+        "key": "C",
+        "text": "Sí, siempre que sean dos triángulos homologados."
+      }
     ],
     "correct_key": "B",
     "explanation": "A partir del 1 de enero de 2026, la señalización de emergencia en España se realiza con la baliza V-16 homologada y conectada a DGT 3.0, guardada al alcance del conductor.",
     "mnemonic_trick": "2026 = V-16 conectada en la guantera; los triángulos pasan al archivo.",
     "content_version": "2026.12.1"
   },
-
   {
     "id": "B-CAR-001",
     "license_type": "B",
@@ -810,9 +1185,18 @@
     "sign_id": null,
     "question_text": "¿Puede circular un turismo con remolque por un carril adicional circunstancial?",
     "options": [
-      { "key": "A", "text": "No, solo turismos sin remolque y motocicletas." },
-      { "key": "B", "text": "Sí, con luz de cruce encendida y entre 60 y 80 km/h." },
-      { "key": "C", "text": "Sí, hasta 90 km/h y solo de día." }
+      {
+        "key": "A",
+        "text": "No, solo turismos sin remolque y motocicletas."
+      },
+      {
+        "key": "B",
+        "text": "Sí, con luz de cruce encendida y entre 60 y 80 km/h."
+      },
+      {
+        "key": "C",
+        "text": "Sí, hasta 90 km/h y solo de día."
+      }
     ],
     "correct_key": "B",
     "explanation": "La prohibición para vehículos con remolque aplica al carril habilitado en sentido contrario por fluidez. En el carril adicional circunstancial puede circular todo vehículo autorizado por la vía, con luz de cruce día y noche y entre 60 y 80 km/h.",
@@ -829,9 +1213,18 @@
     "sign_id": null,
     "question_text": "Se habilita un carril en sentido contrario al habitual por razones de FLUIDEZ del tráfico. ¿Quién puede utilizarlo?",
     "options": [
-      { "key": "A", "text": "Solo turismos sin remolque y motocicletas." },
-      { "key": "B", "text": "Turismos con o sin remolque y furgonetas." },
-      { "key": "C", "text": "Todos los vehículos de hasta 3.500 kg." }
+      {
+        "key": "A",
+        "text": "Solo turismos sin remolque y motocicletas."
+      },
+      {
+        "key": "B",
+        "text": "Turismos con o sin remolque y furgonetas."
+      },
+      {
+        "key": "C",
+        "text": "Todos los vehículos de hasta 3.500 kg."
+      }
     ],
     "correct_key": "A",
     "explanation": "Cuando se habilita por fluidez, solo pueden usarlo turismos sin remolque y motocicletas. Cuando se habilita por obras, pueden usarlo todos los vehículos salvo prohibición expresa.",
@@ -848,9 +1241,18 @@
     "sign_id": null,
     "question_text": "En un carril reversible (delimitado por marcas dobles discontinuas), ¿qué alumbrado y velocidad se aplican?",
     "options": [
-      { "key": "A", "text": "Luz de cruce solo de noche y límite de 80 km/h." },
-      { "key": "B", "text": "Luz de cruce de día y de noche, respetando la velocidad propia de la vía." },
-      { "key": "C", "text": "Velocidad obligatoria fija entre 60 y 80 km/h." }
+      {
+        "key": "A",
+        "text": "Luz de cruce solo de noche y límite de 80 km/h."
+      },
+      {
+        "key": "B",
+        "text": "Luz de cruce de día y de noche, respetando la velocidad propia de la vía."
+      },
+      {
+        "key": "C",
+        "text": "Velocidad obligatoria fija entre 60 y 80 km/h."
+      }
     ],
     "correct_key": "B",
     "explanation": "El carril reversible exige luz de cruce en todo momento (día y noche) y mantiene los límites de velocidad propios de la vía donde se encuentra.",
@@ -867,9 +1269,18 @@
     "sign_id": null,
     "question_text": "¿Puede circular un turismo con un solo ocupante por un carril VAO?",
     "options": [
-      { "key": "A", "text": "No, en ningún supuesto." },
-      { "key": "B", "text": "Sí, si es un turismo con distintivo ambiental C." },
-      { "key": "C", "text": "Sí, si lleva señal V-15 de movilidad reducida, etiqueta 0 o es prioritario en servicio urgente." }
+      {
+        "key": "A",
+        "text": "No, en ningún supuesto."
+      },
+      {
+        "key": "B",
+        "text": "Sí, si es un turismo con distintivo ambiental C."
+      },
+      {
+        "key": "C",
+        "text": "Sí, si lleva señal V-15 de movilidad reducida, etiqueta 0 o es prioritario en servicio urgente."
+      }
     ],
     "correct_key": "C",
     "explanation": "Los carriles VAO permiten un solo ocupante en casos concretos: motocicletas, turismos con distintivo 0 emisiones, vehículos con señal V-15 (discapacidad), autobuses y vehículos prioritarios o de mantenimiento en servicio.",
@@ -886,9 +1297,18 @@
     "sign_id": "pasillo_emergencia",
     "question_text": "En una autovía de TRES carriles por sentido con retención o tráfico muy lento, ¿dónde se forma el pasillo de emergencia obligatorio?",
     "options": [
-      { "key": "A", "text": "Entre el carril izquierdo y el central (los dos derechos se apartan hacia el arcén)." },
-      { "key": "B", "text": "Entre el carril derecho y el arcén." },
-      { "key": "C", "text": "Entre el carril central y el derecho." }
+      {
+        "key": "A",
+        "text": "Entre el carril izquierdo y el central (los dos derechos se apartan hacia el arcén)."
+      },
+      {
+        "key": "B",
+        "text": "Entre el carril derecho y el arcén."
+      },
+      {
+        "key": "C",
+        "text": "Entre el carril central y el derecho."
+      }
     ],
     "correct_key": "A",
     "explanation": "El RD 518/2026 regula el pasillo de emergencia: en vías de 2 carriles, cada uno se pega a su borde exterior. En vías de 3 o más carriles, el carril izquierdo se pega a la mediana y los demás a la derecha, abriendo paso entre el izquierdo y el penúltimo.",
@@ -905,9 +1325,18 @@
     "sign_id": null,
     "question_text": "¿En qué condiciones pueden las motocicletas circular por el arcén en caso de atasco?",
     "options": [
-      { "key": "A", "text": "Siempre que la velocidad del tráfico baje de 40 km/h, hasta 50 km/h." },
-      { "key": "B", "text": "Únicamente en congestión, si el tramo está expresamente señalizado, a un máximo de 30 km/h y respetando a quienes usan el arcén por obligación." },
-      { "key": "C", "text": "Está prohibido en cualquier circunstancia." }
+      {
+        "key": "A",
+        "text": "Siempre que la velocidad del tráfico baje de 40 km/h, hasta 50 km/h."
+      },
+      {
+        "key": "B",
+        "text": "Únicamente en congestión, si el tramo está expresamente señalizado, a un máximo de 30 km/h y respetando a quienes usan el arcén por obligación."
+      },
+      {
+        "key": "C",
+        "text": "Está prohibido en cualquier circunstancia."
+      }
     ],
     "correct_key": "B",
     "explanation": "El RD 518/2026 autoriza el uso del arcén por motocicletas en retenciones solo cuando esté expresamente autorizado y señalizado en ese tramo, a máximo 30 km/h y respetando la prioridad de ciclistas, ciclomotores o PMR.",
@@ -924,9 +1353,18 @@
     "sign_id": null,
     "question_text": "En una autovía con tres carriles para su sentido, ¿qué carriles puede utilizar un camión de 4.000 kg de MMA?",
     "options": [
-      { "key": "A", "text": "Únicamente el derecho y el inmediato (central)." },
-      { "key": "B", "text": "Los tres carriles si va a adelantar." },
-      { "key": "C", "text": "Solo el derecho." }
+      {
+        "key": "A",
+        "text": "Únicamente el derecho y el inmediato (central)."
+      },
+      {
+        "key": "B",
+        "text": "Los tres carriles si va a adelantar."
+      },
+      {
+        "key": "C",
+        "text": "Solo el derecho."
+      }
     ],
     "correct_key": "A",
     "explanation": "En calzadas con tres o más carriles en un mismo sentido, los camiones y furgones de más de 3.500 kg de MMA y los conjuntos de vehículos de más de 7 m no pueden utilizar el tercer carril (el más a la izquierda).",
@@ -943,9 +1381,18 @@
     "sign_id": null,
     "question_text": "¿Qué luz obligatoria deben llevar los usuarios que circulen por un carril habilitado en sentido contrario y los del carril contiguo?",
     "options": [
-      { "key": "A", "text": "Luz de emergencia." },
-      { "key": "B", "text": "Solo la luz de posición." },
-      { "key": "C", "text": "Luz de cruce tanto de día como de noche." }
+      {
+        "key": "A",
+        "text": "Luz de emergencia."
+      },
+      {
+        "key": "B",
+        "text": "Solo la luz de posición."
+      },
+      {
+        "key": "C",
+        "text": "Luz de cruce tanto de día como de noche."
+      }
     ],
     "correct_key": "C",
     "explanation": "Los vehículos que circulen por el carril habilitado y los que lo hagan por el carril contiguo deben llevar encendida la luz de cruce día y noche y mantener velocidad entre 60 y 80 km/h.",
@@ -962,9 +1409,18 @@
     "sign_id": null,
     "question_text": "¿Quién está obligado a circular por el arcén de la derecha, si es transitable y suficiente?",
     "options": [
-      { "key": "A", "text": "Los turismos que circulen por debajo de 60 km/h." },
-      { "key": "B", "text": "Los vehículos especiales de hasta 3.500 kg, ciclos, ciclomotores y vehículos para personas de movilidad reducida." },
-      { "key": "C", "text": "Los camiones en vías de montaña." }
+      {
+        "key": "A",
+        "text": "Los turismos que circulen por debajo de 60 km/h."
+      },
+      {
+        "key": "B",
+        "text": "Los vehículos especiales de hasta 3.500 kg, ciclos, ciclomotores y vehículos para personas de movilidad reducida."
+      },
+      {
+        "key": "C",
+        "text": "Los camiones en vías de montaña."
+      }
     ],
     "correct_key": "B",
     "explanation": "Deben ir por el arcén los vehículos de tracción animal, especiales hasta 3.500 kg, ciclos, ciclomotores, vehículos PMR y vehículos de seguimiento de ciclistas.",
@@ -981,9 +1437,18 @@
     "sign_id": null,
     "question_text": "¿Pueden circular un ciclomotor o un vehículo de tracción animal por un carril VAO?",
     "options": [
-      { "key": "A", "text": "No, aunque lleven varios ocupantes." },
-      { "key": "B", "text": "Sí, si llevan dos ocupantes." },
-      { "key": "C", "text": "Solo los ciclomotores eléctricos." }
+      {
+        "key": "A",
+        "text": "No, aunque lleven varios ocupantes."
+      },
+      {
+        "key": "B",
+        "text": "Sí, si llevan dos ocupantes."
+      },
+      {
+        "key": "C",
+        "text": "Solo los ciclomotores eléctricos."
+      }
     ],
     "correct_key": "A",
     "explanation": "Está prohibido el uso de carriles VAO a peatones, ciclos, ciclomotores, vehículos de tracción animal, turismos con remolque y vehículos de mercancías.",
@@ -1000,9 +1465,18 @@
     "sign_id": null,
     "question_text": "Dentro de poblado, en una vía con tres carriles en el mismo sentido delimitados por líneas longitudinales, ¿qué carril debe elegir un turismo?",
     "options": [
-      { "key": "A", "text": "Obligatoriamente el carril derecho." },
-      { "key": "B", "text": "El que más convenga a su destino." },
-      { "key": "C", "text": "El central para dejar libre el derecho." }
+      {
+        "key": "A",
+        "text": "Obligatoriamente el carril derecho."
+      },
+      {
+        "key": "B",
+        "text": "El que más convenga a su destino."
+      },
+      {
+        "key": "C",
+        "text": "El central para dejar libre el derecho."
+      }
     ],
     "correct_key": "B",
     "explanation": "Dentro de poblado, si los carriles están delimitados por marcas longitudinales, los conductores de automóviles pueden circular por el carril que mejor convenga a su destino.",
@@ -1019,9 +1493,18 @@
     "sign_id": null,
     "question_text": "Si su turismo sufre un fallo mecánico y circula a velocidad anormalmente reducida perturbando gravemente al resto en una autovía, ¿cómo debe proceder?",
     "options": [
-      { "key": "A", "text": "Seguir por el carril derecho con la luz antiniebla trasera." },
-      { "key": "B", "text": "Detenerse inmediatamente en el carril izquierdo." },
-      { "key": "C", "text": "Circular por el arcén con la luz de emergencia y abandonarla en la primera salida." }
+      {
+        "key": "A",
+        "text": "Seguir por el carril derecho con la luz antiniebla trasera."
+      },
+      {
+        "key": "B",
+        "text": "Detenerse inmediatamente en el carril izquierdo."
+      },
+      {
+        "key": "C",
+        "text": "Circular por el arcén con la luz de emergencia y abandonarla en la primera salida."
+      }
     ],
     "correct_key": "C",
     "explanation": "Cuando por emergencia un vehículo deba circular por debajo del mínimo perturbando gravemente la circulación, utilizará el arcén derecho con señal de emergencia hasta la primera salida disponible.",
@@ -1038,9 +1521,18 @@
     "sign_id": null,
     "question_text": "En un carril adicional circunstancial, ¿está permitido adelantar invadiendo el carril contrario?",
     "options": [
-      { "key": "A", "text": "Sí, si no hay conos en el centro." },
-      { "key": "B", "text": "No, y tampoco debe desplazarse lateralmente alterando la balización." },
-      { "key": "C", "text": "Solo a bicicletas." }
+      {
+        "key": "A",
+        "text": "Sí, si no hay conos en el centro."
+      },
+      {
+        "key": "B",
+        "text": "No, y tampoco debe desplazarse lateralmente alterando la balización."
+      },
+      {
+        "key": "C",
+        "text": "Solo a bicicletas."
+      }
     ],
     "correct_key": "B",
     "explanation": "En carriles adicionales circunstanciales se prohíbe rebasar la línea de conos/balizas que separa los sentidos.",
@@ -1057,16 +1549,24 @@
     "sign_id": null,
     "question_text": "¿Cuándo pueden circular dos bicicletas en paralelo por una carretera convencional?",
     "options": [
-      { "key": "A", "text": "Como regla general en columna de a dos, arrimadas a la derecha, salvo en tramos sin visibilidad o con aglomeración." },
-      { "key": "B", "text": "Nunca en carreteras interurbanas." },
-      { "key": "C", "text": "Solo de día y con más de 10 ciclistas." }
+      {
+        "key": "A",
+        "text": "Como regla general en columna de a dos, arrimadas a la derecha, salvo en tramos sin visibilidad o con aglomeración."
+      },
+      {
+        "key": "B",
+        "text": "Nunca en carreteras interurbanas."
+      },
+      {
+        "key": "C",
+        "text": "Solo de día y con más de 10 ciclistas."
+      }
     ],
     "correct_key": "A",
     "explanation": "Los ciclistas pueden circular en columna de a dos lo más cerca posible del borde derecho, debiendo situarse en fila de a uno cuando haya aglomeraciones o falta de visibilidad.",
     "mnemonic_trick": "Bicis de dos en dos sí, salvo sin visibilidad o en atasco.",
     "content_version": "2026.12.1"
   },
-
   {
     "id": "B-MAN-001",
     "license_type": "B",
@@ -1077,9 +1577,18 @@
     "sign_id": "v20",
     "question_text": "¿Cuánto puede sobresalir una carga indivisible (vigas, postes o tubos) en un camión rígido de 10 metros de longitud?",
     "options": [
-      { "key": "A", "text": "2 m por delante y 3 m por detrás, siempre sin superar los 12 m de longitud máxima total del camión rígido." },
-      { "key": "B", "text": "2 m por delante y 2 m por detrás en cualquier caso." },
-      { "key": "C", "text": "Un tercio de la longitud por cada extremo." }
+      {
+        "key": "A",
+        "text": "2 m por delante y 3 m por detrás, siempre sin superar los 12 m de longitud máxima total del camión rígido."
+      },
+      {
+        "key": "B",
+        "text": "2 m por delante y 2 m por detrás en cualquier caso."
+      },
+      {
+        "key": "C",
+        "text": "Un tercio de la longitud por cada extremo."
+      }
     ],
     "correct_key": "A",
     "explanation": "Según el Art. 15.3 RGCir, en vehículos destinados exclusivamente al transporte de mercancías con longitud superior a 5 m, una carga indivisible longitudinal puede sobresalir hasta 2 m por delante y 3 m por detrás. No obstante, un camión rígido no puede superar la longitud máxima reglamentaria de 12 m (incluida la carga) sin autorización especial.",
@@ -1096,9 +1605,18 @@
     "sign_id": "v20",
     "question_text": "En un turismo particular (no destinado exclusivamente a mercancías), ¿cuánto puede sobresalir una carga divisible y una indivisible por la parte trasera?",
     "options": [
-      { "key": "A", "text": "10% divisible y 15% indivisible por detrás; nada por delante ni laterales." },
-      { "key": "B", "text": "15% en ambos casos por detrás y 10% por delante." },
-      { "key": "C", "text": "Hasta 1 metro por detrás si lleva panel V-20." }
+      {
+        "key": "A",
+        "text": "10% divisible y 15% indivisible por detrás; nada por delante ni laterales."
+      },
+      {
+        "key": "B",
+        "text": "15% en ambos casos por detrás y 10% por delante."
+      },
+      {
+        "key": "C",
+        "text": "Hasta 1 metro por detrás si lleva panel V-20."
+      }
     ],
     "correct_key": "A",
     "explanation": "En los turismos, la carga solo puede sobresalir por la parte posterior: hasta un 10% de su longitud si es divisible, o un 15% si es indivisible. Nunca por delante ni por los lados.",
@@ -1115,9 +1633,18 @@
     "sign_id": null,
     "question_text": "¿Es posible adelantar a un vehículo en un paso para peatones si se circula despacio?",
     "options": [
-      { "key": "A", "text": "No, queda prohibido adelantar en pasos de peatones sin excepciones." },
-      { "key": "B", "text": "Sí, si la velocidad permite detenerse ante el peligro." },
-      { "key": "C", "text": "Solo a vehículos de dos ruedas." }
+      {
+        "key": "A",
+        "text": "No, queda prohibido adelantar en pasos de peatones sin excepciones."
+      },
+      {
+        "key": "B",
+        "text": "Sí, si la velocidad permite detenerse ante el peligro."
+      },
+      {
+        "key": "C",
+        "text": "Solo a vehículos de dos ruedas."
+      }
     ],
     "correct_key": "A",
     "explanation": "Tras el RD 518/2026, queda prohibido adelantar en los pasos para peatones y en sus proximidades sin excepciones.",
@@ -1134,9 +1661,18 @@
     "sign_id": null,
     "question_text": "¿Está permitido pisar una línea longitudinal continua para adelantar a un vehículo especial de hasta 3.500 kg (por ejemplo, un tractor agrícola)?",
     "options": [
-      { "key": "A", "text": "No, en ningún caso." },
-      { "key": "B", "text": "Sí, cuando haya visibilidad y no exista peligro." },
-      { "key": "C", "text": "Solo en autopista." }
+      {
+        "key": "A",
+        "text": "No, en ningún caso."
+      },
+      {
+        "key": "B",
+        "text": "Sí, cuando haya visibilidad y no exista peligro."
+      },
+      {
+        "key": "C",
+        "text": "Solo en autopista."
+      }
     ],
     "correct_key": "B",
     "explanation": "Entre los supuestos excepcionales donde se puede rebasar línea continua (ciclistas, ciclomotores, peatones, animales, vehículos de tracción animal), se incluye el adelantamiento a vehículos especiales de hasta 3.500 kg extremando la precaución.",
@@ -1153,9 +1689,18 @@
     "sign_id": null,
     "question_text": "¿Se puede adelantar en una curva sin visibilidad en carretera de doble sentido?",
     "options": [
-      { "key": "A", "text": "Nunca, ni siquiera con carril amplio." },
-      { "key": "B", "text": "Sí, siempre que la maniobra pueda realizarse sin invadir el sentido contrario." },
-      { "key": "C", "text": "Solo de noche por la luz de los faros." }
+      {
+        "key": "A",
+        "text": "Nunca, ni siquiera con carril amplio."
+      },
+      {
+        "key": "B",
+        "text": "Sí, siempre que la maniobra pueda realizarse sin invadir el sentido contrario."
+      },
+      {
+        "key": "C",
+        "text": "Solo de noche por la luz de los faros."
+      }
     ],
     "correct_key": "B",
     "explanation": "El adelantamiento en curvas o cambios de rasante de visibilidad reducida solo está prohibido cuando sea preciso invadir el sentido contrario. Si existen carriles delimitados y no se invade, sí se permite.",
@@ -1172,9 +1717,18 @@
     "sign_id": null,
     "question_text": "En un túnel de un solo carril por sentido, ¿qué distancia de seguridad mínima debe guardar un turismo respecto al vehículo que le precede (sin pretender adelantar)?",
     "options": [
-      { "key": "A", "text": "50 metros o 2 segundos." },
-      { "key": "B", "text": "100 metros o al menos 4 segundos." },
-      { "key": "C", "text": "150 metros o 6 segundos." }
+      {
+        "key": "A",
+        "text": "50 metros o 2 segundos."
+      },
+      {
+        "key": "B",
+        "text": "100 metros o al menos 4 segundos."
+      },
+      {
+        "key": "C",
+        "text": "150 metros o 6 segundos."
+      }
     ],
     "correct_key": "B",
     "explanation": "En túneles y pasos inferiores, los vehículos de hasta 3.500 kg deben mantener 100 m o 4 segundos de separación. Los de más de 3.500 kg deben guardar 150 m o 6 segundos.",
@@ -1191,9 +1745,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la distancia máxima que puede recorrerse marcha atrás como maniobra complementaria de parada, estacionamiento o incorporación?",
     "options": [
-      { "key": "A", "text": "25 metros, pudiendo invadir cruces." },
-      { "key": "B", "text": "15 metros y sin invadir un cruce de vías." },
-      { "key": "C", "text": "10 metros en ciudad y 20 en carretera." }
+      {
+        "key": "A",
+        "text": "25 metros, pudiendo invadir cruces."
+      },
+      {
+        "key": "B",
+        "text": "15 metros y sin invadir un cruce de vías."
+      },
+      {
+        "key": "C",
+        "text": "10 metros en ciudad y 20 en carretera."
+      }
     ],
     "correct_key": "B",
     "explanation": "Como maniobra complementaria no puede superarse los 15 metros de recorrido ni invadir un cruce de vías (está prohibida en autopistas y autovías).",
@@ -1210,9 +1773,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la diferencia normativa entre una parada y un estacionamiento?",
     "options": [
-      { "key": "A", "text": "La parada dura menos de 2 minutos y el conductor no abandona el vehículo." },
-      { "key": "B", "text": "La parada puede durar hasta 5 minutos con luces de emergencia." },
-      { "key": "C", "text": "No existe diferencia si el motor está encendido." }
+      {
+        "key": "A",
+        "text": "La parada dura menos de 2 minutos y el conductor no abandona el vehículo."
+      },
+      {
+        "key": "B",
+        "text": "La parada puede durar hasta 5 minutos con luces de emergencia."
+      },
+      {
+        "key": "C",
+        "text": "No existe diferencia si el motor está encendido."
+      }
     ],
     "correct_key": "A",
     "explanation": "Una parada es una inmovilización voluntaria inferior a 2 minutos sin que el conductor abandone el vehículo. Si supera los 2 minutos o el conductor sale, se considera estacionamiento.",
@@ -1229,9 +1801,18 @@
     "sign_id": "v20",
     "question_text": "Si una carga ocupa todo el ancho posterior del vehículo y sobresale longitudinalmente por detrás, ¿cuántos paneles V-20 deben colocarse?",
     "options": [
-      { "key": "A", "text": "Uno solo en el centro." },
-      { "key": "B", "text": "Dos paneles, uno en cada extremo formando una «V» invertida." },
-      { "key": "C", "text": "Tres paneles alineados." }
+      {
+        "key": "A",
+        "text": "Uno solo en el centro."
+      },
+      {
+        "key": "B",
+        "text": "Dos paneles, uno en cada extremo formando una «V» invertida."
+      },
+      {
+        "key": "C",
+        "text": "Tres paneles alineados."
+      }
     ],
     "correct_key": "B",
     "explanation": "Cuando la carga sobresale por toda la anchura trasera se colocan dos paneles V-20 en los extremos formando una «V» invertida (las franjas apuntan hacia abajo y hacia los bordes).",
@@ -1248,9 +1829,18 @@
     "sign_id": null,
     "question_text": "De noche, si una carga indivisible sobresale por detrás de un turismo, además del panel V-20, ¿cómo debe señalizarse?",
     "options": [
-      { "key": "A", "text": "Con una luz blanca." },
-      { "key": "B", "text": "Con una luz amarilla auto intermitente." },
-      { "key": "C", "text": "Con una luz roja en el extremo posterior." }
+      {
+        "key": "A",
+        "text": "Con una luz blanca."
+      },
+      {
+        "key": "B",
+        "text": "Con una luz amarilla auto intermitente."
+      },
+      {
+        "key": "C",
+        "text": "Con una luz roja en el extremo posterior."
+      }
     ],
     "correct_key": "C",
     "explanation": "Entre la puesta y salida del sol o en condiciones de visibilidad reducida, la carga que sobresale por detrás se señaliza con una luz roja (por delante con luz blanca y reflectante blanco).",
@@ -1267,9 +1857,18 @@
     "sign_id": null,
     "question_text": "Con el permiso B, ¿puede conducirse un turismo de 2.400 kg de MMA arrastrando un remolque de 1.100 kg de MMA?",
     "options": [
-      { "key": "A", "text": "Sí, porque la suma de MMA no supera 3.500 kg." },
-      { "key": "B", "text": "No, hace falta el permiso B+E." },
-      { "key": "C", "text": "No, con el B solo se permite hasta 750 kg siempre." }
+      {
+        "key": "A",
+        "text": "Sí, porque la suma de MMA no supera 3.500 kg."
+      },
+      {
+        "key": "B",
+        "text": "No, hace falta el permiso B+E."
+      },
+      {
+        "key": "C",
+        "text": "No, con el B solo se permite hasta 750 kg siempre."
+      }
     ],
     "correct_key": "A",
     "explanation": "El permiso B autoriza remolques ligeros (≤750 kg) siempre, y remolques pesados (>750 kg) cuando la suma de las MMA del conjunto no exceda de 3.500 kg (2.400 + 1.100 = 3.500 kg).",
@@ -1286,9 +1885,18 @@
     "sign_id": null,
     "question_text": "¿Qué rango de MMA de conjunto cubre la autorización B96?",
     "options": [
-      { "key": "A", "text": "De 3.501 kg a 4.250 kg (turismo ≤3.500 kg + remolque >750 kg)." },
-      { "key": "B", "text": "De 4.251 kg a 7.000 kg." },
-      { "key": "C", "text": "Hasta 12.000 kg." }
+      {
+        "key": "A",
+        "text": "De 3.501 kg a 4.250 kg (turismo ≤3.500 kg + remolque >750 kg)."
+      },
+      {
+        "key": "B",
+        "text": "De 4.251 kg a 7.000 kg."
+      },
+      {
+        "key": "C",
+        "text": "Hasta 12.000 kg."
+      }
     ],
     "correct_key": "A",
     "explanation": "La autorización B96 permite conjuntos formados por un vehículo tractor B y un remolque >750 kg cuando el conjunto esté entre 3.501 y 4.250 kg. De 4.251 a 7.000 kg se requiere B+E.",
@@ -1305,9 +1913,18 @@
     "sign_id": null,
     "question_text": "¿Cuántos metros antes de un paso a nivel está prohibido cambiar el sentido de la marcha?",
     "options": [
-      { "key": "A", "text": "En el mismo paso a nivel y en sus proximidades." },
-      { "key": "B", "text": "Solo dentro del paso a nivel." },
-      { "key": "C", "text": "A menos de 200 m." }
+      {
+        "key": "A",
+        "text": "En el mismo paso a nivel y en sus proximidades."
+      },
+      {
+        "key": "B",
+        "text": "Solo dentro del paso a nivel."
+      },
+      {
+        "key": "C",
+        "text": "A menos de 200 m."
+      }
     ],
     "correct_key": "A",
     "explanation": "El cambio de sentido está prohibido en los pasos a nivel, en sus proximidades y en general en todos los tramos donde esté prohibido adelantar (salvo que la norma de adelantamiento lo permita por ausencia de invasión y exista visibilidad).",
@@ -1324,16 +1941,24 @@
     "sign_id": null,
     "question_text": "Al ser adelantado por otro vehículo, ¿qué debe hacer con su velocidad?",
     "options": [
-      { "key": "A", "text": "Aumentarla ligeramente para que el adelantamiento sea breve." },
-      { "key": "B", "text": "Mantenerla o reducirla si se produce una situación de peligro, sin dificultar la maniobra." },
-      { "key": "C", "text": "Frenar bruscamente hasta detenerse." }
+      {
+        "key": "A",
+        "text": "Aumentarla ligeramente para que el adelantamiento sea breve."
+      },
+      {
+        "key": "B",
+        "text": "Mantenerla o reducirla si se produce una situación de peligro, sin dificultar la maniobra."
+      },
+      {
+        "key": "C",
+        "text": "Frenar bruscamente hasta detenerse."
+      }
     ],
     "correct_key": "B",
     "explanation": "El conductor adelantado debe ceñirse al borde derecho y abstenerse de aumentar la velocidad; si surge peligro, debe reducirla para facilitar que el adelantamiento acabe antes.",
     "mnemonic_trick": "Te adelantan: derecha y nunca aceleres.",
     "content_version": "2026.12.1"
   },
-
   {
     "id": "B-FHP-001",
     "license_type": "B",
@@ -1344,9 +1969,18 @@
     "sign_id": null,
     "question_text": "¿Quién está obligado a someterse a las pruebas de detección de alcohol y drogas cuando lo requiera un agente?",
     "options": [
-      { "key": "A", "text": "Todos los conductores (incluidos ciclistas y VMP) siempre; los demás usuarios (como peatones) solo si se implican en accidente o cometen una infracción." },
-      { "key": "B", "text": "Únicamente los conductores de vehículos de motor y ciclomotores." },
-      { "key": "C", "text": "Todos los peatones en cualquier control preventivo rutinario." }
+      {
+        "key": "A",
+        "text": "Todos los conductores (incluidos ciclistas y VMP) siempre; los demás usuarios (como peatones) solo si se implican en accidente o cometen una infracción."
+      },
+      {
+        "key": "B",
+        "text": "Únicamente los conductores de vehículos de motor y ciclomotores."
+      },
+      {
+        "key": "C",
+        "text": "Todos los peatones en cualquier control preventivo rutinario."
+      }
     ],
     "correct_key": "A",
     "explanation": "El Art. 14 RDL 6/2015 y el Art. 21 RGCir obligan a todos los conductores de vehículos (bicicletas y VMP incluidos) a someterse a pruebas en controles preventivos, accidente, síntomas o infracción. Los peatones (demás usuarios) solo están obligados si están implicados en un accidente o cometen una infracción.",
@@ -1363,9 +1997,18 @@
     "sign_id": null,
     "question_text": "Un conductor con permiso B obtenido hace 14 meses, ¿cuál es su tasa máxima de alcohol en aire espirado vigente?",
     "options": [
-      { "key": "A", "text": "0,25 mg/l." },
-      { "key": "B", "text": "0,15 mg/l." },
-      { "key": "C", "text": "0,00 mg/l." }
+      {
+        "key": "A",
+        "text": "0,25 mg/l."
+      },
+      {
+        "key": "B",
+        "text": "0,15 mg/l."
+      },
+      {
+        "key": "C",
+        "text": "0,00 mg/l."
+      }
     ],
     "correct_key": "B",
     "explanation": "Los conductores noveles durante los 2 primeros años tras obtener su primer permiso y los profesionales tienen un límite vigente de 0,15 mg/l en aire espirado (0,30 g/l en sangre). El 0,0 es solo para menores de edad.",
@@ -1382,9 +2025,18 @@
     "sign_id": null,
     "question_text": "Bajo los efectos de alcohol, drogas, sueño o fatiga, ¿cómo evolucionan el tiempo de reacción y la capacidad de reacción?",
     "options": [
-      { "key": "A", "text": "El tiempo disminuye y la capacidad aumenta." },
-      { "key": "B", "text": "Ambos disminuyen." },
-      { "key": "C", "text": "El tiempo de reacción aumenta y la capacidad de reacción disminuye." }
+      {
+        "key": "A",
+        "text": "El tiempo disminuye y la capacidad aumenta."
+      },
+      {
+        "key": "B",
+        "text": "Ambos disminuyen."
+      },
+      {
+        "key": "C",
+        "text": "El tiempo de reacción aumenta y la capacidad de reacción disminuye."
+      }
     ],
     "correct_key": "C",
     "explanation": "Tardas más en responder a un imprevisto (el tiempo de reacción AUMENTA) y tus reflejos empeoran (la capacidad de reacción DISMINUYE).",
@@ -1401,9 +2053,18 @@
     "sign_id": null,
     "question_text": "¿A partir de qué tasa de alcohol en aire espirado se comete en todo caso un delito penal contra la seguridad vial?",
     "options": [
-      { "key": "A", "text": "Superior a 0,50 mg/l." },
-      { "key": "B", "text": "Superior a 0,60 mg/l (1,2 g/l en sangre)." },
-      { "key": "C", "text": "Superior a 0,80 mg/l." }
+      {
+        "key": "A",
+        "text": "Superior a 0,50 mg/l."
+      },
+      {
+        "key": "B",
+        "text": "Superior a 0,60 mg/l (1,2 g/l en sangre)."
+      },
+      {
+        "key": "C",
+        "text": "Superior a 0,80 mg/l."
+      }
     ],
     "correct_key": "B",
     "explanation": "El Art. 379.2 del Código Penal tipifica como delito conducir un vehículo a motor o ciclomotor con más de 0,60 mg/l de alcohol en aire espirado (o 1,2 g/l en sangre), además de la negativa a someterse a las pruebas.",
@@ -1420,9 +2081,18 @@
     "sign_id": null,
     "question_text": "¿Cuántos puntos del permiso se pierden por conducir sujetando con la mano el teléfono móvil?",
     "options": [
-      { "key": "A", "text": "6 puntos." },
-      { "key": "B", "text": "3 puntos." },
-      { "key": "C", "text": "4 puntos." }
+      {
+        "key": "A",
+        "text": "6 puntos."
+      },
+      {
+        "key": "B",
+        "text": "3 puntos."
+      },
+      {
+        "key": "C",
+        "text": "4 puntos."
+      }
     ],
     "correct_key": "A",
     "explanation": "Desde la reforma de la Ley 18/2021, utilizar sujetando con la mano dispositivos de telefonía móvil mientras se conduce resta 6 puntos (y 200 € de multa).",
@@ -1439,9 +2109,18 @@
     "sign_id": null,
     "question_text": "¿Cuántos puntos se retiran por no llevar abrochado o usar incorrectamente el cinturón de seguridad?",
     "options": [
-      { "key": "A", "text": "3 puntos." },
-      { "key": "B", "text": "4 puntos." },
-      { "key": "C", "text": "6 puntos." }
+      {
+        "key": "A",
+        "text": "3 puntos."
+      },
+      {
+        "key": "B",
+        "text": "4 puntos."
+      },
+      {
+        "key": "C",
+        "text": "6 puntos."
+      }
     ],
     "correct_key": "B",
     "explanation": "No hacer uso o no usar correctamente el cinturón de seguridad, el sistema de retención infantil (SRI) o el casco obligatorio supone la pérdida de 4 puntos.",
@@ -1458,9 +2137,18 @@
     "sign_id": null,
     "question_text": "¿Con cuántos puntos parte un conductor novel y cuántos años sin infracciones que resten necesita para alcanzar el máximo de 15 puntos?",
     "options": [
-      { "key": "A", "text": "Parte con 8 puntos y alcanza 15 tras 8 años limpios (2 + 3 + 3)." },
-      { "key": "B", "text": "Parte con 12 puntos y alcanza 15 tras 3 años." },
-      { "key": "C", "text": "Parte con 8 puntos y alcanza 15 tras 5 años." }
+      {
+        "key": "A",
+        "text": "Parte con 8 puntos y alcanza 15 tras 8 años limpios (2 + 3 + 3)."
+      },
+      {
+        "key": "B",
+        "text": "Parte con 12 puntos y alcanza 15 tras 3 años."
+      },
+      {
+        "key": "C",
+        "text": "Parte con 8 puntos y alcanza 15 tras 5 años."
+      }
     ],
     "correct_key": "A",
     "explanation": "Saldo inicial: 8 puntos. Tras 2 años sin infracciones pasa a 12; tras otros 3 años limpios suma +2 (14); y tras otros 3 años limpios suma +1 (15 máximo).",
@@ -1477,9 +2165,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es el límite máximo de puntos que se pueden perder en un solo día por acumulación de infracciones?",
     "options": [
-      { "key": "A", "text": "6 puntos en cualquier caso." },
-      { "key": "B", "text": "8 puntos, salvo que concurra alguna infracción muy grave." },
-      { "key": "C", "text": "No existe límite diario." }
+      {
+        "key": "A",
+        "text": "6 puntos en cualquier caso."
+      },
+      {
+        "key": "B",
+        "text": "8 puntos, salvo que concurra alguna infracción muy grave."
+      },
+      {
+        "key": "C",
+        "text": "No existe límite diario."
+      }
     ],
     "correct_key": "B",
     "explanation": "En un mismo día no pueden perderse más de 8 puntos por acumulación de infracciones, salvo que alguna de las infracciones cometidas sea muy grave.",
@@ -1496,9 +2193,18 @@
     "sign_id": null,
     "question_text": "¿Cuántos puntos pueden recuperarse con un curso de recuperación parcial y con qué frecuencia (conductor no profesional)?",
     "options": [
-      { "key": "A", "text": "Hasta 6 puntos cada año." },
-      { "key": "B", "text": "Hasta 4 puntos, realizando un curso de 10 horas cada 2 años." },
-      { "key": "C", "text": "Hasta 8 puntos tras aprobar un examen." }
+      {
+        "key": "A",
+        "text": "Hasta 6 puntos cada año."
+      },
+      {
+        "key": "B",
+        "text": "Hasta 4 puntos, realizando un curso de 10 horas cada 2 años."
+      },
+      {
+        "key": "C",
+        "text": "Hasta 8 puntos tras aprobar un examen."
+      }
     ],
     "correct_key": "B",
     "explanation": "El curso de recuperación parcial (10 h, sin examen) recupera hasta 4 puntos (sin rebasar el saldo máximo). Puede hacerse 1 vez cada 2 años para particulares y 1 vez al año para profesionales.",
@@ -1515,9 +2221,18 @@
     "sign_id": null,
     "question_text": "¿Cuántos puntos se pierden por arrojar a la vía objetos que puedan producir incendios o accidentes?",
     "options": [
-      { "key": "A", "text": "6 puntos." },
-      { "key": "B", "text": "4 puntos." },
-      { "key": "C", "text": "3 puntos." }
+      {
+        "key": "A",
+        "text": "6 puntos."
+      },
+      {
+        "key": "B",
+        "text": "4 puntos."
+      },
+      {
+        "key": "C",
+        "text": "3 puntos."
+      }
     ],
     "correct_key": "A",
     "explanation": "Arrojar a la vía o sus inmediaciones objetos que puedan provocar incendios o accidentes pasó a ser infracción muy grave sancionada con 500 € y 6 puntos.",
@@ -1534,9 +2249,18 @@
     "sign_id": null,
     "question_text": "¿Cuántos puntos resta conducir utilizando auriculares o cascos conectados a un reproductor de audio?",
     "options": [
-      { "key": "A", "text": "6 puntos." },
-      { "key": "B", "text": "3 puntos." },
-      { "key": "C", "text": "Ninguno si solo se usa uno." }
+      {
+        "key": "A",
+        "text": "6 puntos."
+      },
+      {
+        "key": "B",
+        "text": "3 puntos."
+      },
+      {
+        "key": "C",
+        "text": "Ninguno si solo se usa uno."
+      }
     ],
     "correct_key": "B",
     "explanation": "Conducir con cascos o auriculares conectados a aparatos receptores o reproductores de sonido (salvo dispositivos homologados para moto cuando proceda) resta 3 puntos.",
@@ -1553,9 +2277,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la sanción en puntos por no respetar el margen lateral mínimo al adelantar a un ciclista (1,5 m)?",
     "options": [
-      { "key": "A", "text": "3 puntos." },
-      { "key": "B", "text": "4 puntos." },
-      { "key": "C", "text": "6 puntos." }
+      {
+        "key": "A",
+        "text": "3 puntos."
+      },
+      {
+        "key": "B",
+        "text": "4 puntos."
+      },
+      {
+        "key": "C",
+        "text": "6 puntos."
+      }
     ],
     "correct_key": "C",
     "explanation": "Adelantar poniendo en peligro o entorpeciendo a ciclistas o sin dejar la separación mínima de 1,5 metros conlleva la pérdida de 6 puntos.",
@@ -1572,9 +2305,18 @@
     "sign_id": null,
     "question_text": "Si duplica la velocidad de un turismo (por ejemplo, de 50 a 100 km/h), ¿cómo aumenta aproximadamente la distancia de frenado?",
     "options": [
-      { "key": "A", "text": "Se multiplica por 2." },
-      { "key": "B", "text": "Se multiplica por 4 (el cuadrado de la velocidad)." },
-      { "key": "C", "text": "Se multiplica por 3." }
+      {
+        "key": "A",
+        "text": "Se multiplica por 2."
+      },
+      {
+        "key": "B",
+        "text": "Se multiplica por 4 (el cuadrado de la velocidad)."
+      },
+      {
+        "key": "C",
+        "text": "Se multiplica por 3."
+      }
     ],
     "correct_key": "B",
     "explanation": "La distancia de reacción es proporcional a la velocidad (se duplica), pero la distancia de frenado crece con el cuadrado de la velocidad: al doblar la velocidad se cuadruplica.",
@@ -1591,16 +2333,24 @@
     "sign_id": null,
     "question_text": "La presencia de drogas en el organismo mientras se conduce un vehículo está sancionada:",
     "options": [
-      { "key": "A", "text": "Solo si el conductor muestra síntomas evidentes." },
-      { "key": "B", "text": "Con la mera presencia (salvo prescripción médica que no afecte a la aptitud)." },
-      { "key": "C", "text": "Solo si se supera una tasa de 0,15 mg/l." }
+      {
+        "key": "A",
+        "text": "Solo si el conductor muestra síntomas evidentes."
+      },
+      {
+        "key": "B",
+        "text": "Con la mera presencia (salvo prescripción médica que no afecte a la aptitud)."
+      },
+      {
+        "key": "C",
+        "text": "Solo si se supera una tasa de 0,15 mg/l."
+      }
     ],
     "correct_key": "B",
     "explanation": "En España rige tolerancia cero para drogas ilegales: la simple presencia confirmada supone sanción de 1.000 € y 6 puntos, salvo sustancias recetadas con finalidad terapéutica cuando el conductor esté en condiciones de utilizar el vehículo.",
     "mnemonic_trick": "Drogas: tolerancia cero (1.000 € + 6 puntos por mera presencia).",
     "content_version": "2026.12.1"
   },
-
   {
     "id": "B-ADA-001",
     "license_type": "B",
@@ -1611,9 +2361,18 @@
     "sign_id": null,
     "question_text": "El sistema de información de ángulo muerto (BSM), ¿actúa sobre la dirección del vehículo si iniciamos un cambio de carril?",
     "options": [
-      { "key": "A", "text": "No, únicamente avisa mediante alertas luminosas, sonoras o hápticas." },
-      { "key": "B", "text": "Sí, frena la rueda contraria y corrige el volante." },
-      { "key": "C", "text": "Sí, detiene el vehículo por completo." }
+      {
+        "key": "A",
+        "text": "No, únicamente avisa mediante alertas luminosas, sonoras o hápticas."
+      },
+      {
+        "key": "B",
+        "text": "Sí, frena la rueda contraria y corrige el volante."
+      },
+      {
+        "key": "C",
+        "text": "Sí, detiene el vehículo por completo."
+      }
     ],
     "correct_key": "A",
     "explanation": "El BSM (Blind Spot Monitor) es un sistema de aviso: detecta vehículos en el ángulo muerto y emite alerta (luz en el retrovisor o pitido), pero no interviene en el volante.",
@@ -1630,9 +2389,18 @@
     "sign_id": null,
     "question_text": "¿Qué diferencia existe entre los sistemas ADAS LDW y LKA?",
     "options": [
-      { "key": "A", "text": "LDW corrige la trayectoria y LKA solo avisa." },
-      { "key": "B", "text": "LDW avisa de salida involuntaria de carril y LKA interviene corrigiendo la dirección." },
-      { "key": "C", "text": "Ambos regulan la presión de los neumáticos." }
+      {
+        "key": "A",
+        "text": "LDW corrige la trayectoria y LKA solo avisa."
+      },
+      {
+        "key": "B",
+        "text": "LDW avisa de salida involuntaria de carril y LKA interviene corrigiendo la dirección."
+      },
+      {
+        "key": "C",
+        "text": "Ambos regulan la presión de los neumáticos."
+      }
     ],
     "correct_key": "B",
     "explanation": "LDW (Lane Departure Warning) es de advertencia (sonora, vibración o visual). LKA (Lane Keeping Assist) interviene activamente sobre la dirección para mantener el vehículo en el carril.",
@@ -1649,9 +2417,18 @@
     "sign_id": null,
     "question_text": "¿Para qué sirve el sistema AEB en un automóvil moderno?",
     "options": [
-      { "key": "A", "text": "Para monitorizar la presión de los neumáticos." },
-      { "key": "B", "text": "Para frenar autónomamente en caso de colisión inminente si el conductor no reacciona." },
-      { "key": "C", "text": "Para encender las luces largas en autovía." }
+      {
+        "key": "A",
+        "text": "Para monitorizar la presión de los neumáticos."
+      },
+      {
+        "key": "B",
+        "text": "Para frenar autónomamente en caso de colisión inminente si el conductor no reacciona."
+      },
+      {
+        "key": "C",
+        "text": "Para encender las luces largas en autovía."
+      }
     ],
     "correct_key": "B",
     "explanation": "AEB (Autonomous Emergency Braking) detecta riesgo de colisión con vehículos, peatones o ciclistas, alerta al conductor y activa los frenos automáticamente si no hay respuesta.",
@@ -1668,9 +2445,18 @@
     "sign_id": null,
     "question_text": "¿Qué función cumple el sistema ISA (Asistente Inteligente de Velocidad)?",
     "options": [
-      { "key": "A", "text": "Sustituye totalmente al conductor en autovía." },
-      { "key": "B", "text": "Detecta el límite de velocidad mediante cámara/GPS y advierte o ayuda a no superarlo." },
-      { "key": "C", "text": "Bloquea permanentemente el pedal del freno." }
+      {
+        "key": "A",
+        "text": "Sustituye totalmente al conductor en autovía."
+      },
+      {
+        "key": "B",
+        "text": "Detecta el límite de velocidad mediante cámara/GPS y advierte o ayuda a no superarlo."
+      },
+      {
+        "key": "C",
+        "text": "Bloquea permanentemente el pedal del freno."
+      }
     ],
     "correct_key": "B",
     "explanation": "El ISA combina lectura de señales y cartografía digital para informar del límite vigente y avisar o limitar la potencia si el conductor lo supera; puede anularse voluntariamente pisando firme el acelerador.",
@@ -1687,9 +2473,18 @@
     "sign_id": null,
     "question_text": "¿Qué es el EDR (Event Data Recorder) obligatorio en turismos de nueva homologación?",
     "options": [
-      { "key": "A", "text": "Un detector de radares fijos." },
-      { "key": "B", "text": "Una «caja negra» que registra datos técnicos instantes antes y después de un accidente." },
-      { "key": "C", "text": "Un asistente de aparcamiento automático." }
+      {
+        "key": "A",
+        "text": "Un detector de radares fijos."
+      },
+      {
+        "key": "B",
+        "text": "Una «caja negra» que registra datos técnicos instantes antes y después de un accidente."
+      },
+      {
+        "key": "C",
+        "text": "Un asistente de aparcamiento automático."
+      }
     ],
     "correct_key": "B",
     "explanation": "El EDR graba de forma anónima parámetros técnicos (velocidad, frenada, estado del cinturón, airbag) segundos antes y después de una colisión para investigar siniestros.",
@@ -1706,9 +2501,18 @@
     "sign_id": null,
     "question_text": "¿Qué significan las siglas DDR en seguridad activa?",
     "options": [
-      { "key": "A", "text": "Detector de somnolencia y fatiga del conductor." },
-      { "key": "B", "text": "Distribución dinámica de frenado." },
-      { "key": "C", "text": "Detección de rampas." }
+      {
+        "key": "A",
+        "text": "Detector de somnolencia y fatiga del conductor."
+      },
+      {
+        "key": "B",
+        "text": "Distribución dinámica de frenado."
+      },
+      {
+        "key": "C",
+        "text": "Detección de rampas."
+      }
     ],
     "correct_key": "A",
     "explanation": "DDR (Driver Drowsiness Recognition) evalúa patrones de volante y parpadeo/comportamiento para alertar de somnolencia o cansancio. Su complementario ADDW vigila distracciones.",
@@ -1725,9 +2529,18 @@
     "sign_id": null,
     "question_text": "¿Qué hace el sistema RCTA (Alerta de Tráfico Cruzado Trasero)?",
     "options": [
-      { "key": "A", "text": "Avisa y puede frenar al salir marcha atrás de un aparcamiento si se aproxima un vehículo o peatón." },
-      { "key": "B", "text": "Controla el arranque en pendiente hacia delante." },
-      { "key": "C", "text": "Estabiliza el remolque a alta velocidad." }
+      {
+        "key": "A",
+        "text": "Avisa y puede frenar al salir marcha atrás de un aparcamiento si se aproxima un vehículo o peatón."
+      },
+      {
+        "key": "B",
+        "text": "Controla el arranque en pendiente hacia delante."
+      },
+      {
+        "key": "C",
+        "text": "Estabiliza el remolque a alta velocidad."
+      }
     ],
     "correct_key": "A",
     "explanation": "El RCTA (Rear Cross Traffic Alert) usa radares traseros al maniobrar marcha atrás a baja velocidad (habitualmente hasta unos 15 km/h) para advertir de tráfico transversal.",
@@ -1744,9 +2557,18 @@
     "sign_id": null,
     "question_text": "¿Para qué sirve el sistema TPMS?",
     "options": [
-      { "key": "A", "text": "Controla la temperatura del aceite motor." },
-      { "key": "B", "text": "Vigila en tiempo real la presión de inflado de los neumáticos." },
-      { "key": "C", "text": "Mide el nivel de líquido refrigerante." }
+      {
+        "key": "A",
+        "text": "Controla la temperatura del aceite motor."
+      },
+      {
+        "key": "B",
+        "text": "Vigila en tiempo real la presión de inflado de los neumáticos."
+      },
+      {
+        "key": "C",
+        "text": "Mide el nivel de líquido refrigerante."
+      }
     ],
     "correct_key": "B",
     "explanation": "TPMS (Tyre Pressure Monitoring System) alerta en el cuadro cuando uno o varios neumáticos pierden presión, mejorando seguridad y consumo.",
@@ -1763,9 +2585,18 @@
     "sign_id": null,
     "question_text": "¿A qué altura correcta debe colocarse la parte superior del reposacabezas?",
     "options": [
-      { "key": "A", "text": "A la altura de la nuca." },
-      { "key": "B", "text": "Alineada con la parte superior de la cabeza y a unos 4 cm como máximo de distancia." },
-      { "key": "C", "text": "A la altura de los hombros." }
+      {
+        "key": "A",
+        "text": "A la altura de la nuca."
+      },
+      {
+        "key": "B",
+        "text": "Alineada con la parte superior de la cabeza y a unos 4 cm como máximo de distancia."
+      },
+      {
+        "key": "C",
+        "text": "A la altura de los hombros."
+      }
     ],
     "correct_key": "B",
     "explanation": "Para prevenir el latigazo cervical, el borde superior del reposacabezas debe quedar a la altura de la parte alta de la cabeza y lo más cerca posible (menos de 4 cm).",
@@ -1782,9 +2613,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la altura mínima legal para que un menor pueda viajar en el asiento delantero sin sistema de retención infantil (SRI)?",
     "options": [
-      { "key": "A", "text": "Superior a 135 cm (y se recomienda usar SRI hasta 150 cm)." },
-      { "key": "B", "text": "Al cumplir los 8 años independientemente de la altura." },
-      { "key": "C", "text": "A partir de 110 cm." }
+      {
+        "key": "A",
+        "text": "Superior a 135 cm (y se recomienda usar SRI hasta 150 cm)."
+      },
+      {
+        "key": "B",
+        "text": "Al cumplir los 8 años independientemente de la altura."
+      },
+      {
+        "key": "C",
+        "text": "A partir de 110 cm."
+      }
     ],
     "correct_key": "A",
     "explanation": "Los menores de estatura igual o inferior a 135 cm deben usar obligatoriamente SRI adecuado y viajar en los asientos traseros salvo las excepciones reglamentarias (biplaza, plazas traseras ocupadas por otros menores con SRI o imposibilidad de instalarlos).",
@@ -1801,9 +2641,18 @@
     "sign_id": null,
     "question_text": "Si excepcionalmente se coloca un SRI orientado hacia atrás en el asiento delantero, ¿qué debe hacerse con el airbag frontal del acompañante?",
     "options": [
-      { "key": "A", "text": "Dejarlo activado para doble protección." },
-      { "key": "B", "text": "Desconectarlo obligatoriamente antes de iniciar la marcha." },
-      { "key": "C", "text": "Retrasar el respaldo al máximo manteniendo el airbag activo." }
+      {
+        "key": "A",
+        "text": "Dejarlo activado para doble protección."
+      },
+      {
+        "key": "B",
+        "text": "Desconectarlo obligatoriamente antes de iniciar la marcha."
+      },
+      {
+        "key": "C",
+        "text": "Retrasar el respaldo al máximo manteniendo el airbag activo."
+      }
     ],
     "correct_key": "B",
     "explanation": "Es muy peligroso e ilegal colocar una sillita a contramarcha en el asiento delantero con el airbag frontal activo, pues al desplegarse puede causar lesiones gravísimas o mortales al bebé.",
@@ -1820,9 +2669,18 @@
     "sign_id": null,
     "question_text": "¿Qué función cumple la señal ESS (Señal de Frenada de Emergencia)?",
     "options": [
-      { "key": "A", "text": "Parpadea rápidamente las luces de freno (o activa emergencia) ante una frenada brusca para alertar a los vehículos de atrás." },
-      { "key": "B", "text": "Activa el freno de mano eléctrico en autopista." },
-      { "key": "C", "text": "Reduce la potencia del motor en caso de lluvia." }
+      {
+        "key": "A",
+        "text": "Parpadea rápidamente las luces de freno (o activa emergencia) ante una frenada brusca para alertar a los vehículos de atrás."
+      },
+      {
+        "key": "B",
+        "text": "Activa el freno de mano eléctrico en autopista."
+      },
+      {
+        "key": "C",
+        "text": "Reduce la potencia del motor en caso de lluvia."
+      }
     ],
     "correct_key": "A",
     "explanation": "El ESS (Emergency Stop Signal) hace parpadear las luces de freno o conecta las de emergencia durante una deceleración fuerte para advertir del riesgo de alcance.",
@@ -1839,9 +2697,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la profundidad mínima legal de dibujo en las ranuras principales de los neumáticos de un turismo?",
     "options": [
-      { "key": "A", "text": "1,6 mm." },
-      { "key": "B", "text": "3,0 mm." },
-      { "key": "C", "text": "0,8 mm." }
+      {
+        "key": "A",
+        "text": "1,6 mm."
+      },
+      {
+        "key": "B",
+        "text": "3,0 mm."
+      },
+      {
+        "key": "C",
+        "text": "0,8 mm."
+      }
     ],
     "correct_key": "A",
     "explanation": "La profundidad mínima reglamentaria en la banda de rodadura de turismos es de 1,6 mm (aunque por seguridad en lluvia conviene sustituirlos antes de llegar a 3 mm).",
@@ -1858,16 +2725,24 @@
     "sign_id": null,
     "question_text": "En un vehículo equipado con ABS, ante una frenada de emergencia sobre firme resbaladizo, ¿cómo debe pisarse el pedal de freno?",
     "options": [
-      { "key": "A", "text": "Bombeando suavemente para no bloquear." },
-      { "key": "B", "text": "A fondo y de forma constante hasta detenerse (y embrague al final), aunque el pedal vibre." },
-      { "key": "C", "text": "A mitad de recorrido y alternando con el freno de mano." }
+      {
+        "key": "A",
+        "text": "Bombeando suavemente para no bloquear."
+      },
+      {
+        "key": "B",
+        "text": "A fondo y de forma constante hasta detenerse (y embrague al final), aunque el pedal vibre."
+      },
+      {
+        "key": "C",
+        "text": "A mitad de recorrido y alternando con el freno de mano."
+      }
     ],
     "correct_key": "B",
     "explanation": "El ABS evita el bloqueo de las ruedas y permite mantener la dirección. La técnica correcta es frenar a fondo de forma continua ignorando las pulsaciones del pedal.",
     "mnemonic_trick": "Con ABS: pisa a fondo y no sueltes aunque vibre.",
     "content_version": "2026.12.1"
   },
-
   {
     "id": "B-V26-001",
     "license_type": "B",
@@ -1878,9 +2753,18 @@
     "sign_id": null,
     "question_text": "¿Qué colectivos quedan incluidos bajo el concepto de «usuario vulnerable» reforzado por el RD 518/2026?",
     "options": [
-      { "key": "A", "text": "Únicamente peatones y ciclistas." },
-      { "key": "B", "text": "Peatones, ciclistas, motoristas y usuarios de Vehículos de Movilidad Personal (VMP)." },
-      { "key": "C", "text": "Conductores noveles y mayores de 70 años." }
+      {
+        "key": "A",
+        "text": "Únicamente peatones y ciclistas."
+      },
+      {
+        "key": "B",
+        "text": "Peatones, ciclistas, motoristas y usuarios de Vehículos de Movilidad Personal (VMP)."
+      },
+      {
+        "key": "C",
+        "text": "Conductores noveles y mayores de 70 años."
+      }
     ],
     "correct_key": "B",
     "explanation": "El marco de protección reforzado en 2026 engloba a peatones, ciclistas, usuarios de ciclomotores/motocicletas y conductores de VMP (patinetes eléctricos).",
@@ -1897,9 +2781,18 @@
     "sign_id": null,
     "question_text": "En vías interurbanas, ¿cuándo está exento un ciclista de llevar casco de protección homologado?",
     "options": [
-      { "key": "A", "text": "En rampas ascendentes prolongadas o calor extremo." },
-      { "key": "B", "text": "No existen ya exenciones por calor o rampas: es obligatorio en toda vía interurbana." },
-      { "key": "C", "text": "Cuando circule en grupo de más de tres." }
+      {
+        "key": "A",
+        "text": "En rampas ascendentes prolongadas o calor extremo."
+      },
+      {
+        "key": "B",
+        "text": "No existen ya exenciones por calor o rampas: es obligatorio en toda vía interurbana."
+      },
+      {
+        "key": "C",
+        "text": "Cuando circule en grupo de más de tres."
+      }
     ],
     "correct_key": "B",
     "explanation": "La novedad principal del RD 518/2026 (en vigor desde el 1 de octubre de 2026) es eliminar las antiguas excepciones por rampas ascendentes prolongadas o calor extremo: el casco ciclista es obligatorio en vías interurbanas.",
@@ -1916,9 +2809,18 @@
     "sign_id": null,
     "question_text": "Tras la reforma de octubre de 2026 (RD 518/2026), ¿siguen exentos de llevar cinturón en poblado los taxistas, repartidores en trayectos cortos o profesores de autoescuela?",
     "options": [
-      { "key": "A", "text": "No, esas exenciones en poblado han sido suprimidas." },
-      { "key": "B", "text": "Sí, continúan exentos por debajo de 30 km/h." },
-      { "key": "C", "text": "Solo los profesores de autoescuela." }
+      {
+        "key": "A",
+        "text": "No, esas exenciones en poblado han sido suprimidas."
+      },
+      {
+        "key": "B",
+        "text": "Sí, continúan exentos por debajo de 30 km/h."
+      },
+      {
+        "key": "C",
+        "text": "Solo los profesores de autoescuela."
+      }
     ],
     "correct_key": "A",
     "explanation": "El RD 518/2026 elimina las exenciones de cinturón en poblado para taxistas, repartidores y profesores de autoescuela. Solo permanecen exentos en maniobras de marcha atrás/estacionamiento, certificado médico acreditado y servicios de urgencia en poblado.",
@@ -1935,9 +2837,18 @@
     "sign_id": null,
     "question_text": "Al circular dentro de poblado detrás de un ciclista, ¿qué distancia de seguridad mínima debe guardarse?",
     "options": [
-      { "key": "A", "text": "1,5 metros." },
-      { "key": "B", "text": "5 metros como mínimo." },
-      { "key": "C", "text": "2 metros." }
+      {
+        "key": "A",
+        "text": "1,5 metros."
+      },
+      {
+        "key": "B",
+        "text": "5 metros como mínimo."
+      },
+      {
+        "key": "C",
+        "text": "2 metros."
+      }
     ],
     "correct_key": "B",
     "explanation": "En vías urbanas, además del 1,5 m lateral al adelantar, el RD 518/2026 fija una distancia longitudinal mínima de 5 metros al circular detrás de una bicicleta.",
@@ -1954,9 +2865,18 @@
     "sign_id": null,
     "question_text": "Fuera de poblado, en una carretera con dos o más carriles por sentido, ¿cómo se adelanta a un ciclista?",
     "options": [
-      { "key": "A", "text": "Dejando 1,5 m en el mismo carril." },
-      { "key": "B", "text": "Cambiando completamente de carril y respetando al menos 1,5 m y la reducción de velocidad correspondiente." },
-      { "key": "C", "text": "Tocando el claxon antes de pasar pegado a la línea." }
+      {
+        "key": "A",
+        "text": "Dejando 1,5 m en el mismo carril."
+      },
+      {
+        "key": "B",
+        "text": "Cambiando completamente de carril y respetando al menos 1,5 m y la reducción de velocidad correspondiente."
+      },
+      {
+        "key": "C",
+        "text": "Tocando el claxon antes de pasar pegado a la línea."
+      }
     ],
     "correct_key": "B",
     "explanation": "En vías con más de un carril por sentido, al adelantar a ciclos o ciclomotores es obligatorio ocupar completamente el carril contiguo (y dejar siempre un mínimo de 1,5 m).",
@@ -1973,9 +2893,18 @@
     "sign_id": null,
     "question_text": "Según la normativa de 2026 para Vehículos de Movilidad Personal (VMP / patinetes eléctricos), ¿qué requisitos se exigen?",
     "options": [
-      { "key": "A", "text": "Edad mínima de 15 años, casco obligatorio, chaleco reflectante de noche/baja visibilidad e inscripción en el Registro de VMP." },
-      { "key": "B", "text": "Edad mínima de 12 años y solo casco fuera de poblado." },
-      { "key": "C", "text": "Permiso B obligatorio y seguro opcional." }
+      {
+        "key": "A",
+        "text": "Edad mínima de 15 años, casco obligatorio, chaleco reflectante de noche/baja visibilidad e inscripción en el Registro de VMP."
+      },
+      {
+        "key": "B",
+        "text": "Edad mínima de 12 años y solo casco fuera de poblado."
+      },
+      {
+        "key": "C",
+        "text": "Permiso B obligatorio y seguro opcional."
+      }
     ],
     "correct_key": "A",
     "explanation": "El RD 518/2026 consolida el uso obligatorio de casco, edad mínima de 15 años, prenda reflectante de noche o con baja visibilidad e inscripción registral obligatoria para VMP (además del certificado técnico).",
@@ -1992,9 +2921,18 @@
     "sign_id": null,
     "question_text": "Al circular en motocicleta por una vía interurbana tras la reforma de octubre de 2026, ¿qué equipamiento adicional al casco resulta obligatorio?",
     "options": [
-      { "key": "A", "text": "Guantes de protección homologados y calzado cerrado." },
-      { "key": "B", "text": "Chaleco fluorescente amarillo a plena luz del día en uso particular." },
-      { "key": "C", "text": "Solo gafas de sol." }
+      {
+        "key": "A",
+        "text": "Guantes de protección homologados y calzado cerrado."
+      },
+      {
+        "key": "B",
+        "text": "Chaleco fluorescente amarillo a plena luz del día en uso particular."
+      },
+      {
+        "key": "C",
+        "text": "Solo gafas de sol."
+      }
     ],
     "correct_key": "A",
     "explanation": "En vías interurbanas, el RD 518/2026 refuerza la protección de motoristas haciendo obligatorios los guantes de protección y el calzado cerrado junto con el casco homologado. En uso profesional (reparto) de moto, bici o VMP se exige casco y chaleco reflectante en todo momento.",
@@ -2011,9 +2949,18 @@
     "sign_id": null,
     "question_text": "Si una persona utiliza bicicleta, VMP o motocicleta para una actividad profesional (reparto o mensajería), ¿qué debe llevar?",
     "options": [
-      { "key": "A", "text": "Casco y chaleco reflectante en todo momento." },
-      { "key": "B", "text": "Solo casco de noche." },
-      { "key": "C", "text": "No existe ninguna exigencia distinta al uso particular." }
+      {
+        "key": "A",
+        "text": "Casco y chaleco reflectante en todo momento."
+      },
+      {
+        "key": "B",
+        "text": "Solo casco de noche."
+      },
+      {
+        "key": "C",
+        "text": "No existe ninguna exigencia distinta al uso particular."
+      }
     ],
     "correct_key": "A",
     "explanation": "La nota oficial de la DGT sobre el RD 518/2026 establece la obligatoriedad de casco y chaleco reflectante en todo momento cuando bicis, VMP, ciclomotores o motos se destinan a actividad profesional.",
@@ -2030,9 +2977,18 @@
     "sign_id": null,
     "question_text": "Al rebasar a un vehículo de asistencia en carretera o averiado detenido en el arcén de una vía interurbana, ¿qué precaución velocidad/distancia aplica?",
     "options": [
-      { "key": "A", "text": "Reducir al menos 20 km/h respecto al límite de la vía y cambiar de carril si hay dos o más por sentido (o dejar 1,5 m)." },
-      { "key": "B", "text": "Mantener la velocidad máxima sin invadir el carril izquierdo." },
-      { "key": "C", "text": "Tocar el claxon sin cambiar de velocidad." }
+      {
+        "key": "A",
+        "text": "Reducir al menos 20 km/h respecto al límite de la vía y cambiar de carril si hay dos o más por sentido (o dejar 1,5 m)."
+      },
+      {
+        "key": "B",
+        "text": "Mantener la velocidad máxima sin invadir el carril izquierdo."
+      },
+      {
+        "key": "C",
+        "text": "Tocar el claxon sin cambiar de velocidad."
+      }
     ],
     "correct_key": "A",
     "explanation": "La reforma extiende la protección (-20 km/h sobre el límite máximo de la vía y cambio de carril o separación lateral de seguridad) al rebasamiento de vehículos averiados y auxilio en carretera en el arcén.",
@@ -2049,9 +3005,18 @@
     "sign_id": null,
     "question_text": "¿Tiene prioridad un grupo de ciclistas en una glorieta respecto a un turismo que quiere acceder?",
     "options": [
-      { "key": "A", "text": "Sí, cuando el primer ciclista haya iniciado el cruce o entrado en la glorieta, todo el pelotón se considera unidad." },
-      { "key": "B", "text": "No, cada ciclista debe ceder el paso individualmente." },
-      { "key": "C", "text": "Solo si llevan coche de apoyo detrás." }
+      {
+        "key": "A",
+        "text": "Sí, cuando el primer ciclista haya iniciado el cruce o entrado en la glorieta, todo el pelotón se considera unidad."
+      },
+      {
+        "key": "B",
+        "text": "No, cada ciclista debe ceder el paso individualmente."
+      },
+      {
+        "key": "C",
+        "text": "Solo si llevan coche de apoyo detrás."
+      }
     ],
     "correct_key": "A",
     "explanation": "Cuando los ciclistas circulan en grupo, tienen prioridad en glorietas e intersecciones desde el momento en que el primero entra en la misma: no se debe cortar el pelotón.",
@@ -2068,9 +3033,18 @@
     "sign_id": null,
     "question_text": "¿Cuándo se permite dar marcha atrás o estacionar sin llevar el cinturón abrochado?",
     "options": [
-      { "key": "A", "text": "Durante la maniobra de marcha atrás o de estacionamiento." },
-      { "key": "B", "text": "Al conducir a menos de 20 km/h por garajes o calles peatonales." },
-      { "key": "C", "text": "Nunca está exento." }
+      {
+        "key": "A",
+        "text": "Durante la maniobra de marcha atrás o de estacionamiento."
+      },
+      {
+        "key": "B",
+        "text": "Al conducir a menos de 20 km/h por garajes o calles peatonales."
+      },
+      {
+        "key": "C",
+        "text": "Nunca está exento."
+      }
     ],
     "correct_key": "A",
     "explanation": "El Art. 119 RGCir mantiene la exención durante la maniobra de marcha atrás o de estacionamiento para facilitar la visibilidad directa al girar el tronco.",
@@ -2087,9 +3061,18 @@
     "sign_id": null,
     "question_text": "¿Cuál es la velocidad máxima por construcción permitida para un VMP y por qué tipo de vías tiene prohibido circular?",
     "options": [
-      { "key": "A", "text": "Entre 6 y 25 km/h; prohibido por aceras, zonas peatonales, travesías, autopistas, autovías y vías interurbanas." },
-      { "key": "B", "text": "Hasta 45 km/h; permitido en vías interurbanas por el arcén." },
-      { "key": "C", "text": "Hasta 30 km/h; permitido por aceras anchas." }
+      {
+        "key": "A",
+        "text": "Entre 6 y 25 km/h; prohibido por aceras, zonas peatonales, travesías, autopistas, autovías y vías interurbanas."
+      },
+      {
+        "key": "B",
+        "text": "Hasta 45 km/h; permitido en vías interurbanas por el arcén."
+      },
+      {
+        "key": "C",
+        "text": "Hasta 30 km/h; permitido por aceras anchas."
+      }
     ],
     "correct_key": "A",
     "explanation": "Por definición reglamentaria, los VMP alcanzan entre 6 y 25 km/h y no pueden circular por aceras, zonas peatonales, vías interurbanas, travesías, autopistas, autovías ni túneles urbanos.",
@@ -2106,9 +3089,18 @@
     "sign_id": null,
     "question_text": "Fuera de poblado, ¿por qué lado debe caminar un peatón cuando no existe acera ni zona peatonal?",
     "options": [
-      { "key": "A", "text": "Por la izquierda, para ver de frente los vehículos que se aproximan." },
-      { "key": "B", "text": "Por la derecha, en el sentido del tráfico." },
-      { "key": "C", "text": "Es indiferente si lleva chaleco." }
+      {
+        "key": "A",
+        "text": "Por la izquierda, para ver de frente los vehículos que se aproximan."
+      },
+      {
+        "key": "B",
+        "text": "Por la derecha, en el sentido del tráfico."
+      },
+      {
+        "key": "C",
+        "text": "Es indiferente si lleva chaleco."
+      }
     ],
     "correct_key": "A",
     "explanation": "Fuera de poblado (y en poblado cuando haya razones de seguridad) el peatón solo caminará por la izquierda para poder reaccionar viendo los vehículos de frente. Excepciones: empuje de bici/ciclomotor, silla de ruedas, cortejos o grupos dirigidos.",
@@ -2125,16 +3117,24 @@
     "sign_id": "pasillo_emergencia",
     "question_text": "En una autovía con DOS carriles por sentido que se queda detenida por un accidente, ¿cómo debe abrirse el pasillo de emergencia?",
     "options": [
-      { "key": "A", "text": "Ambos carriles se pegan hacia la derecha." },
-      { "key": "B", "text": "El carril derecho se arrima al arcén y el izquierdo hacia la mediana, abriendo hueco en el centro." },
-      { "key": "C", "text": "El carril izquierdo permanece quieto y solo se mueve el derecho." }
+      {
+        "key": "A",
+        "text": "Ambos carriles se pegan hacia la derecha."
+      },
+      {
+        "key": "B",
+        "text": "El carril derecho se arrima al arcén y el izquierdo hacia la mediana, abriendo hueco en el centro."
+      },
+      {
+        "key": "C",
+        "text": "El carril izquierdo permanece quieto y solo se mueve el derecho."
+      }
     ],
     "correct_key": "B",
     "explanation": "En vías de dos carriles por sentido, los vehículos del carril derecho se desplazan hacia el arcén derecho y los del izquierdo hacia el borde izquierdo (mediana), formando el pasillo entre ambos.",
     "mnemonic_trick": "Dos carriles = ábrelo como un libro desde el centro.",
     "content_version": "2026.12.1"
   },
-
   {
     "id": "B-DOC-001",
     "license_type": "B",
@@ -2145,9 +3145,18 @@
     "sign_id": null,
     "question_text": "¿Cuándo debe pasar un turismo particular de uso privado su PRIMERA inspección técnica periódica (ITV)?",
     "options": [
-      { "key": "A", "text": "A los 2 años de la primera matriculación." },
-      { "key": "B", "text": "A los 4 años de la primera matriculación." },
-      { "key": "C", "text": "A los 5 años de la primera matriculación." }
+      {
+        "key": "A",
+        "text": "A los 2 años de la primera matriculación."
+      },
+      {
+        "key": "B",
+        "text": "A los 4 años de la primera matriculación."
+      },
+      {
+        "key": "C",
+        "text": "A los 5 años de la primera matriculación."
+      }
     ],
     "correct_key": "B",
     "explanation": "Turismos particulares: exentos hasta los 4 años; de 4 a 10 años cada 2 años (bienal); a partir de 10 años, anual.",
@@ -2164,9 +3173,18 @@
     "sign_id": null,
     "question_text": "Si el resultado de la inspección ITV de un vehículo es DESFAVORABLE, ¿qué está permitido hacer?",
     "options": [
-      { "key": "A", "text": "Circular normalmente durante dos meses hasta repararlo." },
-      { "key": "B", "text": "Circular únicamente para llevarlo al taller y volver a pasar la ITV." },
-      { "key": "C", "text": "Queda prohibido moverlo incluso en grúa." }
+      {
+        "key": "A",
+        "text": "Circular normalmente durante dos meses hasta repararlo."
+      },
+      {
+        "key": "B",
+        "text": "Circular únicamente para llevarlo al taller y volver a pasar la ITV."
+      },
+      {
+        "key": "C",
+        "text": "Queda prohibido moverlo incluso en grúa."
+      }
     ],
     "correct_key": "B",
     "explanation": "Con ITV desfavorable solo puede trasladarse el vehículo al taller para subsanar los defectos graves y regresar a la estación (plazo máximo 2 meses). Con ITV negativa, solo puede trasladarse por medios ajenos (grúa).",
@@ -2183,9 +3201,18 @@
     "sign_id": null,
     "question_text": "¿Qué daños NO cubre en ningún caso el Seguro Obligatorio de Automóviles (SOA) respecto al responsable del accidente?",
     "options": [
-      { "key": "A", "text": "Los daños corporales sufridos por el propio conductor culpable." },
-      { "key": "B", "text": "Los daños materiales causados al vehículo tercero perjudicado." },
-      { "key": "C", "text": "Las lesiones de los ocupantes del vehículo culpable." }
+      {
+        "key": "A",
+        "text": "Los daños corporales sufridos por el propio conductor culpable."
+      },
+      {
+        "key": "B",
+        "text": "Los daños materiales causados al vehículo tercero perjudicado."
+      },
+      {
+        "key": "C",
+        "text": "Las lesiones de los ocupantes del vehículo culpable."
+      }
     ],
     "correct_key": "A",
     "explanation": "El SOA cubre la responsabilidad civil frente a terceros (daños materiales y corporales de otros y pasajeros), pero nunca los daños materiales del propio vehículo ni las lesiones del conductor culpable.",
@@ -2202,9 +3229,18 @@
     "sign_id": null,
     "question_text": "¿Es obligatorio llevar en papel dentro del coche el recibo de pago del seguro obligatorio en España?",
     "options": [
-      { "key": "A", "text": "No, los agentes comprueban su vigencia telemáticamente en el fichero FIVA." },
-      { "key": "B", "text": "Sí, si no se lleva supone inmovilización." },
-      { "key": "C", "text": "Solo durante el primer año del vehículo." }
+      {
+        "key": "A",
+        "text": "No, los agentes comprueban su vigencia telemáticamente en el fichero FIVA."
+      },
+      {
+        "key": "B",
+        "text": "Sí, si no se lleva supone inmovilización."
+      },
+      {
+        "key": "C",
+        "text": "Solo durante el primer año del vehículo."
+      }
     ],
     "correct_key": "A",
     "explanation": "Aunque conviene llevar copia, no es obligatorio portar el recibo bancario del seguro porque los agentes verifican su vigencia en línea (FIVA). Sí debe disponerse del permiso de conducir, permiso de circulación y tarjeta ITV (físicos o vía miDGT en España).",
@@ -2221,9 +3257,18 @@
     "sign_id": "r120",
     "question_text": "¿Qué indica la señal R-120 con un panel complementario de distintivos ambientales (0, ECO, C, B)?",
     "options": [
-      { "key": "A", "text": "Zona de Bajas Emisiones (ZBE): prohíbe el acceso salvo a los vehículos que cumplan el distintivo indicado." },
-      { "key": "B", "text": "Zona de estacionamiento exclusivo para taxis." },
-      { "key": "C", "text": "Peaje obligatorio en vía urbana." }
+      {
+        "key": "A",
+        "text": "Zona de Bajas Emisiones (ZBE): prohíbe el acceso salvo a los vehículos que cumplan el distintivo indicado."
+      },
+      {
+        "key": "B",
+        "text": "Zona de estacionamiento exclusivo para taxis."
+      },
+      {
+        "key": "C",
+        "text": "Peaje obligatorio en vía urbana."
+      }
     ],
     "correct_key": "A",
     "explanation": "La señal R-120 identifica una Zona de Bajas Emisiones y restringe el paso a los vehículos más contaminantes según el panel complementario de etiquetas ambientales.",
@@ -2240,9 +3285,18 @@
     "sign_id": null,
     "question_text": "¿A qué tipo de vehículos corresponde el distintivo ambiental CERO (azul)?",
     "options": [
-      { "key": "A", "text": "A turismos de gasolina desde Euro 4." },
-      { "key": "B", "text": "A vehículos eléctricos de batería (BEV), de autonomía extendida, híbridos enchufables con ≥40 km de autonomía eléctrica o de pila de combustible." },
-      { "key": "C", "text": "A vehículos híbridos no enchufables y propulsados por GLP/GNC." }
+      {
+        "key": "A",
+        "text": "A turismos de gasolina desde Euro 4."
+      },
+      {
+        "key": "B",
+        "text": "A vehículos eléctricos de batería (BEV), de autonomía extendida, híbridos enchufables con ≥40 km de autonomía eléctrica o de pila de combustible."
+      },
+      {
+        "key": "C",
+        "text": "A vehículos híbridos no enchufables y propulsados por GLP/GNC."
+      }
     ],
     "correct_key": "B",
     "explanation": "El distintivo 0 (azul) corresponde a eléctricos puros, pila de combustible e híbridos enchufables ≥40 km en modo eléctrico. Los híbridos no enchufables y de gas suelen llevar ECO (verde/azul).",
@@ -2259,9 +3313,18 @@
     "sign_id": null,
     "question_text": "¿Qué validez territorial tiene actualmente el permiso digital mostrado en la app oficial miDGT frente al futuro permiso móvil europeo?",
     "options": [
-      { "key": "A", "text": "miDGT es válido únicamente en España; el permiso móvil de la Directiva (UE) 2025/2205 será válido en toda la UE tras su transposición (plazo hasta nov-2028)." },
-      { "key": "B", "text": "miDGT ya sustituye al permiso físico en todos los países de la UE." },
-      { "key": "C", "text": "El permiso digital no tiene validez ni siquiera en España." }
+      {
+        "key": "A",
+        "text": "miDGT es válido únicamente en España; el permiso móvil de la Directiva (UE) 2025/2205 será válido en toda la UE tras su transposición (plazo hasta nov-2028)."
+      },
+      {
+        "key": "B",
+        "text": "miDGT ya sustituye al permiso físico en todos los países de la UE."
+      },
+      {
+        "key": "C",
+        "text": "El permiso digital no tiene validez ni siquiera en España."
+      }
     ],
     "correct_key": "A",
     "explanation": "La app miDGT acredita el permiso solo dentro del territorio español. La Directiva (UE) 2025/2205 (publicada el 05/11/2025, con transposición límite el 26/11/2028) crea el permiso móvil europeo válido en todos los Estados miembros dentro de la Cartera Digital Europea.",
@@ -2278,9 +3341,18 @@
     "sign_id": null,
     "question_text": "¿Cada cuántos años debe renovarse el permiso de conducir de la clase B hasta los 65 años y a partir de esa edad?",
     "options": [
-      { "key": "A", "text": "Cada 10 años hasta los 65 años; cada 5 años a partir de los 65." },
-      { "key": "B", "text": "Cada 5 años siempre." },
-      { "key": "C", "text": "Cada 15 años hasta los 70." }
+      {
+        "key": "A",
+        "text": "Cada 10 años hasta los 65 años; cada 5 años a partir de los 65."
+      },
+      {
+        "key": "B",
+        "text": "Cada 5 años siempre."
+      },
+      {
+        "key": "C",
+        "text": "Cada 15 años hasta los 70."
+      }
     ],
     "correct_key": "A",
     "explanation": "En España, los permisos del Grupo 1 (AM, A1, A2, A, B) tienen vigencia de 10 años hasta los 65 y de 5 años desde los 65. Los profesionales (C, C+E, D) son cada 5 años hasta los 65 y cada 3 años después.",
@@ -2297,9 +3369,18 @@
     "sign_id": null,
     "question_text": "¿Durante cuánto tiempo y en qué lugar debe colocarse la señal V-13 (placa «L» de conductor novel)?",
     "options": [
-      { "key": "A", "text": "Durante 1 año, en la parte posterior izquierda del vehículo." },
-      { "key": "B", "text": "Durante 2 años, en la luna delantera derecha." },
-      { "key": "C", "text": "Durante 6 meses, en el lado derecho trasero." }
+      {
+        "key": "A",
+        "text": "Durante 1 año, en la parte posterior izquierda del vehículo."
+      },
+      {
+        "key": "B",
+        "text": "Durante 2 años, en la luna delantera derecha."
+      },
+      {
+        "key": "C",
+        "text": "Durante 6 meses, en el lado derecho trasero."
+      }
     ],
     "correct_key": "A",
     "explanation": "La placa «L» (V-13) se lleva durante 1 año tras obtener el primer permiso (o el B si no se poseía otro superior), colocada en la parte trasera izquierda. Ojo: la tasa de alcohol novel dura 2 años, no 1.",
@@ -2316,9 +3397,18 @@
     "sign_id": null,
     "question_text": "Tras aprobar el examen teórico del permiso B, ¿qué antigüedad mínima del permiso B se exige para poder conducir motocicletas de hasta 125 cc (A1) en España?",
     "options": [
-      { "key": "A", "text": "2 años." },
-      { "key": "B", "text": "3 años de antigüedad." },
-      { "key": "C", "text": "Se puede conducir desde el primer día." }
+      {
+        "key": "A",
+        "text": "2 años."
+      },
+      {
+        "key": "B",
+        "text": "3 años de antigüedad."
+      },
+      {
+        "key": "C",
+        "text": "Se puede conducir desde el primer día."
+      }
     ],
     "correct_key": "B",
     "explanation": "En territorio español, el permiso B con más de 3 años de antigüedad convalida la conducción de motocicletas de la categoría A1 (hasta 125 cc, máx. 11 kW y relación potencia/peso ≤0,1 kW/kg).",
@@ -2335,9 +3425,18 @@
     "sign_id": null,
     "question_text": "¿Dónde debe colocarse el distintivo V-19 de ITV favorable en un turismo?",
     "options": [
-      { "key": "A", "text": "En el ángulo superior derecho del parabrisas, visto desde el interior." },
-      { "key": "B", "text": "En el ángulo inferior izquierdo del parabrisas." },
-      { "key": "C", "text": "En la luna trasera derecha." }
+      {
+        "key": "A",
+        "text": "En el ángulo superior derecho del parabrisas, visto desde el interior."
+      },
+      {
+        "key": "B",
+        "text": "En el ángulo inferior izquierdo del parabrisas."
+      },
+      {
+        "key": "C",
+        "text": "En la luna trasera derecha."
+      }
     ],
     "correct_key": "A",
     "explanation": "La pegatina V-19 debe adherirse en el ángulo superior derecho del parabrisas por su cara interior para no restar visibilidad al conductor.",
@@ -2354,9 +3453,18 @@
     "sign_id": null,
     "question_text": "Al presenciar un accidente de tráfico, ¿qué significa la regla de actuación PAS?",
     "options": [
-      { "key": "A", "text": "Preguntar, Atender y Salir." },
-      { "key": "B", "text": "Proteger, Avisar (112) y Socorrer." },
-      { "key": "C", "text": "Parar, Arrancar y Señalizar." }
+      {
+        "key": "A",
+        "text": "Preguntar, Atender y Salir."
+      },
+      {
+        "key": "B",
+        "text": "Proteger, Avisar (112) y Socorrer."
+      },
+      {
+        "key": "C",
+        "text": "Parar, Arrancar y Señalizar."
+      }
     ],
     "correct_key": "B",
     "explanation": "Primero Proteger la zona para evitar nuevos siniestros, después Avisar al 112 con datos exactos y, por último, Socorrer a los heridos sin moverlos ni quitarles el casco salvo peligro inminente.",
@@ -2373,9 +3481,18 @@
     "sign_id": null,
     "question_text": "¿Qué práctica de conducción eficiente ayuda más a reducir el consumo de combustible y las emisiones en un turismo?",
     "options": [
-      { "key": "A", "text": "Circular en marchas largas a bajas revoluciones y mantener velocidad uniforme." },
-      { "key": "B", "text": "Circular en punto muerto en las bajadas." },
-      { "key": "C", "text": "Acelerar en vacío para calentar el motor antes de salir." }
+      {
+        "key": "A",
+        "text": "Circular en marchas largas a bajas revoluciones y mantener velocidad uniforme."
+      },
+      {
+        "key": "B",
+        "text": "Circular en punto muerto en las bajadas."
+      },
+      {
+        "key": "C",
+        "text": "Acelerar en vacío para calentar el motor antes de salir."
+      }
     ],
     "correct_key": "A",
     "explanation": "Cambiar pronto a marchas largas, mantener velocidad constante y usar el freno motor con marcha engranada (corte de inyección) ahorra combustible y es más seguro que ir en punto muerto.",
@@ -2392,13 +3509,1588 @@
     "sign_id": null,
     "question_text": "¿Debe el titular de un permiso comunicar a la Jefatura de Tráfico el cambio de domicilio fiscal?",
     "options": [
-      { "key": "A", "text": "No hace falta nunca." },
-      { "key": "B", "text": "Sí, en el plazo de 15 días desde el cambio." },
-      { "key": "C", "text": "Solo al renovar el permiso." }
+      {
+        "key": "A",
+        "text": "No hace falta nunca."
+      },
+      {
+        "key": "B",
+        "text": "Sí, en el plazo de 15 días desde el cambio."
+      },
+      {
+        "key": "C",
+        "text": "Solo al renovar el permiso."
+      }
     ],
     "correct_key": "B",
     "explanation": "Cualquier variación en los datos del titular (como el cambio de domicilio para notificaciones) debe comunicarse en un plazo máximo de 15 días.",
     "mnemonic_trick": "Cambio de domicilio: 15 días para avisar a Tráfico.",
     "content_version": "2026.12.1"
+  },
+  {
+    "id": "B-MAN-016",
+    "license_type": "B",
+    "topic": "maniobras_carga",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Manual de comprobaciones previas DGT / Anexo V RGCon",
+    "sign_id": null,
+    "question_text": "El motor ya está en marcha, pero el coche sigue parado. ¿Por qué conviene volver a mirar el cuadro de instrumentos?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Para comprobar la presión de los neumáticos, que solo se puede medir con el motor en marcha."
+      },
+      {
+        "key": "B",
+        "text": "Para comprobar, por ejemplo, la presión del aceite, la temperatura y la carga eléctrica."
+      },
+      {
+        "key": "C",
+        "text": "Para comprobar el nivel del líquido de frenos, que solo baja con el motor encendido."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Tras arrancar el motor, los testigos críticos del cuadro (presión de aceite, temperatura del refrigerante y carga de la batería) deben apagarse. Si alguno sigue encendido en rojo, hay una avería grave.",
+    "plain_explanation": "En resumen: mira el tablero al arrancar para confirmar que el aceite, la batería y la temperatura están bien.",
+    "mnemonic_trick": "Testigo rojo encendido con motor en marcha = parar y revisar.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-FHP-016",
+    "license_type": "B",
+    "topic": "factor_humano_puntos",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo II RDL 6/2015 (Permiso por puntos)",
+    "sign_id": null,
+    "question_text": "Un conductor circula con auriculares conectados a un reproductor de música y la sanción es firme. ¿Cuántos puntos se le restan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "6 puntos."
+      },
+      {
+        "key": "B",
+        "text": "3 puntos."
+      },
+      {
+        "key": "C",
+        "text": "4 puntos."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Conducir utilizando cascos o auriculares conectados a aparatos receptores o reproductores de sonido conlleva una infracción grave con pérdida de 3 puntos (6 puntos solo es por sujetar el móvil con la mano).",
+    "plain_explanation": "En resumen: conducir con auriculares resta 3 puntos; usar el móvil en la mano resta 6.",
+    "mnemonic_trick": "Auriculares o navegador mal usado: 3 puntos. Móvil en la mano: 6 puntos.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-SEN-020",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": true,
+    "is_update_2026": true,
+    "law_ref": "Señal S-117 · RD 465/2025",
+    "sign_id": null,
+    "question_text": "Al caer la tarde busca alojamiento y ve la señal S-117 (rectángulo azul con pictograma de pino y casa). ¿Qué indica?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La situación de un hotel o motel."
+      },
+      {
+        "key": "B",
+        "text": "La situación de un albergue juvenil."
+      },
+      {
+        "key": "C",
+        "text": "La situación de un campamento."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "La señal S-117 del catálogo oficial RD 465/2025 indica la situación de un albergue juvenil. El hotel/motel y el campamento tienen pictogramas diferentes.",
+    "plain_explanation": "En resumen: la señal S-117 avisa de un albergue juvenil.",
+    "mnemonic_trick": "S-117: casa + pino = albergue juvenil (no confundir con hotel ni camping).",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-SEN-021",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Señal R-407a · RGCir / RD 465/2025",
+    "sign_id": null,
+    "question_text": "La señal circular azul con una bicicleta blanca (R-407a), ¿qué indica?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prohibido el paso a los ciclistas."
+      },
+      {
+        "key": "B",
+        "text": "Vía reservada y de uso obligatorio para ciclos (ciclistas)."
+      },
+      {
+        "key": "C",
+        "text": "Carril compartido por peatones y bicicletas."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El círculo azul es una señal de obligación. La R-407a indica vía reservada para ciclos o vía ciclista, obligatoria para los ciclistas y prohibida para los demás usuarios.",
+    "plain_explanation": "En resumen: círculo azul con bicicleta = carril obligatorio solo para bicicletas.",
+    "mnemonic_trick": "Círculo azul = obligación; borde rojo = prohibición.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-SEN-022",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": true,
+    "is_update_2026": true,
+    "law_ref": "Señal S-50d · RD 465/2025",
+    "sign_id": null,
+    "question_text": "En una subida con señal S-50d que indica velocidad mínima de 70 km/h en el carril central, un camión circula a 55 km/h y otro delante a 40 km/h. ¿Puede el de 55 km/h pasar al carril central para adelantarlo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sí, porque circula más deprisa que el camión de delante."
+      },
+      {
+        "key": "B",
+        "text": "No, porque por ese carril hay que circular al menos a 70 km/h."
+      },
+      {
+        "key": "C",
+        "text": "No, porque ese carril es solo para sentido contrario."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Cuando un carril tiene señalizada una velocidad mínima (70 km/h), únicamente pueden utilizarlo los vehículos que puedan alcanzar y mantener dicha velocidad, incluso para adelantar.",
+    "plain_explanation": "En resumen: si el carril exige mínimo 70 km/h, a 55 km/h no puedes usarlo ni para adelantar.",
+    "mnemonic_trick": "Carril con velocidad mínima 70 = prohibido entrar si vas a menos de 70.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-SEN-023",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Catálogo oficial de señales de servicio · RGCir / RD 465/2025",
+    "sign_id": null,
+    "question_text": "Al pasar por un pueblo ve una señal rectangular azul con un pictograma de arco histórico/monumento. ¿Qué indica?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Un paso inferior con altura limitada."
+      },
+      {
+        "key": "B",
+        "text": "Una obra histórica o artística declarada monumento."
+      },
+      {
+        "key": "C",
+        "text": "Un sitio pintoresco o mirador."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Es una señal de indicación de servicio que informa de la proximidad de un monumento u obra histórica o artística.",
+    "plain_explanation": "En resumen: el pictograma del arco en señal azul señala un monumento histórico.",
+    "mnemonic_trick": "Arco clásico en rectángulo azul = monumento histórico.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-MAN-017",
+    "license_type": "B",
+    "topic": "maniobras_carga",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 94 RGCir (Parada y estacionamiento)",
+    "sign_id": null,
+    "question_text": "¿Qué restricción impone una señal de vado a los conductores delante de la entrada y salida de vehículos?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prohíbe tanto parar como estacionar delante de la salida de vehículos."
+      },
+      {
+        "key": "B",
+        "text": "Prohíbe estacionar solo de lunes a viernes, en horario laboral."
+      },
+      {
+        "key": "C",
+        "text": "Prohíbe estacionar, pero permite una parada breve sin bajar del vehículo."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "El vado señalizado prohíbe el estacionamiento delante del acceso para no obstaculizar entradas o salidas, pero sí permite una parada breve (menor de 2 minutos y sin que el conductor abandone el vehículo) si se libera el paso en caso necesario.",
+    "plain_explanation": "En resumen: en un vado no puedes aparcar, pero sí parar un momento dentro del coche si dejas pasar.",
+    "mnemonic_trick": "Vado = prohibido ESTACIONAR, pero permitida parada breve al volante.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-DOC-015",
+    "license_type": "B",
+    "topic": "documentacion_itv_zbe",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Manual de permisos de conducción DGT / RD 818/2009",
+    "sign_id": null,
+    "question_text": "El centro de reconocimiento de conductores le declara no apto para conducir y usted no está de acuerdo. ¿Qué puede hacer?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hacer un examen práctico que sustituya al reconocimiento."
+      },
+      {
+        "key": "B",
+        "text": "Nada, porque el informe del centro es definitivo."
+      },
+      {
+        "key": "C",
+        "text": "Pedir que le examine la autoridad sanitaria de su domicilio, pagándolo usted."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Si discrepa del dictamen de no apto del centro de reconocimiento, puede solicitar a su costa un nuevo reconocimiento ante la autoridad sanitaria de su domicilio y aportar los informes médicos que considere oportunos.",
+    "plain_explanation": "En resumen: si no estás de acuerdo con el resultado médico, puedes pedir una segunda revisión oficial pagándola tú.",
+    "mnemonic_trick": "No apto médico = derecho a segunda revisión ante la autoridad sanitaria (a tu costa).",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-SEN-024",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": true,
+    "is_update_2026": true,
+    "law_ref": "Señal S-574 · RD 465/2025",
+    "sign_id": null,
+    "question_text": "En una carretera convencional ve un hito miriamétrico (S-574, rojo vertical). ¿En qué puntos kilométricos se coloca?",
+    "options": [
+      {
+        "key": "A",
+        "text": "En todos los kilómetros de la carretera."
+      },
+      {
+        "key": "B",
+        "text": "Solo en los múltiplos de diez."
+      },
+      {
+        "key": "C",
+        "text": "Solo en los múltiplos de cinco."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El hito miriamétrico (un miriámetro son 10 km) indica el punto kilométrico únicamente cuando es múltiplo de diez (10, 20, 30…). Los demás kilómetros llevan el hito kilométrico normal.",
+    "plain_explanation": "En resumen: el poste miriamétrico solo aparece cada 10 kilómetros.",
+    "mnemonic_trick": "Miriámetro = 10 kilómetros → múltiplos de 10.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-VEL-018",
+    "license_type": "B",
+    "topic": "velocidades",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 50.1 RGCir",
+    "sign_id": null,
+    "question_text": "Una calle urbana es de sentido único, tiene dos carriles para ese sentido y no tiene señales de velocidad. ¿Cuál es la velocidad máxima genérica?",
+    "options": [
+      {
+        "key": "A",
+        "text": "20 km/h."
+      },
+      {
+        "key": "B",
+        "text": "30 km/h."
+      },
+      {
+        "key": "C",
+        "text": "50 km/h."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Que la calle sea de sentido único no cambia el límite: al tener dos o más carriles por sentido de circulación, la velocidad máxima genérica en poblado es de 50 km/h (30 km/h es para vías de un solo carril por sentido).",
+    "plain_explanation": "En resumen: en ciudad, con 2 carriles o más por sentido, el límite es 50 km/h aunque sea de sentido único.",
+    "mnemonic_trick": "Ciudad: plataforma única 20 · 1 carril/sentido 30 · 2+ carriles/sentido 50.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-MAN-018",
+    "license_type": "B",
+    "topic": "maniobras_carga",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Manual de mecánica y seguridad vial DGT",
+    "sign_id": null,
+    "question_text": "Va a desconectar la batería de su coche. ¿Qué borne o cable debe soltar primero para evitar un cortocircuito?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cualquiera, si el motor está parado."
+      },
+      {
+        "key": "B",
+        "text": "El negativo (masa)."
+      },
+      {
+        "key": "C",
+        "text": "El positivo (energía)."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Siempre se desconecta primero el cable negativo (masa) y luego el positivo. Como la carrocería está conectada al negativo, si sueltas primero el positivo y la llave toca metal provocarás un cortocircuito.",
+    "plain_explanation": "En resumen: para quitar la batería, suelta siempre primero el cable negativo (-).",
+    "mnemonic_trick": "Desconectar: primero el MENOS (-). Conectar: último el MENOS (-).",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-MAN-019",
+    "license_type": "B",
+    "topic": "maniobras_carga",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 79.1 y 87.1 RGCir",
+    "sign_id": null,
+    "question_text": "En una intersección con buena visibilidad y sin tráfico en contra, ¿puede un turismo realizar un cambio de sentido si su vía tiene prioridad señalizada?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No, porque en los cruces nunca se puede dar la vuelta."
+      },
+      {
+        "key": "B",
+        "text": "Sí, porque su vía tiene prioridad señalizada."
+      },
+      {
+        "key": "C",
+        "text": "No, porque solo se permite en las glorietas."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Como regla general está prohibido cambiar de sentido en los cruces donde no se pueda adelantar, pero existen excepciones: una de ellas es cuando la vía goza de prioridad expresa mediante señalización.",
+    "plain_explanation": "En resumen: sí puedes dar la vuelta en un cruce si una señal te da prioridad y no molestas a nadie.",
+    "mnemonic_trick": "Prioridad señalizada en cruce = excepción para adelantar y cambiar de sentido.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-SEN-025",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 63.1 RGCir",
+    "sign_id": null,
+    "question_text": "Un camión que baja y un turismo que sube llegan a la vez a un tramo estrecho con señal de pendiente del 10%, sin señal de preferencia. ¿Quién pasa primero?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El turismo, porque circula en sentido ascendente (cuesta arriba)."
+      },
+      {
+        "key": "B",
+        "text": "El camión, porque le cuesta más frenar."
+      },
+      {
+        "key": "C",
+        "text": "El camión, porque maniobra peor."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "A partir del 7% se considera gran pendiente. En estrechamientos de gran pendiente sin señal de prioridad, tiene preferencia el vehículo que circula en sentido ascendente (cuesta arriba), aunque el otro sea un camión.",
+    "plain_explanation": "En resumen: en una cuesta muy empinada (7% o más), siempre pasa primero el que sube.",
+    "mnemonic_trick": "Gran pendiente (≥7%): primero el que SUBE (salvo que haya apartadero).",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-VEL-019",
+    "license_type": "B",
+    "topic": "velocidades",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 48.1.a RGCir",
+    "sign_id": null,
+    "question_text": "¿Cuál es la velocidad máxima de una autocaravana de hasta 3.500 kg en una carretera convencional sin señal específica?",
+    "options": [
+      {
+        "key": "A",
+        "text": "120 km/h."
+      },
+      {
+        "key": "B",
+        "text": "90 km/h."
+      },
+      {
+        "key": "C",
+        "text": "80 km/h."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Las autocaravanas con MMA de hasta 3.500 kg tienen los mismos límites genéricos de velocidad que los turismos: 120 km/h en autopista/autovía y 90 km/h en carretera convencional.",
+    "plain_explanation": "En resumen: una autocaravana de hasta 3.500 kg va al mismo máximo que un coche (90 km/h en convencional).",
+    "mnemonic_trick": "Autocaravana ≤ 3.500 kg = mismos límites que turismo (120 / 90).",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-SEN-026",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": false,
+    "is_update_2026": true,
+    "law_ref": "Señal S-68 · RD 465/2025",
+    "sign_id": null,
+    "question_text": "Debajo de una señal de distribución de carriles (como la S-68) se coloca un panel complementario de distancia con flechas. ¿De qué informa ese panel?",
+    "options": [
+      {
+        "key": "A",
+        "text": "De la longitud del tramo con esa disposición de carriles."
+      },
+      {
+        "key": "B",
+        "text": "De la velocidad máxima permitida en ese tramo."
+      },
+      {
+        "key": "C",
+        "text": "De la distancia que falta hasta el siguiente cruce."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "El panel complementario con flechas verticales hacia arriba (S-810) situado bajo la señal S-68 indica la longitud del tramo en el que se mantiene esa disposición de carriles.",
+    "plain_explanation": "En resumen: el panel debajo de la señal indica cuántos metros o kilómetros dura esa distribución de carriles.",
+    "mnemonic_trick": "Panel con flechas a los lados = LONGITUD del tramo.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-VUL-016",
+    "license_type": "B",
+    "topic": "vulnerables_2026",
+    "is_trap": true,
+    "is_update_2026": true,
+    "law_ref": "Art. 154 / RGCir remolques de bicicletas",
+    "sign_id": null,
+    "question_text": "¿Puede una bicicleta llevar a un perro en un remolque?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sí, si el perro pesa hasta 22 kg y el remolque es reglamentario."
+      },
+      {
+        "key": "B",
+        "text": "Sí, si el perro pesa hasta 15 kg y el remolque es reglamentario."
+      },
+      {
+        "key": "C",
+        "text": "No, en bicicleta solo se pueden llevar personas y carga."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Las bicicletas pueden llevar remolques reglamentarios para transportar personas, carga o animales de hasta 15 kg (22 kg es el límite para menores en asientos adicionales). Fuera de poblado, solo de día y sin visibilidad reducida.",
+    "plain_explanation": "En resumen: sí puedes llevar un perro en remolque de bici si pesa hasta 15 kg.",
+    "mnemonic_trick": "Remolque bici: hasta 15 kg. Silla trasera niño: hasta 22 kg.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-FHP-017",
+    "license_type": "B",
+    "topic": "factor_humano_puntos",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 14.2 RDL 6/2015 y Art. 21 RGCir",
+    "sign_id": null,
+    "question_text": "Un ciclista se salta un semáforo en rojo. ¿Está obligado a someterse a la prueba de alcohol si se la piden los agentes?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No, las pruebas son solo para vehículos de motor."
+      },
+      {
+        "key": "B",
+        "text": "Solo si ha causado un accidente."
+      },
+      {
+        "key": "C",
+        "text": "Sí, como conductor está obligado a someterse a las pruebas."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Todos los conductores de cualquier vehículo —incluidas las bicicletas y VMP— están obligados a someterse a las pruebas de alcohol y drogas. Los peatones solo lo están si se ven implicados en un accidente o cometen una infracción.",
+    "plain_explanation": "En resumen: un ciclista es un conductor y sí está obligado a hacer la prueba de alcohol.",
+    "mnemonic_trick": "Bici = conductor → siempre obligado a soplar. Peatón = solo si hay accidente.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-VUL-017",
+    "license_type": "B",
+    "topic": "vulnerables_2026",
+    "is_trap": false,
+    "is_update_2026": true,
+    "law_ref": "Art. 85.4 RGCir",
+    "sign_id": null,
+    "question_text": "En una carretera con un carril por sentido va a adelantar a un jinete que va a caballo. ¿Cómo debe hacerlo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dejando un metro de separación, porque no es un ciclista."
+      },
+      {
+        "key": "B",
+        "text": "Sin salir de su carril, pero avisando antes con el claxon."
+      },
+      {
+        "key": "C",
+        "text": "Ocupando parte o todo el carril contiguo y dejando al menos 1,5 metros."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Para adelantar a animales, peatones o vehículos de dos ruedas fuera de poblado hay que ocupar parte o todo el carril contiguo dejando un mínimo de 1,5 metros. Nunca se debe tocar el claxon cerca de un caballo.",
+    "plain_explanation": "En resumen: al adelantar un caballo deja al menos 1,5 m y nunca pites.",
+    "mnemonic_trick": "1,5 m también para peatones, animales y vehículos de tracción animal.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-FHP-018",
+    "license_type": "B",
+    "topic": "factor_humano_puntos",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 385 ter Código Penal",
+    "sign_id": null,
+    "question_text": "En los delitos de alcohol o de negativa a las pruebas, ¿puede el juez rebajar la pena de prisión?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No, la pena es fija."
+      },
+      {
+        "key": "B",
+        "text": "Sí, en un grado, según la menor entidad del riesgo y las circunstancias."
+      },
+      {
+        "key": "C",
+        "text": "Solo si el conductor paga una multa adicional."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Según el artículo 385 ter del Código Penal, en los delitos contra la seguridad vial de los arts. 379, 383, 384 y 385, el juez puede rebajar en un grado la pena de prisión atendiendo a la menor entidad del riesgo causado.",
+    "plain_explanation": "En resumen: el juez puede bajar la pena de prisión en un grado si el riesgo fue menor.",
+    "mnemonic_trick": "Art. 385 ter CP: rebaja en 1 grado según menor riesgo.",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-SEN-027",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 64.1 RGCir",
+    "sign_id": null,
+    "question_text": "Como regla general, cuando las trayectorias de un conductor y de un peatón se cortan en la calzada, ¿quién tiene prioridad?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El que haya llegado antes al punto de cruce."
+      },
+      {
+        "key": "B",
+        "text": "El peatón, en cualquier punto de la calzada."
+      },
+      {
+        "key": "C",
+        "text": "El conductor, con las excepciones que fija el reglamento."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Como norma general, el conductor tiene prioridad sobre peatones y animales en la calzada y en el arcén, salvo en los casos concretos fijados en el reglamento (pasos de peatones, girar para entrar en otra vía, zona peatonal, filas escolares, etc.).",
+    "plain_explanation": "En resumen: en medio de la calzada normal tiene prioridad el coche, salvo en pasos y excepciones.",
+    "mnemonic_trick": "Regla general en calzada = prioridad conductor (con excepciones).",
+    "content_version": "2026.12.4"
+  },
+  {
+    "id": "B-VEL-020",
+    "license_type": "B",
+    "topic": "velocidades",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 48.1.a RGCir",
+    "sign_id": null,
+    "question_text": "Un turismo arrastra un remolque ligero de 700 kg de MMA. ¿Cuál es su velocidad máxima en autopista?",
+    "options": [
+      {
+        "key": "A",
+        "text": "120 km/h."
+      },
+      {
+        "key": "B",
+        "text": "100 km/h."
+      },
+      {
+        "key": "C",
+        "text": "90 km/h."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Todo conjunto de turismo con remolque (sea ligero ≤750 kg o no ligero >750 kg) tiene limitada su velocidad máxima a 90 km/h en autopista y autovía.",
+    "plain_explanation": "En resumen: si llevas cualquier remolque, en autopista el máximo es 90 km/h.",
+    "mnemonic_trick": "Con remolque en autopista: máximo 90 km/h siempre.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-VEL-021",
+    "license_type": "B",
+    "topic": "velocidades",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 53 y 159 RGCir",
+    "sign_id": null,
+    "question_text": "Si bajo una señal triangular de peligro (por ejemplo, curva peligrosa) se coloca en el mismo poste una señal de velocidad máxima de 60 km/h, ¿cuándo termina esa limitación?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Al finalizar el peligro señalado."
+      },
+      {
+        "key": "B",
+        "text": "A los 500 metros siempre."
+      },
+      {
+        "key": "C",
+        "text": "Solo cuando aparezca una señal de fin de prohibición."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Cuando una señal de velocidad máxima (R-301) está situada en el mismo soporte que una de peligro, su prohibición finaliza cuando acaba el peligro indicado. (Atención: esta regla no aplica a prohibido adelantar).",
+    "plain_explanation": "En resumen: si el límite de velocidad va bajo una señal de peligro, se acaba al pasar ese peligro.",
+    "mnemonic_trick": "Velocidad bajo peligro = termina al acabar el peligro.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-VEL-022",
+    "license_type": "B",
+    "topic": "velocidades",
+    "is_trap": false,
+    "is_update_2026": true,
+    "law_ref": "Art. 38 y 48 RGCir / RD 518/2026",
+    "sign_id": null,
+    "question_text": "¿Cuál es la velocidad máxima permitida para un vehículo de movilidad personal (VMP / patinete eléctrico) en las zonas urbanas autorizadas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "15 km/h."
+      },
+      {
+        "key": "B",
+        "text": "25 km/h."
+      },
+      {
+        "key": "C",
+        "text": "45 km/h."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Los VMP están diseñados para circular a una velocidad máxima comprendida entre 6 y 25 km/h por las vías urbanas autorizadas y tienen prohibida su circulación por vías interurbanas y aceras.",
+    "plain_explanation": "En resumen: un patinete eléctrico solo puede ir hasta 25 km/h.",
+    "mnemonic_trick": "VMP = 6 a 25 km/h (nunca por aceras ni carreteras).",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-VEL-023",
+    "license_type": "B",
+    "topic": "velocidades",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 48.1.a RGCir",
+    "sign_id": null,
+    "question_text": "¿Cuál es la velocidad mínima anormalmente reducida en una autovía para un turismo sin causa justificada?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Por debajo de 60 km/h."
+      },
+      {
+        "key": "B",
+        "text": "Por debajo de 45 km/h."
+      },
+      {
+        "key": "C",
+        "text": "Por debajo de 50 km/h."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "En autopistas y autovías la velocidad mínima genérica es de 60 km/h para todos los vehículos autorizados a circular por ellas.",
+    "plain_explanation": "En resumen: en autovía o autopista no se puede ir a menos de 60 km/h sin motivo.",
+    "mnemonic_trick": "Mínima autopista/autovía: siempre 60 km/h (la mitad de 120).",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-SEN-028",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 149 RGCir (P-10a, P-10b, P-10c)",
+    "sign_id": null,
+    "question_text": "Las balizas de aproximación a un paso a nivel (con tres, dos y una banda roja oblicua), ¿a qué distancia se colocan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A 200, 150 y 100 metros fijos."
+      },
+      {
+        "key": "B",
+        "text": "A 3/3, 2/3 y 1/3 de la distancia entre la señal de peligro y el paso a nivel."
+      },
+      {
+        "key": "C",
+        "text": "A 300, 200 y 100 metros fijos."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "No tienen metros fijos: se colocan en los tercios (3/3, 2/3 y 1/3) entre la señal de peligro y el paso a nivel. Las que van fijas a 300, 200 y 100 m son las balizas de salida de autopista o autovía.",
+    "plain_explanation": "En resumen: las balizas de paso a nivel van en tercios (3/3, 2/3, 1/3), no en metros fijos.",
+    "mnemonic_trick": "Paso a nivel = tercios (3/3, 2/3, 1/3). Salida autopista = 300, 200, 100 m.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-SEN-029",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 133 y 146 RGCir",
+    "sign_id": null,
+    "question_text": "Llega a una intersección con un semáforo en luz amarilla intermitente y debajo una señal de STOP. ¿Qué debe hacer?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasar con precaución sin detenerse porque manda el semáforo."
+      },
+      {
+        "key": "B",
+        "text": "Detenerse obligatoriamente ante el STOP y ceder el paso."
+      },
+      {
+        "key": "C",
+        "text": "Acelerar antes de que cambie a rojo."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "La luz amarilla intermitente no exime de cumplir otras señales verticales que obliguen a detenerse o ceder el paso; por tanto, debe respetar el STOP.",
+    "plain_explanation": "En resumen: con luz amarilla parpadeando y un STOP debajo, tienes que parar sí o sí.",
+    "mnemonic_trick": "Amarillo intermitente = precaución, NO anula el STOP ni el Ceda.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-SEN-030",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 132 RGCir",
+    "sign_id": null,
+    "question_text": "Si solo existe una señal vertical situada en el lado izquierdo de la calzada, ¿a quién afecta?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A quienes circulan de frente o van a girar a la izquierda."
+      },
+      {
+        "key": "B",
+        "text": "Únicamente a los peatones."
+      },
+      {
+        "key": "C",
+        "text": "No tiene validez reglamentaria."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Las señales situadas únicamente a la izquierda obligan a los conductores que pretendan girar a la izquierda o seguir de frente en ese sentido.",
+    "plain_explanation": "En resumen: una señal solo a la izquierda afecta a los que siguen recto o giran a la izquierda.",
+    "mnemonic_trick": "Solo izquierda = afecta a frente e izquierda. Solo derecha = afecta a todos.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-SEN-031",
+    "license_type": "B",
+    "topic": "senales_prioridades",
+    "is_trap": false,
+    "is_update_2026": true,
+    "law_ref": "Art. 171 RGCir / Catálogo RD 465/2025",
+    "sign_id": null,
+    "question_text": "¿Qué indican las marcas viales llamadas «dientes de dragón» pintadas en el borde de un carril?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prohibición de estacionar en el arcén."
+      },
+      {
+        "key": "B",
+        "text": "Advierten de que es necesario reducir notablemente la velocidad, habitualmente antes de una travesía o paso peatonal."
+      },
+      {
+        "key": "C",
+        "text": "Carril reservado para autobuses y taxis."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Los dientes de dragón generan una sensación visual de estrechamiento de la calzada para incitar al conductor a reducir la velocidad antes de tramos sensibles.",
+    "plain_explanation": "En resumen: los triángulos pintados a los lados (dientes de dragón) avisan de que bajes la velocidad.",
+    "mnemonic_trick": "Dientes de dragón = estrechamiento visual para frenar.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-ALU-015",
+    "license_type": "B",
+    "topic": "alumbrado_visibilidad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 105 RGCir",
+    "sign_id": null,
+    "question_text": "Si estaciona un vehículo de noche en el arcén de una travesía insuficientemente iluminada, ¿qué luces debe dejar encendidas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Las de cruce."
+      },
+      {
+        "key": "B",
+        "text": "Las de posición (o estacionamiento si dispone de ellas)."
+      },
+      {
+        "key": "C",
+        "text": "Ninguna si lleva triángulos."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "En travesías insuficientemente iluminadas, todo vehículo parado o estacionado en la calzada o arcén entre la puesta y la salida del sol debe mantener encendidas las luces de posición.",
+    "plain_explanation": "En resumen: si aparcas de noche en una travesía sin buena luz, deja las luces de posición.",
+    "mnemonic_trick": "Inmovilizado de noche sin luz = luces de posición siempre.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-ALU-016",
+    "license_type": "B",
+    "topic": "alumbrado_visibilidad",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 102 RGCir",
+    "sign_id": null,
+    "question_text": "Al circular de noche con luz de carretera (largas) por una curva cerrada y ver que se aproxima un vehículo de frente, ¿quién debe cambiar antes a cortas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El vehículo que toma la curva a su derecha."
+      },
+      {
+        "key": "B",
+        "text": "El vehículo que toma la curva a su izquierda."
+      },
+      {
+        "key": "C",
+        "text": "Ninguno hasta cruzarse."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "En curvas hacia la derecha el haz de las largas barre directamente la calzada contraria, por lo que quien gira a la derecha debe sustituirlas por las cortas primero para evitar deslumbrar.",
+    "plain_explanation": "En resumen: en curva a la derecha cambias tú antes a cortas porque tus focos apuntan al otro carril.",
+    "mnemonic_trick": "Curva a la derecha = deslumbras primero → cambia antes.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-CAR-015",
+    "license_type": "B",
+    "topic": "carriles_especiales",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 32 RGCir",
+    "sign_id": null,
+    "question_text": "En una calzada con 3 o más carriles para el mismo sentido, ¿qué vehículos tienen prohibido usar el tercer carril (más a la izquierda)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Los turismos de más de 5 años."
+      },
+      {
+        "key": "B",
+        "text": "Los camiones/furgones de MMA > 3.500 kg y los conjuntos de vehículos de más de 7 metros de longitud."
+      },
+      {
+        "key": "C",
+        "text": "Las motocicletas y ciclomotores."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "En calzadas con tres o más carriles por sentido, los camiones y furgones de más de 3.500 kg y los conjuntos de vehículos de más de 7 m deben circular por el derecho o el inmediatamente contiguo (nunca el 3.º o sucesivos).",
+    "plain_explanation": "En resumen: camiones >3.500 kg y conjuntos >7 m no pueden pasar al tercer carril.",
+    "mnemonic_trick": "3.er carril prohibido: >3.500 kg o conjunto >7 metros.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-CAR-016",
+    "license_type": "B",
+    "topic": "carriles_especiales",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 41 RGCir",
+    "sign_id": null,
+    "question_text": "¿Cuál es la velocidad máxima en un carril habilitado en sentido contrario al habitual por motivos de fluidez?",
+    "options": [
+      {
+        "key": "A",
+        "text": "80 km/h (y mínima de 60 km/h)."
+      },
+      {
+        "key": "B",
+        "text": "100 km/h."
+      },
+      {
+        "key": "C",
+        "text": "50 km/h."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Tanto en carriles adicionales circunstanciales como en carriles en sentido contrario al habitual (por fluidez u obras), la velocidad debe estar comprendida entre 60 y 80 km/h, llevando luz de cruce encendida.",
+    "plain_explanation": "En resumen: en carril sentido contrario o adicional la velocidad es de 60 a 80 km/h.",
+    "mnemonic_trick": "Sentido contrario / adicional: 60 a 80 km/h + luz de cruce.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-CAR-017",
+    "license_type": "B",
+    "topic": "carriles_especiales",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 35 RGCir",
+    "sign_id": null,
+    "question_text": "¿Puede un turismo con un solo ocupante circular por un carril VAO (vehículos de alta ocupación)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No, nunca bajo ningún concepto."
+      },
+      {
+        "key": "B",
+        "text": "Sí, cuando lleve el distintivo ambiental CERO emisiones, señal V-15 (movilidad reducida) o sea un servicio de emergencia."
+      },
+      {
+        "key": "C",
+        "text": "Sí, siempre que sea de noche."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Aunque el VAO suele exigir mínimo 2 ocupantes, existen excepciones para 1 solo ocupante: vehículos con distintivo CERO, señal V-15 (PMR), motocicletas, autobuses y servicios de emergencia.",
+    "plain_explanation": "En resumen: un solo ocupante puede ir por el VAO si lleva etiqueta CERO, tarjeta PMR o es moto.",
+    "mnemonic_trick": "Excepciones VAO (1 ocupante): CERO, V-15 (PMR), moto, bus y emergencia.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-CAR-018",
+    "license_type": "B",
+    "topic": "carriles_especiales",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 40 RGCir",
+    "sign_id": null,
+    "question_text": "Al circular por un carril reversible (delimitado por marcas dobles discontinuas a ambos lados), ¿qué alumbrado debe llevar encendido incluso de día?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ninguno si hay sol."
+      },
+      {
+        "key": "B",
+        "text": "Al menos la luz de cruce (corto alcance)."
+      },
+      {
+        "key": "C",
+        "text": "La luz de carretera (largas)."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Para circular por un carril reversible es obligatorio llevar encendida al menos la luz de cruce tanto de día como de noche.",
+    "plain_explanation": "En resumen: en un carril reversible lleva siempre las luces cortas encendidas, aunque sea de día.",
+    "mnemonic_trick": "Reversible, adicional y sentido contrario = luz de cruce SIEMPRE.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-MAN-020",
+    "license_type": "B",
+    "topic": "maniobras_carga",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 154 RGCir (R-308c / R-308d)",
+    "sign_id": null,
+    "question_text": "Ante una señal de estacionamiento prohibido del día 1 al 15 (R-308c), ¿se puede estacionar a las 08:30 horas del día 1?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No, está prohibido desde las 00:00 del día 1."
+      },
+      {
+        "key": "B",
+        "text": "Sí, porque la prohibición comienza a las 09:00 horas del día 1."
+      },
+      {
+        "key": "C",
+        "text": "Solo si es festivo."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "La prohibición de estacionamiento por quincenas comienza a las 09:00 horas del primer día del periodo y termina a las 09:00 horas del día siguiente al último (del 1 al 15 → empieza día 1 a las 9:00 y termina día 16 a las 9:00).",
+    "plain_explanation": "En resumen: las quincenas empiezan y terminan a las 9 de la mañana, así que a las 8:30 del día 1 sí puedes aparcar.",
+    "mnemonic_trick": "Quincenas = cambio a las 09:00 h.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-MAN-021",
+    "license_type": "B",
+    "topic": "maniobras_carga",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Anexo III RGVeh",
+    "sign_id": null,
+    "question_text": "¿Qué espejos retrovisores son obligatorios en un turismo cuando existe buena visibilidad por la luneta trasera?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El interior y el exterior izquierdo."
+      },
+      {
+        "key": "B",
+        "text": "El interior y el exterior derecho."
+      },
+      {
+        "key": "C",
+        "text": "Los tres obligatoriamente siempre."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "En un turismo son obligatorios el retrovisor interior y el exterior izquierdo. El exterior derecho solo pasa a ser obligatorio si por el interior no se obtiene la visibilidad reglamentaria.",
+    "plain_explanation": "En resumen: por ley un turismo necesita espejo interior e izquierdo (el derecho solo si el interior no ve).",
+    "mnemonic_trick": "Obligatorios turismo: interior + izquierdo.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-MAN-022",
+    "license_type": "B",
+    "topic": "maniobras_carga",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 81 RGCir",
+    "sign_id": null,
+    "question_text": "Como maniobra complementaria de parada o estacionamiento, ¿cuál es el recorrido máximo permitido marcha atrás?",
+    "options": [
+      {
+        "key": "A",
+        "text": "15 metros, sin invadir un cruce de vías."
+      },
+      {
+        "key": "B",
+        "text": "25 metros siempre."
+      },
+      {
+        "key": "C",
+        "text": "50 metros en vía urbana."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Cuando la marcha atrás se utiliza como maniobra complementaria de parada, estacionamiento o incorporación, no podrá superarse 15 metros ni invadir un cruce de vías.",
+    "plain_explanation": "En resumen: para aparcar o parar puedes dar marcha atrás hasta 15 metros sin pisar un cruce.",
+    "mnemonic_trick": "Marcha atrás complementaria: máx. 15 m y sin invadir cruce.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-MAN-023",
+    "license_type": "B",
+    "topic": "maniobras_carga",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Anexo XII RGVeh",
+    "sign_id": null,
+    "question_text": "Un turismo arrastra un remolque ligero. ¿Debe llevar extintor el conjunto de vehículos?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No, nunca."
+      },
+      {
+        "key": "B",
+        "text": "Sí, el conjunto de vehículos no especiales debe llevar un equipo de extinción de incendios en el vehículo tractor o conjunto."
+      },
+      {
+        "key": "C",
+        "text": "Solo si el remolque supera 3.500 kg."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Según el Anexo XII del RGVeh, los conjuntos de vehículos no especiales (turismo + remolque) deben estar dotados de un equipo homologado de extinción de incendios.",
+    "plain_explanation": "En resumen: si llevas un turismo con remolque, el conjunto debe llevar un extintor.",
+    "mnemonic_trick": "Turismo + remolque (conjunto no especial) = extintor obligatorio.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-FHP-019",
+    "license_type": "B",
+    "topic": "factor_humano_puntos",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 379.1 Código Penal",
+    "sign_id": null,
+    "question_text": "¿A partir de qué exceso de velocidad se considera delito contra la seguridad vial en vía urbana?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Más de 40 km/h sobre el límite."
+      },
+      {
+        "key": "B",
+        "text": "Más de 60 km/h sobre el límite."
+      },
+      {
+        "key": "C",
+        "text": "Más de 80 km/h sobre el límite."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El art. 379 del Código Penal tipifica como delito superar la velocidad permitida en 60 km/h en vía urbana o en 80 km/h en vía interurbana.",
+    "plain_explanation": "En resumen: es delito pasar en más de 60 km/h el límite en ciudad o en más de 80 en carretera.",
+    "mnemonic_trick": "Delito velocidad: +60 urbana / +80 interurbana.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-FHP-020",
+    "license_type": "B",
+    "topic": "factor_humano_puntos",
+    "is_trap": true,
+    "is_update_2026": true,
+    "law_ref": "Art. 20 RGCir / RDL 6/2015",
+    "sign_id": null,
+    "question_text": "Un conductor de 17 años con 2 años de antigüedad en el permiso AM conduce un ciclomotor. ¿Cuál es su tasa máxima de alcohol?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,15 mg/l en aire."
+      },
+      {
+        "key": "B",
+        "text": "0,25 mg/l en aire."
+      },
+      {
+        "key": "C",
+        "text": "0,0 mg/l (tasa cero)."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Todo conductor menor de 18 años tiene siempre tasa 0,0 de alcohol en sangre y aire espirado, con independencia de la antigüedad de su permiso AM.",
+    "plain_explanation": "En resumen: si eres menor de edad, tu tasa de alcohol siempre es 0,0 aunque tengas 2 años de carnet.",
+    "mnemonic_trick": "Menor de 18 años = siempre 0,0 (la edad manda sobre la antigüedad).",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-FHP-021",
+    "license_type": "B",
+    "topic": "factor_humano_puntos",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 21 RGCir",
+    "sign_id": null,
+    "question_text": "¿Está un peatón obligado a someterse a una prueba de alcoholemia en un control preventivo rutinario?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sí, todos los usuarios de la vía están siempre obligados."
+      },
+      {
+        "key": "B",
+        "text": "No; el peatón solo está obligado si se ve implicado en un accidente o comete una infracción."
+      },
+      {
+        "key": "C",
+        "text": "Sí, pero solo en horario nocturno."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Los controles preventivos son para conductores de vehículos. Un peatón solo está obligado a someterse a las pruebas si se halla implicado en un accidente o comete una infracción.",
+    "plain_explanation": "En resumen: un peatón no tiene que soplar en un control normal, solo si hay accidente o infracción.",
+    "mnemonic_trick": "Peatón sopla = solo si accidente o infracción.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-FHP-022",
+    "license_type": "B",
+    "topic": "factor_humano_puntos",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Factores de riesgo DGT",
+    "sign_id": null,
+    "question_text": "Si un conductor consume alcohol, ¿cómo varían su tiempo de reacción y su capacidad de reacción?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aumenta el tiempo de reacción y disminuye la capacidad de reacción."
+      },
+      {
+        "key": "B",
+        "text": "Disminuye el tiempo de reacción y aumenta la capacidad."
+      },
+      {
+        "key": "C",
+        "text": "Ambos permanecen iguales."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Con alcohol, fatiga o sueño tardas más en reaccionar (AUMENTA el tiempo de reacción) y respondes peor (DISMINUYE la capacidad de reacción).",
+    "plain_explanation": "En resumen: el alcohol te hace tardar más en frenar y reaccionar peor.",
+    "mnemonic_trick": "Tiempo Aumenta, Capacidad Disminuye.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-ADA-015",
+    "license_type": "B",
+    "topic": "adas_seguridad",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Reglamento (UE) 2019/2144 (Sistemas ADAS)",
+    "sign_id": null,
+    "question_text": "¿Qué sistema ADAS hace parpadear rápidamente las luces de freno ante una frenada brusca de emergencia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "EBD (Repartidor electrónico de frenada)."
+      },
+      {
+        "key": "B",
+        "text": "ESS (Señal de parada de emergencia)."
+      },
+      {
+        "key": "C",
+        "text": "BSA (Detector de ángulo muerto)."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El ESS (Emergency Stop Signal) activa el parpadeo de las luces de freno (y a veces las de emergencia) en frenadas bruscas. El EBD solo reparte la presión de frenada entre ejes.",
+    "plain_explanation": "En resumen: ESS es el parpadeo automático de las luces de freno al clavar el pedal.",
+    "mnemonic_trick": "ESS = Emergency Stop Signal (parpadeo). EBD = reparte frenada.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-ADA-016",
+    "license_type": "B",
+    "topic": "adas_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reglamento (UE) 2019/2144 (Sistemas ADAS)",
+    "sign_id": null,
+    "question_text": "¿Qué función cumple el sistema de frenada de emergencia autónoma (AEB)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Detecta una posible colisión frontal y frena automáticamente si el conductor no reacciona."
+      },
+      {
+        "key": "B",
+        "text": "Mantiene la presión de los neumáticos."
+      },
+      {
+        "key": "C",
+        "text": "Regula la temperatura del climatizador."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "El AEB (Autonomous Emergency Braking) alerta al conductor ante un riesgo inminente de colisión y activa los frenos si no hay respuesta.",
+    "plain_explanation": "En resumen: AEB avisa y frena solo si vas a chocar.",
+    "mnemonic_trick": "AEB acaba en B de Brake (frenar).",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-ADA-017",
+    "license_type": "B",
+    "topic": "adas_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo VII RGVeh (Neumáticos)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la profundidad mínima legal del dibujo en los neumáticos de un turismo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1,0 milímetros."
+      },
+      {
+        "key": "B",
+        "text": "1,6 milímetros."
+      },
+      {
+        "key": "C",
+        "text": "3,0 milímetros."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "En turismos y vehículos ligeros, la profundidad mínima legal de las ranuras principales de la banda de rodadura es de 1,6 mm (aunque se recomienda cambiarlos antes con lluvia).",
+    "plain_explanation": "En resumen: el dibujo de la rueda debe tener al menos 1,6 mm.",
+    "mnemonic_trick": "Neumáticos turismo: mínimo 1,6 mm.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-ADA-018",
+    "license_type": "B",
+    "topic": "adas_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad activa y pasiva DGT",
+    "sign_id": null,
+    "question_text": "¿Cuál de los siguientes elementos forma parte de la seguridad PASIVA de un turismo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El sistema de frenos ABS."
+      },
+      {
+        "key": "B",
+        "text": "El cinturón de seguridad y el airbag."
+      },
+      {
+        "key": "C",
+        "text": "El control de estabilidad ESP."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "La seguridad pasiva (cinturón, airbag, reposacabezas, carrocería deformable) actúa una vez producido el accidente para minimizar las lesiones.",
+    "plain_explanation": "En resumen: el airbag y el cinturón son seguridad pasiva porque protegen durante el golpe.",
+    "mnemonic_trick": "Activa = Antes del choque. Pasiva = Posterior al choque.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-VUL-018",
+    "license_type": "B",
+    "topic": "vulnerables_2026",
+    "is_trap": false,
+    "is_update_2026": true,
+    "law_ref": "RD 518/2026 (Pasillo de emergencia)",
+    "sign_id": null,
+    "question_text": "En un atasco en autopista o autovía con dos carriles por sentido, ¿cómo deben apartarse los vehículos para formar el pasillo de emergencia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Todos hacia la derecha."
+      },
+      {
+        "key": "B",
+        "text": "Los del carril izquierdo hacia la izquierda y los del carril derecho hacia la derecha."
+      },
+      {
+        "key": "C",
+        "text": "Quedarse detenidos sin moverse."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Conforme al RD 518/2026, en vías de dos o más carriles por sentido con tráfico detenido o muy lento, los vehículos del carril izquierdo se echan a la izquierda y el resto a la derecha para abrir un pasillo central.",
+    "plain_explanation": "En resumen: en un atasco, los de la izquierda a la izquierda y los de la derecha a la derecha.",
+    "mnemonic_trick": "Pasillo de emergencia: izquierda← | →derecha.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-VUL-019",
+    "license_type": "B",
+    "topic": "vulnerables_2026",
+    "is_trap": false,
+    "is_update_2026": true,
+    "law_ref": "RD 518/2026 (Motos por arcén)",
+    "sign_id": null,
+    "question_text": "Cuando la circulación esté detenida o muy congestionada y esté señalizado, ¿a qué velocidad máxima pueden las motocicletas circular por el arcén?",
+    "options": [
+      {
+        "key": "A",
+        "text": "30 km/h."
+      },
+      {
+        "key": "B",
+        "text": "50 km/h."
+      },
+      {
+        "key": "C",
+        "text": "60 km/h."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "El RD 518/2026 autoriza a las motocicletas a circular por el arcén en condiciones de congestión señalizada a una velocidad máxima de 30 km/h, respetando la prioridad de los vehículos obligados a usarlo.",
+    "plain_explanation": "En resumen: con atasco señalizado, las motos pueden ir por el arcén hasta 30 km/h.",
+    "mnemonic_trick": "Moto por arcén en atasco = máx. 30 km/h.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-VUL-020",
+    "license_type": "B",
+    "topic": "vulnerables_2026",
+    "is_trap": false,
+    "is_update_2026": true,
+    "law_ref": "RD 159/2021 (Baliza V-16 conectada)",
+    "sign_id": null,
+    "question_text": "Desde el 1 de enero de 2026, ¿qué dispositivo sustituye definitivamente a los triángulos de preseñalización de peligro en caso de avería?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Un chaleco extra en el maletero."
+      },
+      {
+        "key": "B",
+        "text": "La baliza luminosa V-16 conectada (geolocalizada con DGT 3.0)."
+      },
+      {
+        "key": "C",
+        "text": "Los conos reflectantes naranjas."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Desde el 01/01/2026 la única señalización obligatoria para vehículos inmovilizados en España es la baliza V-16 conectada, que se coloca en el techo sin necesidad de salir del vehículo.",
+    "plain_explanation": "En resumen: la baliza V-16 conectada sustituye a los triángulos desde 2026.",
+    "mnemonic_trick": "V-16 conectada DGT 3.0 = adiós triángulos desde 2026.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-VUL-021",
+    "license_type": "B",
+    "topic": "vulnerables_2026",
+    "is_trap": false,
+    "is_update_2026": true,
+    "law_ref": "RD 518/2026 (Casco en bicicletas)",
+    "sign_id": null,
+    "question_text": "¿Se permite circular en bicicleta por vías interurbanas sin casco por motivos de calor extremo o rampas ascendentes prolongadas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sí, las exenciones siguen vigentes."
+      },
+      {
+        "key": "B",
+        "text": "No, el RD 518/2026 elimina esas exenciones previas."
+      },
+      {
+        "key": "C",
+        "text": "Solo si es una bicicleta eléctrica."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "La reforma de usuarios vulnerables (RD 518/2026) suprime las exenciones previas de uso del casco en bicicleta por rampas prolongadas o calor extremo.",
+    "plain_explanation": "En resumen: en carretera lleva siempre casco en bici, aunque haga calor o sea cuesta arriba.",
+    "mnemonic_trick": "Reforma 2026: casco bici en carretera sin excusas.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-DOC-016",
+    "license_type": "B",
+    "topic": "documentacion_itv_zbe",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 818/2009 (Autorización B-96)",
+    "sign_id": null,
+    "question_text": "¿Qué masa máxima autorizada (MMA) del conjunto permite conducir la autorización B-96?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hasta 3.500 kg."
+      },
+      {
+        "key": "B",
+        "text": "Más de 3.500 kg sin superar los 4.250 kg."
+      },
+      {
+        "key": "C",
+        "text": "Hasta 7.000 kg."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Con el permiso B solo se puede conducir hasta 3.500 kg (o 4.250 kg si el remolque es ligero ≤750 kg). La autorización B-96 permite conjuntos con remolque >750 kg cuya suma esté entre 3.500 y 4.250 kg.",
+    "plain_explanation": "En resumen: el B-96 te deja llevar conjuntos de entre 3.500 y 4.250 kg.",
+    "mnemonic_trick": "B = 3.500 · B-96 = 4.250 · B+E = 7.000 kg.",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-DOC-017",
+    "license_type": "B",
+    "topic": "documentacion_itv_zbe",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 818/2009 (Vigencia permiso B)",
+    "sign_id": null,
+    "question_text": "¿Cada cuántos años debe renovarse el permiso B antes de cumplir los 65 años?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cada 5 años."
+      },
+      {
+        "key": "B",
+        "text": "Cada 10 años."
+      },
+      {
+        "key": "C",
+        "text": "Cada 15 años."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El permiso B tiene una vigencia de 10 años hasta los 65 años de edad; a partir de los 65 años se renueva cada 5 años.",
+    "plain_explanation": "En resumen: el carnet B se renueva cada 10 años (y cada 5 a partir de los 65).",
+    "mnemonic_trick": "Renovación B: 10 años (<65) · 5 años (≥65).",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-DOC-018",
+    "license_type": "B",
+    "topic": "documentacion_itv_zbe",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RDL 8/2004 (Seguro Obligatorio SOA)",
+    "sign_id": null,
+    "question_text": "¿Qué cubre principalmente el Seguro Obligatorio de Automóviles (SOA)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Los daños personales y materiales causados a terceros (salvo culpa exclusiva del perjudicado)."
+      },
+      {
+        "key": "B",
+        "text": "Las averías mecánicas del propio vehículo."
+      },
+      {
+        "key": "C",
+        "text": "Los daños del propio coche aunque el conductor sea culpable."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "El seguro obligatorio (responsabilidad civil) cubre los daños personales y materiales causados a terceros en un siniestro.",
+    "plain_explanation": "En resumen: el seguro obligatorio paga los daños que hagas a otras personas o coches.",
+    "mnemonic_trick": "SOA = daños a terceros (no averías ni tu propio coche si eres culpable).",
+    "content_version": "2026.12.5"
+  },
+  {
+    "id": "B-DOC-019",
+    "license_type": "B",
+    "topic": "documentacion_itv_zbe",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Distintivos ambientales DGT",
+    "sign_id": null,
+    "question_text": "¿Qué distintivo ambiental corresponde a un turismo eléctrico puro (BEV)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Etiqueta ECO."
+      },
+      {
+        "key": "B",
+        "text": "Etiqueta CERO emisiones (azul)."
+      },
+      {
+        "key": "C",
+        "text": "Etiqueta C (verde)."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Los vehículos eléctricos de batería (BEV), de autonomía extendida (REEV), híbridos enchufables con ≥40 km de autonomía y de pila de combustible llevan la etiqueta azul CERO emisiones.",
+    "plain_explanation": "En resumen: un coche 100% eléctrico lleva la etiqueta azul CERO.",
+    "mnemonic_trick": "Azul = CERO emisiones (eléctricos e híbridos enchufables ≥40 km).",
+    "content_version": "2026.12.5"
   }
 ]

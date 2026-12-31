@@ -184,9 +184,17 @@
     "es_nueva_2025": false
   },
   {
-    "codigo": "P-16b",
+    "codigo": "P-16a",
     "categoria": "peligro",
     "nombre": "Bajada con fuerte pendiente",
+    "descripcion": "Peligro por la existencia de un tramo de vía con fuerte pendiente descendente. La cifra indica la pendiente en porcentaje.",
+    "imagen": "svg/P-16a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-16b",
+    "categoria": "peligro",
+    "nombre": "Subida con fuerte pendiente",
     "descripcion": "Peligro por la existencia de un tramo de vía con fuerte pendiente ascendente. La cifra indica la pendiente en porcentaje.",
     "imagen": "svg/P-16b.svg",
     "es_nueva_2025": false
