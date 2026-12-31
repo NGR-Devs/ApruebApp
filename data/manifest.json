@@ -1,0 +1,40 @@
+{
+  "schema_version": "2026.12.3",
+  "release_date": "2026-12-30",
+  "repo": "NGR-Devs/ApruebApp",
+  "total_questions": 311,
+  "total_signs": 158,
+  "disclaimer": "Banco propio original basado en normativa vigente (RDL 6/2015, RD 1428/2003, RD 465/2025, RD 518/2026, RD 818/2009, Reg. CE 561/2006). No afiliado a la DGT.",
+  "assets": {
+    "B": {
+      "file": "questions_b.json",
+      "sha256": "9e9817c60b355734691d8b0e95452ff740cb607abac523536895136dcc416131",
+      "bytes": 122159,
+      "count": 126
+    },
+    "C": {
+      "file": "questions_c.json",
+      "sha256": "32bb4e33bd1239e115fccf6a3f645f41ba45a50952eb5baefd86e09e4c536caa",
+      "bytes": 41045,
+      "count": 45
+    },
+    "C+E": {
+      "file": "questions_ce.json",
+      "sha256": "6d778ada6c73b71e2084d968fe258f5986f205d6a88717f3e4109ac4a68e52e6",
+      "bytes": 42230,
+      "count": 40
+    },
+    "CAP": {
+      "file": "questions_cap.json",
+      "sha256": "0dc806af6ec6ab17e336788390fc6175dd834ca5706faaadc14a63153d86f293",
+      "bytes": 106114,
+      "count": 100
+    }
+  },
+  "signs": {
+    "file": "senales_espana_2025.json",
+    "sha256": "3f987ee11eb06f606313f0b34547bd249b26965f347e3cd50f8edddf532a0303",
+    "bytes": 48984,
+    "count": 158
+  }
+}

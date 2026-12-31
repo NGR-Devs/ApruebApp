@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "CE-ENG-001",
+    "license_type": "C+E",
+    "topic": "enganche_desenganche",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Anexo V RGCon (Maniobra M)",
+    "sign_id": null,
+    "question_text": "Al desacoplar un semirremolque de la cabeza tractora, ¿cuál es el orden correcto y seguro de operaciones?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Inmovilizar el conjunto (calzos y freno del semirremolque), bajar las patas hasta apoyar firmemente, desconectar primero la manguera roja (alimentación) y luego la amarilla (servicio) y cable eléctrico, y abrir la quinta rueda."
+      },
+      {
+        "key": "B",
+        "text": "Abrir la quinta rueda primero y luego bajar las patas."
+      },
+      {
+        "key": "C",
+        "text": "Desconectar primero la manguera amarilla y dejar las patas recogidas."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Calzar e inmovilizar evita rodadura accidental; bajar las patas descarga la quinta rueda; desconectar la tubería roja activa automáticamente el frenado de emergencia del semirremolque.",
+    "mnemonic_trick": "Desacoplar: calza → patas → roja (frena) → amarilla → cable → quinta rueda.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-ENG-002",
+    "license_type": "C+E",
+    "topic": "enganche_desenganche",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo V RGCon (Maniobra M)",
+    "sign_id": null,
+    "question_text": "En un conjunto articulado europeo de dos conducciones neumáticas, ¿qué identifica el color ROJO en la manguera?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La línea de mando o servicio (actúa al pisar el pedal)."
+      },
+      {
+        "key": "B",
+        "text": "La línea de alimentación/emergencia (presión constante)."
+      },
+      {
+        "key": "C",
+        "text": "La conexión eléctrica del ABS."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "La cabeza roja es la conducción automática de alimentación/emergencia. Si se corta o desconecta, el semirremolque queda frenado automáticamente. La amarilla es la de mando/servicio.",
+    "mnemonic_trick": "Roja = aire continuo y emergencia · Amarilla = mando de freno.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-ENG-003",
+    "license_type": "C+E",
+    "topic": "enganche_desenganche",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo V RGCon (Maniobra M)",
+    "sign_id": null,
+    "question_text": "Al acoplar un semirremolque, ¿cómo se comprueba que el pivote de acoplamiento (king-pin) ha quedado bloqueado en la quinta rueda?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dando marcha atrás con fuerza a 15 km/h."
+      },
+      {
+        "key": "B",
+        "text": "Golpeando los neumáticos traseros."
+      },
+      {
+        "key": "C",
+        "text": "Verificando visualmente la palanca y el testigo/seguro de la quinta rueda y haciendo una prueba suave de tracción hacia delante."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Nunca se debe iniciar la marcha sin comprobar visualmente debajo del plato que la mordaza cerró el king-pin, colocar el pasador/seguro y efectuar un pequeño tirón suave de prueba.",
+    "mnemonic_trick": "Vista bajo el plato + seguro puesto + tirón suave de prueba.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-ENG-004",
+    "license_type": "C+E",
+    "topic": "enganche_desenganche",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo V RGCon (Maniobra M)",
+    "sign_id": null,
+    "question_text": "En el acoplamiento de un semirremolque, ¿en qué orden deben conectarse las tuberías neumáticas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Primero la amarilla (servicio) y después la roja (alimentación)."
+      },
+      {
+        "key": "B",
+        "text": "Es indiferente en sistemas modernos."
+      },
+      {
+        "key": "C",
+        "text": "Primero el cable de luces y dejar sin aire hasta salir."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Al acoplar se conecta primero la línea amarilla (mando/servicio) y después la roja (alimentación) para que el remolque solo reciba aire de desbloqueo una vez conectado el circuito de mando.",
+    "mnemonic_trick": "Acoplar: Amarilla → Roja (al revés que al desacoplar).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-ENG-005",
+    "license_type": "C+E",
+    "topic": "enganche_desenganche",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo V RGCon (Maniobra M)",
+    "sign_id": null,
+    "question_text": "Antes de iniciar la marcha tras acoplar un semirremolque, ¿cómo deben quedar las patas estabilizadoras?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A 5 cm del suelo por seguridad."
+      },
+      {
+        "key": "B",
+        "text": "Totalmente recogidas, con la manivela guardada y asegurada en su soporte."
+      },
+      {
+        "key": "C",
+        "text": "Recogidas a la mitad."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Las patas deben subirse hasta el tope superior y la manivela bloquearse firmemente para evitar golpes contra badenes o daños a otros usuarios.",
+    "mnemonic_trick": "Patas arriba del todo y manivela trincada.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-ENG-006",
+    "license_type": "C+E",
+    "topic": "enganche_desenganche",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo V RGCon (Maniobra M)",
+    "sign_id": null,
+    "question_text": "Al aproximar la tractora marcha atrás hacia el semirremolque para enganchar, ¿cómo debe estar la altura del plato (quinta rueda) respecto a la base del semirremolque?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No tiene ninguna importancia."
+      },
+      {
+        "key": "B",
+        "text": "Más alta que el semirremolque para encajar desde arriba."
+      },
+      {
+        "key": "C",
+        "text": "Ligeramente más baja para que el borde del plato guíe y eleve suavemente el semirremolque al entrar."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "La quinta rueda debe quedar ligeramente más baja (unos pocos centímetros) que la chapa del semirremolque para deslizarse por debajo sin empujar el king-pin hacia el frente ni dañar las patas.",
+    "mnemonic_trick": "Plato ligeramente bajo: entra suave y levanta el semi.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-ENG-007",
+    "license_type": "C+E",
+    "topic": "enganche_desenganche",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Acoplamiento",
+    "sign_id": null,
+    "question_text": "¿Qué función cumple el cable eléctrico de 7 polos o ISO 7638 adicional (ABS/EBS) en un semirremolque?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Alimentar y comunicar el sistema de alumbrado y los sistemas electrónicos de frenado ABS/EBS."
+      },
+      {
+        "key": "B",
+        "text": "Transmitir presión neumática de repuesto."
+      },
+      {
+        "key": "C",
+        "text": "Sujetar el remolque mecánicamente en caso de rotura."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Los cables eléctricos alimentan iluminación/intermitentes/freno y el cable espiral específico ISO 7638 comunica el ABS/EBS del remolque con la tractora.",
+    "mnemonic_trick": "Cable ISO 7638 = cerebro eléctrico ABS/EBS del semi.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-ENG-008",
+    "license_type": "C+E",
+    "topic": "enganche_desenganche",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo V RGCon (Maniobra M)",
+    "sign_id": null,
+    "question_text": "En el examen de circuito cerrado del permiso C+E, ¿qué tres maniobras se realizan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "G, I y K."
+      },
+      {
+        "key": "B",
+        "text": "G (marcha atrás recta y curva), K (muelle) y M (acoplamiento/desacoplamiento)."
+      },
+      {
+        "key": "C",
+        "text": "H, I y M."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "En C+E se sustituye la maniobra de estacionamiento en línea (I) por la maniobra de acoplamiento y desacoplamiento (M): G, K y M.",
+    "mnemonic_trick": "C = G-I-K · C+E = G-K-M (M de Mangueras y Mecanismo).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-ENG-009",
+    "license_type": "C+E",
+    "topic": "enganche_desenganche",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad en acoplamiento",
+    "sign_id": null,
+    "question_text": "Antes de desacoplar un semirremolque sobre un terreno poco firme (tierra o asfalto caliente), ¿qué precaución debe tomarse?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Deshinchar los neumáticos traseros."
+      },
+      {
+        "key": "B",
+        "text": "Dejar el semirremolque apoyado solo sobre el king-pin."
+      },
+      {
+        "key": "C",
+        "text": "Colocar placas o tablones resistentes bajo las patas estabilizadoras para evitar que se hundan."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Un semirremolque cargado puede hundir sus patas en asfalto reblandecido o tierra y volcar. Repartir el apoyo con planchas/tablones evita accidentes graves.",
+    "mnemonic_trick": "Suelo blando = tablones bajo las patas siempre.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-ENG-010",
+    "license_type": "C+E",
+    "topic": "enganche_desenganche",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Enganche de remolque / tren de carretera",
+    "sign_id": null,
+    "question_text": "¿Qué elemento se une al bulón de la cabeza tractora en un tren de carretera (camión rígido + remolque con eje delantero giratorio)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La argolla de la lanza de tiro del remolque."
+      },
+      {
+        "key": "B",
+        "text": "La quinta rueda directamente."
+      },
+      {
+        "key": "C",
+        "text": "Las patas estabilizadoras."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "El semirremolque se acopla mediante king-pin a la quinta rueda; el remolque independiente de un tren de carretera se acopla por lanza/argolla al enganche de bulón.",
+    "mnemonic_trick": "Tráiler = quinta rueda + king-pin · Tren = bulón + lanza.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-FRE-001",
+    "license_type": "C+E",
+    "topic": "frenos_neumaticos_seguridad",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Sistemas de frenado neumático",
+    "sign_id": null,
+    "question_text": "¿Qué ocurre si se rompe accidentalmente la tubería neumática roja (alimentación) mientras el conjunto articulado está en movimiento?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El semirremolque pierde totalmente los frenos y empuja sin retención."
+      },
+      {
+        "key": "B",
+        "text": "El semirremolque se frena automáticamente por acción del freno de emergencia/muelles."
+      },
+      {
+        "key": "C",
+        "text": "Solo dejan de funcionar los intermitentes."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "La caída súbita de presión en la línea roja dispara la válvula de relé de emergencia del semirremolque, enviando el aire de su calderín (o liberando cilindros de muelle) para frenarlo.",
+    "mnemonic_trick": "Fallo en la roja = semirremolque clavado por seguridad.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-FRE-002",
+    "license_type": "C+E",
+    "topic": "frenos_neumaticos_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mecánica neumática",
+    "sign_id": null,
+    "question_text": "¿Para qué sirve el secador de aire (cartucho desecador) en un circuito de frenos neumáticos?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Para aumentar la potencia del turbo."
+      },
+      {
+        "key": "B",
+        "text": "Para refrigerar los neumáticos del eje trasero."
+      },
+      {
+        "key": "C",
+        "text": "Para eliminar la humedad y aceite del aire comprimido evitando corrosión y congelación en las válvulas."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "El agua condensada en los calderines oxida el circuito y en invierno puede congelar y bloquear válvulas; el secador la retiene y expulsa en cada descarga.",
+    "mnemonic_trick": "Secador = sin agua ni hielo en las válvulas.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-FRE-003",
+    "license_type": "C+E",
+    "topic": "frenos_neumaticos_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mecánica neumática",
+    "sign_id": null,
+    "question_text": "¿Qué función cumplen los cilindros de freno de muelle (acumuladores) en el freno de estacionamiento neumático?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Frenar el vehículo mecánicamente mediante la fuerza de un muelle cuando se vacía el aire de la cámara."
+      },
+      {
+        "key": "B",
+        "text": "Suavizar el tacto del pedal en ciudad."
+      },
+      {
+        "key": "C",
+        "text": "Calentar los discos de freno en frío."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "En reposo o sin aire, un potente muelle mantiene apretadas las zapatas/pastillas. Para liberar el freno de mano hace falta presión de aire que comprima ese muelle.",
+    "mnemonic_trick": "Con aire se suelta; sin aire el muelle clava las ruedas.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-FRE-004",
+    "license_type": "C+E",
+    "topic": "frenos_neumaticos_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mantenimiento / Calderines",
+    "sign_id": null,
+    "question_text": "Antes de empezar a mover un conjunto articulado recién arrancado, ¿qué debe esperar el conductor?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acelerar a fondo en punto muerto durante 10 minutos."
+      },
+      {
+        "key": "B",
+        "text": "Que los manómetros alcancen la presión nominal de trabajo y se apaguen los testigos de baja presión."
+      },
+      {
+        "key": "C",
+        "text": "Salir inmediatamente aunque pite la alarma de aire."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Circular sin la presión de trabajo suficiente en ambos circuitos reduce gravemente la capacidad de frenado y puede bloquear los muelles de estacionamiento en marcha.",
+    "mnemonic_trick": "Testigo rojo de aire encendido = no te muevas.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-FRE-005",
+    "license_type": "C+E",
+    "topic": "frenos_neumaticos_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad frenado articulado",
+    "sign_id": null,
+    "question_text": "¿Qué ventajas aporta el sistema EBS (frenado electrónico) en un conjunto tractora + semirremolque frente al neumático convencional?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Impide que las luces de freno se enciendan."
+      },
+      {
+        "key": "B",
+        "text": "Elimina completamente la necesidad de aire comprimido."
+      },
+      {
+        "key": "C",
+        "text": "Frenada instantánea y mejor sincronizada entre ambos vehículos, acortando distancia de parada y evitando tijeras."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "El EBS envía la señal de frenada electrónicamente (más rápido que el retardo del aire), sincroniza la fuerza entre tractora y semirremolque e integra ABS y control de estabilidad.",
+    "mnemonic_trick": "EBS = aire guiado por cable eléctrico: frena antes y en línea recta.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-FRE-006",
+    "license_type": "C+E",
+    "topic": "frenos_neumaticos_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Freno auxiliar",
+    "sign_id": null,
+    "question_text": "Al descender una pendiente pronunciada con el tráiler cargado y piso mojado, ¿cómo debe utilizarse el retardador/freno motor?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Con precaución y progresividad (o desconectarlo si hay riesgo de bloqueo/deslizamiento), porque solo retiene el eje motriz de la tractora."
+      },
+      {
+        "key": "B",
+        "text": "Al máximo punto de golpe desde el inicio."
+      },
+      {
+        "key": "C",
+        "text": "Con el embrague pisado durante toda la bajada."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Un retardador aplicado bruscamente sobre hielo o agua puede bloquear las ruedas motrices de la tractora mientras el semirremolque sigue empujando, desencadenando un efecto tijera.",
+    "mnemonic_trick": "Retardador en mojado/hielo = tacto fino para no provocar tijera.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-FRE-007",
+    "license_type": "C+E",
+    "topic": "frenos_neumaticos_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Sistemas de seguridad activa",
+    "sign_id": null,
+    "question_text": "¿Qué corrige el sistema RSP (Roll Stability Program) en un semirremolque moderno?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Regula la altura del asiento del conductor."
+      },
+      {
+        "key": "B",
+        "text": "Detecta riesgo de vuelco lateral en curvas y frena selectivamente las ruedas para estabilizar el conjunto."
+      },
+      {
+        "key": "C",
+        "text": "Controla el consumo de AdBlue."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El RSP/ESC supervisa aceleración lateral y giro; si detecta levantamiento de ruedas o subviraje/sobreviraje, reduce par motor y frena selectivamente para evitar el vuelco.",
+    "mnemonic_trick": "RSP = antívuelco del semirremolque.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-FRE-008",
+    "license_type": "C+E",
+    "topic": "frenos_neumaticos_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mecánica neumática / Regulador",
+    "sign_id": null,
+    "question_text": "¿Qué válvula impide que una fuga en uno de los circuitos de frenado vacíe el resto de los circuitos del vehículo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El termostato."
+      },
+      {
+        "key": "B",
+        "text": "El filtro del habitáculo."
+      },
+      {
+        "key": "C",
+        "text": "La válvula protectora de cuatro vías (o multivía)."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "La válvula protectora de cuatro vías aísla automáticamente un circuito roto para preservar presión de frenado suficiente en los demás circuitos intactos.",
+    "mnemonic_trick": "Cuatro vías = compuerta estanca que salva el resto de frenos.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-FRE-009",
+    "license_type": "C+E",
+    "topic": "frenos_neumaticos_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mantenimiento preventivo",
+    "sign_id": null,
+    "question_text": "En vehículos con calderines convencionales, ¿qué revisión periódica conviene realizar si no hay purga automática?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Purgar el agua condensada de los depósitos de aire mediante su válvula inferior."
+      },
+      {
+        "key": "B",
+        "text": "Llenarlos de aceite motor."
+      },
+      {
+        "key": "C",
+        "text": "Vaciar completamente los frenos al parar."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La humedad acumulada en los calderines debe drenarse periódicamente para proteger válvulas y asegurar una frenada eficaz en bajas temperaturas.",
+    "mnemonic_trick": "Calderín purgado = circuito limpio.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-FRE-010",
+    "license_type": "C+E",
+    "topic": "frenos_neumaticos_seguridad",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad frenado",
+    "sign_id": null,
+    "question_text": "En una prueba de fugas de aire antes de salir, ¿qué debe suceder al mantener pisado el pedal de freno con el motor parado y el circuito cargado?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La aguja debe bajar a cero en 30 segundos."
+      },
+      {
+        "key": "B",
+        "text": "La presión debe estabilizarse sin caídas apreciables continuas ni siseos."
+      },
+      {
+        "key": "C",
+        "text": "Debe escucharse aire saliendo continuamente de las mangueras."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Una pérdida audible o caída rápida en los manómetros revela fugas peligrosas en conexiones, membranas o tuberías.",
+    "mnemonic_trick": "Silencio y aguja quieta = circuito hermético.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-DIM-001",
+    "license_type": "C+E",
+    "topic": "dimensiones_circulacion_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo IX RGVeh (RD 2822/1998)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la longitud máxima general de un vehículo articulado (tráiler) y de un tren de carretera respectivamente?",
+    "options": [
+      {
+        "key": "A",
+        "text": "18,75 m el articulado y 16,50 m el tren."
+      },
+      {
+        "key": "B",
+        "text": "15,00 m el articulado y 18,00 m el tren."
+      },
+      {
+        "key": "C",
+        "text": "16,50 m el articulado y 18,75 m el tren de carretera."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Conforme al Anexo IX RGVeh, un vehículo articulado (tractora + semirremolque) mide hasta 16,50 m y un tren de carretera (rígido + remolque) hasta 18,75 m.",
+    "mnemonic_trick": "Rígido 12 · Tráiler 16,50 · Tren 18,75.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-DIM-002",
+    "license_type": "C+E",
+    "topic": "dimensiones_circulacion_ce",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Anexo IX RGVeh (RD 2822/1998)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la MMA máxima general de un vehículo articulado de 5 o más ejes?",
+    "options": [
+      {
+        "key": "A",
+        "text": "40 toneladas (hasta 44 t en transporte intermodal de contenedor ISO de 40/45 pies o determinados conjuntos euromodulares/energías limpias según norma)."
+      },
+      {
+        "key": "B",
+        "text": "32 toneladas."
+      },
+      {
+        "key": "C",
+        "text": "50 toneladas con carácter general."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La MMA general para un articulado de 5 o más ejes es de 40 t (con casos especiales como intermodal de contenedores de 40-45 pies o combustible alternativo/duotráiler con autorización específica).",
+    "mnemonic_trick": "Tráiler estándar 5 ejes = 40 toneladas.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-DIM-003",
+    "license_type": "C+E",
+    "topic": "dimensiones_circulacion_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 48 RGCir (RD 1428/2003)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la velocidad máxima genérica de un tráiler (conjunto articulado) en autopista/autovía y en carretera convencional?",
+    "options": [
+      {
+        "key": "A",
+        "text": "80 km/h en autopista y 70 km/h en convencional."
+      },
+      {
+        "key": "B",
+        "text": "90 km/h en autopista/autovía y 80 km/h en convencional."
+      },
+      {
+        "key": "C",
+        "text": "100 km/h en autopista y 90 km/h en convencional."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Todos los conjuntos de vehículos con remolque/semirremolque comparten el grupo inferior: 90 km/h en autopista/autovía y 80 km/h en carretera convencional.",
+    "mnemonic_trick": "Tráiler y remolques siempre en 90/80.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-DIM-004",
+    "license_type": "C+E",
+    "topic": "dimensiones_circulacion_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 32 RGCir (RD 1428/2003)",
+    "sign_id": null,
+    "question_text": "En una calzada de tres carriles para el mismo sentido, ¿puede un tráiler de 16,50 m utilizar el carril izquierdo para adelantar a otro camión?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Solo si lleva mercancía perecedera."
+      },
+      {
+        "key": "B",
+        "text": "Sí, si circula a 90 km/h."
+      },
+      {
+        "key": "C",
+        "text": "No, está prohibido el tercer carril para conjuntos de más de 7 m de longitud y camiones >3.500 kg."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Los conjuntos de más de 7 m solo pueden circular por el carril derecho y el inmediatamente contiguo en calzadas de tres o más carriles por sentido.",
+    "mnemonic_trick": "Conjunto >7 m: prohibido pisar el tercer carril.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-DIM-005",
+    "license_type": "C+E",
+    "topic": "dimensiones_circulacion_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 54 RGCir (RD 1428/2003)",
+    "sign_id": null,
+    "question_text": "Un conjunto de vehículos de más de 10 m de longitud circula fuera de poblado por una carretera convencional sin intención de adelantar. ¿Qué distancia mínima debe dejar respecto al precedente?",
+    "options": [
+      {
+        "key": "A",
+        "text": "50 metros."
+      },
+      {
+        "key": "B",
+        "text": "25 metros."
+      },
+      {
+        "key": "C",
+        "text": "100 metros."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Tanto los vehículos >3.500 kg como los conjuntos de más de 10 m deben mantener una separación mínima de 50 m fuera de poblado (150 m o 6 s en túneles).",
+    "mnemonic_trick": "Conjunto >10 m = 50 m mínimo fuera de ciudad.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-DIM-006",
+    "license_type": "C+E",
+    "topic": "dimensiones_circulacion_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo XI RGVeh (V-6 y V-23)",
+    "sign_id": "v6_largo",
+    "question_text": "¿Qué señalización reflectante trasera y lateral identifica a un vehículo articulado de 16,50 m para hacerlo visible de noche?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Únicamente dos catadióptricos blancos."
+      },
+      {
+        "key": "B",
+        "text": "Placa/s V-6 trasera/s (>12 m) y distintivo reflectante de contorno V-23."
+      },
+      {
+        "key": "C",
+        "text": "Placa V-13 de aprendiz."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Los vehículos de >12 m portan la placa V-6 (fondo amarillo/borde rojo). Además, el balizamiento reflectante V-23 delimita el contorno lateral y trasero en vehículos largos/pesados.",
+    "mnemonic_trick": "V-6 avisa de largo (>12 m) · V-23 dibuja el contorno en la oscuridad.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-DIM-007",
+    "license_type": "C+E",
+    "topic": "dimensiones_circulacion_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 152 RGCir (Señal R-203)",
+    "sign_id": null,
+    "question_text": "La señal R-203 indica una longitud máxima de 15 m. ¿Puede entrar un articulado de 16,50 m vacío?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sí, si mide menos de 2,55 m de ancho."
+      },
+      {
+        "key": "B",
+        "text": "Sí, porque vacío pesa menos."
+      },
+      {
+        "key": "C",
+        "text": "No, la prohibición afecta a la longitud total del vehículo o conjunto."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "La restricción de longitud (R-203) aplica siempre a la longitud total real del vehículo o conjunto, con independencia de si lleva carga o no.",
+    "mnemonic_trick": "R-203 mide metros reales: vacío o lleno, 16,50 no entra en 15.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-DIM-008",
+    "license_type": "C+E",
+    "topic": "dimensiones_circulacion_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo IX RGVeh (Giro circular)",
+    "sign_id": null,
+    "question_text": "¿En qué consiste la regla geométrica de la corona circular exigida a los vehículos articulados?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Poder inscribirse en un círculo exterior de 12,50 m de radio sin invadir un círculo interior de 5,30 m."
+      },
+      {
+        "key": "B",
+        "text": "Poder girar en un radio total de 5 metros."
+      },
+      {
+        "key": "C",
+        "text": "Poder aparcar en batería de 3 metros."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La directiva de masas y dimensiones exige capacidad de maniobra en corona circular de 12,50 m de radio exterior y 5,30 m de radio interior.",
+    "mnemonic_trick": "Corona de giro: exterior 12,50 m / interior 5,30 m.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-DIM-009",
+    "license_type": "C+E",
+    "topic": "dimensiones_circulacion_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 15 RGCir (Señalización de remolque)",
+    "sign_id": null,
+    "question_text": "¿Qué catadióptricos traseros diferencian específicamente a un remolque o semirremolque?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dos catadióptricos circulares blancos."
+      },
+      {
+        "key": "B",
+        "text": "Dos catadióptricos rojos triangulares con el vértice hacia arriba."
+      },
+      {
+        "key": "C",
+        "text": "Un catadióptrico azul central."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Todo remolque y semirremolque debe llevar detrás dos catadióptricos rojos de forma triangular (vértice arriba), exclusivos de vehículos remolcados.",
+    "mnemonic_trick": "Triángulos rojos atrás = remolque o semirremolque.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-DIM-010",
+    "license_type": "C+E",
+    "topic": "dimensiones_circulacion_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 5 RD 818/2009 (RGCon)",
+    "sign_id": null,
+    "question_text": "¿Qué permisos se necesitan previamente y qué edad mínima rige como norma general para obtener C+E?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Permiso C y 24 años siempre."
+      },
+      {
+        "key": "B",
+        "text": "Permiso B únicamente y 18 años."
+      },
+      {
+        "key": "C",
+        "text": "Permiso C en vigor y 21 años (o 18 años solo con CAP inicial ordinario de 280 h)."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Para obtener C+E hay que poseer previamente el permiso C. La edad general es 21 años, rebajándose a 18 años para titulares del CAP inicial en modalidad ordinaria (280 h).",
+    "mnemonic_trick": "Ruta: B → C → C+E (21 años, o 18 con CAP ordinario).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-EST-001",
+    "license_type": "C+E",
+    "topic": "estabilidad_maniobras_ce",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Dinámica vehículos articulados",
+    "sign_id": null,
+    "question_text": "¿En qué consiste el peligroso «efecto tijera» (jackknifing) en un conjunto articulado?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La cabeza tractora pierde adherencia en su eje motriz y se pliega lateralmente contra el semirremolque formando una «V» cerrada."
+      },
+      {
+        "key": "B",
+        "text": "El semirremolque se desengancha y adelanta a la tractora."
+      },
+      {
+        "key": "C",
+        "text": "Las ruedas delanteras giran al revés."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Cuando se bloquea o derrapa el eje trasero de la tractora mientras el semirremolque empuja por inercia, la tractora gira sobre el king-pin y puede golpear el lateral del semirremolque.",
+    "mnemonic_trick": "Tijera = tractora patina atrás y se dobla contra el semi.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-EST-002",
+    "license_type": "C+E",
+    "topic": "estabilidad_maniobras_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Dinámica vehículos articulados",
+    "sign_id": null,
+    "question_text": "¿Qué provoca el «balanceo» o efecto látigo (serpenteo) en un remolque o semirremolque?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tener la presión de neumáticos exactamente en la especificada."
+      },
+      {
+        "key": "B",
+        "text": "Exceso de velocidad, viento lateral, golpes bruscos de volante o mala distribución de carga (sobre todo atrás)."
+      },
+      {
+        "key": "C",
+        "text": "Circular con el limitador a 80 km/h en recta."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El serpenteo se corrige suavemente soltando el acelerador (sin dar frenazos ni volantazos bruscos) y estabilizando en línea recta hasta recuperar el control.",
+    "mnemonic_trick": "Látigo/serpenteo: sujeta volante recto y deja caer velocidad sin frenazos.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-EST-003",
+    "license_type": "C+E",
+    "topic": "estabilidad_maniobras_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción de articulados",
+    "sign_id": null,
+    "question_text": "Al tomar un giro cerrado a la derecha con un tráiler en vía urbana, ¿qué precaución fundamental debe vigilar el conductor?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acelerar durante el giro para acortarlo."
+      },
+      {
+        "key": "B",
+        "text": "Ceñirse desde el primer instante al bordillo derecho."
+      },
+      {
+        "key": "C",
+        "text": "Abrir adecuadamente el ángulo (vigilando ambos espejos) porque las ruedas traseras del semirremolque cierran la trayectoria hacia el interior."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "En los conjuntos articulados, el eje del semirremolque describe un arco más interior («recorta» la curva), con riesgo de atropellar ciclistas/peatones o subir a la acera, mientras el voladizo barre hacia fuera.",
+    "mnemonic_trick": "Semi recorta por dentro y barre por fuera: mira espejos y abre el giro.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-EST-004",
+    "license_type": "C+E",
+    "topic": "estabilidad_maniobras_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción marcha atrás",
+    "sign_id": null,
+    "question_text": "Al dar marcha atrás en línea recta con un semirremolque, si la parte trasera del semirremolque empieza a irse hacia la derecha (vista por el espejo), ¿hacia qué lado debe girarse el volante para enderezarlo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hacia la derecha (hacia el lado que se va el remolque) con correcciones suaves y breves."
+      },
+      {
+        "key": "B",
+        "text": "Hacia la izquierda bruscamente."
+      },
+      {
+        "key": "C",
+        "text": "Mantener el volante recto hasta que se corrija solo."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "En marcha atrás con un vehículo articulado, se empuja el volante hacia el espejo donde «asoma» demasiado el semirremolque para devolverlo a la línea recta.",
+    "mnemonic_trick": "Marcha atrás con semi: «si aparece en un espejo, empuja hacia ese lado».",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-EST-005",
+    "license_type": "C+E",
+    "topic": "estabilidad_maniobras_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad con viento lateral",
+    "sign_id": null,
+    "question_text": "Al conducir un tráiler con caja alta o lona vacío bajo fuerte viento lateral, ¿cómo debe reaccionarse al salir de un túnel o adelantar a otro camión?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acelerar bruscamente para atravesar la racha."
+      },
+      {
+        "key": "B",
+        "text": "Reducir la velocidad con antelación y sujetar firmemente el volante anticipando el golpe de viento."
+      },
+      {
+        "key": "C",
+        "text": "Poner punto muerto."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Una caja vacía ofrece gran superficie lateral («efecto vela») con poco peso sobre ejes; el cambio brusco de presión al salir de un resguardo puede desestabilizar o volcar el semirremolque.",
+    "mnemonic_trick": "Tráiler vacío + viento = vela peligrosa: baja velocidad y manos firmes.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-EST-006",
+    "license_type": "C+E",
+    "topic": "estabilidad_maniobras_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Estiba en semirremolques",
+    "sign_id": null,
+    "question_text": "¿Qué ocurre en un conjunto articulado si se carga todo el peso en la parte delantera del semirremolque sobre la quinta rueda?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Desaparece cualquier límite de peso legal."
+      },
+      {
+        "key": "B",
+        "text": "Mejora el desgaste de los neumáticos."
+      },
+      {
+        "key": "C",
+        "text": "Se puede sobrecargar el eje motriz de la tractora y exceder su masa máxima por eje."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Aunque la suma total sea ≤40 t, concentrar carga delante sobrecarga el eje tractor (límite habitual 11,5 t) y la quinta rueda.",
+    "mnemonic_trick": "Cumplir el total no basta: vigila también cada eje (motriz ≤11,5 t).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-EST-007",
+    "license_type": "C+E",
+    "topic": "estabilidad_maniobras_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción en glorieta",
+    "sign_id": null,
+    "question_text": "Si un tráiler necesita ocupar parte del carril contiguo para poder inscribirse en una glorieta urbana, ¿cómo debe hacerlo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A baja velocidad, señalizando claramente con antelación y vigilando especialmente ciclistas y motos en los ángulos muertos."
+      },
+      {
+        "key": "B",
+        "text": "A máxima velocidad para pasar primero."
+      },
+      {
+        "key": "C",
+        "text": "Sin señalizar porque siempre tiene prioridad absoluta."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "El tamaño no otorga derecho a invadir sin precaución. Se debe anticipar, reducir velocidad, señalizar y controlar los espejos de proximidad y gran angular.",
+    "mnemonic_trick": "Glorieta en tráiler: despacio, intermitente y mil ojos en ángulos muertos.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-EST-008",
+    "license_type": "C+E",
+    "topic": "estabilidad_maniobras_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Ángulos muertos en vehículos pesados",
+    "sign_id": null,
+    "question_text": "¿Qué tipo de espejo obligatorio en camiones permite ver la zona inmediata delantera justo debajo del parabrisas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El espejo interior central."
+      },
+      {
+        "key": "B",
+        "text": "El espejo frontal de aproximación (Clase VI)."
+      },
+      {
+        "key": "C",
+        "text": "Solo el retrovisor izquierdo principal."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Los espejos de Clase VI (frontal) y Clase V (de acera lateral derecha) cubren ángulos muertos críticos donde suelen ocultarse peatones o ciclistas.",
+    "mnemonic_trick": "Espejo frontal (Clase VI) = evita no ver a un peatón justo delante del morro.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-EST-009",
+    "license_type": "C+E",
+    "topic": "estabilidad_maniobras_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 920/2017 (ITV remolques pesados)",
+    "sign_id": null,
+    "question_text": "Un semirremolque o remolque de más de 3.500 kg de MMA con 12 años de antigüedad, ¿cada cuánto debe pasar la ITV?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cada 12 meses."
+      },
+      {
+        "key": "B",
+        "text": "Cada 2 años."
+      },
+      {
+        "key": "C",
+        "text": "Cada 6 meses (semestralmente)."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Los vehículos dedicados al transporte de mercancías y remolques/semirremolques >3.500 kg tienen ITV anual hasta los 10 años y semestral a partir de los 10 años.",
+    "mnemonic_trick": "Semirremolque >3,5 t: igual que camión (anual → semestral tras 10 años).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CE-EST-010",
+    "license_type": "C+E",
+    "topic": "estabilidad_maniobras_ce",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Maniobra en pendiente con articulado",
+    "sign_id": null,
+    "question_text": "Al arrancar en una rampa pronunciada hacia arriba con un conjunto articulado cargado, ¿qué riesgo específico debe evitarse?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Un acoplamiento brusco de embrague que provoque tirones, rotura de palieres/transmisión o desplazamiento hacia atrás."
+      },
+      {
+        "key": "B",
+        "text": "Usar la primera marcha."
+      },
+      {
+        "key": "C",
+        "text": "Activar la ayuda de arranque en pendiente."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Con 40 t en subida debe seleccionarse la marcha más corta adecuada y usar progresivamente el embrague y el asistente de arranque en pendiente (hill holder).",
+    "mnemonic_trick": "Rampa con 40 t: marcha corta y suavidad de embrague.",
+    "content_version": "2026.12.1"
+  }
+]

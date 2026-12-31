@@ -1,0 +1,1266 @@
+[
+  {
+    "codigo": "P-1",
+    "categoria": "peligro",
+    "nombre": "Intersección con prioridad",
+    "descripcion": "Peligro por la proximidad de una intersección con una vía, cuyos usuarios deben ceder el paso.",
+    "imagen": "svg/P-1.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-1a",
+    "categoria": "peligro",
+    "nombre": "Intersección con prioridad sobre vía a la derecha",
+    "descripcion": "Peligro por la proximidad de una intersección con una vía a la derecha, cuyos usuarios deben ceder el paso.",
+    "imagen": "svg/P-1a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-1b",
+    "categoria": "peligro",
+    "nombre": "Intersección con prioridad sobre vía a la izquierda",
+    "descripcion": "Peligro por la proximidad de una intersección con una vía a la izquierda, cuyos usuarios deben ceder el paso.",
+    "imagen": "svg/P-1b.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-1c",
+    "categoria": "peligro",
+    "nombre": "Intersección con prioridad sobre la incorporación por la derecha",
+    "descripcion": "Peligro por la proximidad de una incorporación por la derecha de una vía, cuyos usuarios deben ceder el paso.",
+    "imagen": "svg/P-1c.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-1d",
+    "categoria": "peligro",
+    "nombre": "Intersección con prioridad sobre la incorporación por la izquierda",
+    "descripcion": "Peligro por la proximidad de una incorporación por la izquierda de una vía, cuyos usuarios deben ceder el paso.",
+    "imagen": "svg/P-1d.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-1e",
+    "categoria": "peligro",
+    "nombre": "Tramo con accesos directos",
+    "descripcion": "Peligro por la proximidad de un tramo en el que existen varios accesos directos a la vía, debiendo ceder el paso los usuarios de dichos accesos directos.",
+    "imagen": "svg/P-1e.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-2",
+    "categoria": "peligro",
+    "nombre": "Intersección con prioridad de la derecha",
+    "descripcion": "Peligro por la proximidad de una intersección en la que rige la regla general de prioridad de paso.",
+    "imagen": "svg/P-2.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-3",
+    "categoria": "peligro",
+    "nombre": "Semáforos",
+    "descripcion": "Peligro por la proximidad de una intersección aislada o tramo con la circulación regulada por semáforos.",
+    "imagen": "svg/P-3.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-4",
+    "categoria": "peligro",
+    "nombre": "Glorieta",
+    "descripcion": "Peligro por la proximidad de una glorieta con circulación en el sentido indicado por las flechas.",
+    "imagen": "svg/P-4.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-5",
+    "categoria": "peligro",
+    "nombre": "Puente móvil",
+    "descripcion": "Peligro ante la proximidad de un puente que puede ser levantado o girado, interrumpiéndose así temporalmente la circulación.",
+    "imagen": "svg/P-5.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-6",
+    "categoria": "peligro",
+    "nombre": "Cruce de tranvía",
+    "descripcion": "Peligro por la proximidad de cruce con una línea de tranvía, que tiene prioridad de paso.",
+    "imagen": "svg/P-6.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-7",
+    "categoria": "peligro",
+    "nombre": "Paso a nivel con barreras",
+    "descripcion": "Peligro por la proximidad de un paso a nivel provisto de barreras o semibarreras.",
+    "imagen": "svg/P-7.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-8",
+    "categoria": "peligro",
+    "nombre": "Paso a nivel sin barreras",
+    "descripcion": "Peligro por la proximidad de un paso a nivel no provisto de barreras o semibarreras.",
+    "imagen": "svg/P-8.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-9a",
+    "categoria": "peligro",
+    "nombre": "Aproximación a un paso a nivel, puente móvil o muelle (200 m, lado derecho)",
+    "descripcion": "Indica la existencia de un paso a nivel, un puente móvil o un muelle a una distancia de 200 m. Esta baliza se sitúa en el lado derecho de la calzada y va siempre acompañada de la señal P-5, P-7, P-8 o P-27.",
+    "imagen": "svg/P-9a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-10a",
+    "categoria": "peligro",
+    "nombre": "Aproximación a un paso a nivel, puente móvil o muelle (200 m, lado izquierdo)",
+    "descripcion": "Indica la existencia de un paso a nivel, un puente móvil o un muelle a una distancia de 200 m. Esta baliza se sitúa en el lado izquierdo de la calzada y va siempre acompañada de la señal P-5, P-7, P-8 o P-27.",
+    "imagen": "svg/P-10a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-11",
+    "categoria": "peligro",
+    "nombre": "Situación de un paso a nivel sin barreras",
+    "descripcion": "Peligro por la presencia inmediata de un paso a nivel sin barreras.",
+    "imagen": "svg/P-11.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-12",
+    "categoria": "peligro",
+    "nombre": "Aeropuerto",
+    "descripcion": "Peligro por la proximidad de un lugar donde frecuentemente vuelan aeronaves a baja altura sobre la vía y que pueden originar ruidos imprevistos.",
+    "imagen": "svg/P-12.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-13a",
+    "categoria": "peligro",
+    "nombre": "Curva peligrosa hacia la derecha",
+    "descripcion": "Peligro por la proximidad de una curva peligrosa hacia la derecha.",
+    "imagen": "svg/P-13a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-13b",
+    "categoria": "peligro",
+    "nombre": "Curva peligrosa hacia la izquierda",
+    "descripcion": "Peligro por la proximidad de una curva peligrosa hacia la izquierda.",
+    "imagen": "svg/P-13b.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-14a",
+    "categoria": "peligro",
+    "nombre": "Curvas peligrosas hacia la derecha",
+    "descripcion": "Peligro por la proximidad de una sucesión de curvas peligrosas próximas entre sí, siendo la primera de ellas hacia la derecha.",
+    "imagen": "svg/P-14a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-14b",
+    "categoria": "peligro",
+    "nombre": "Curvas peligrosas hacia la izquierda",
+    "descripcion": "Peligro por la proximidad de una sucesión de curvas peligrosas próximas entre sí, siendo la primera de ellas hacia la izquierda.",
+    "imagen": "svg/P-14b.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-15",
+    "categoria": "peligro",
+    "nombre": "Perfil irregular",
+    "descripcion": "Peligro por la proximidad de un resalte o badén en la vía o pavimento en mal estado.",
+    "imagen": "svg/P-15.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-15b",
+    "categoria": "peligro",
+    "nombre": "Badén",
+    "descripcion": "Peligro por la proximidad de un badén en la vía.",
+    "imagen": "svg/P-15b.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-16b",
+    "categoria": "peligro",
+    "nombre": "Bajada con fuerte pendiente",
+    "descripcion": "Peligro por la existencia de un tramo de vía con fuerte pendiente ascendente. La cifra indica la pendiente en porcentaje.",
+    "imagen": "svg/P-16b.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-17",
+    "categoria": "peligro",
+    "nombre": "Estrechamiento de calzada",
+    "descripcion": "Peligro por la proximidad de una zona de la vía en la que se estrecha la calzada. También puede ser utilizada cuando se reduzca la anchura de los arcenes de la calzada. No se utilizará cuando, tras una reducción del número de carriles de la calzada, la anchura de los carriles restantes y de los arcenes no haya variado.",
+    "imagen": "svg/P-17.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-17a",
+    "categoria": "peligro",
+    "nombre": "Estrechamiento de calzada por la derecha",
+    "descripcion": "Peligro por la proximidad de una zona de la vía en la que la calzada se estrecha por el lado de la derecha. También puede ser utilizada cuando se reduzca la anchura del arcén derecho de la calzada. No se utilizará cuando, tras una reducción del número de carriles de la calzada por la derecha, la anchura de los carriles restantes y de los arcenes no haya variado.",
+    "imagen": "svg/P-17a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-17b",
+    "categoria": "peligro",
+    "nombre": "Estrechamiento de calzada por la izquierda",
+    "descripcion": "Peligro por la proximidad de una zona de la vía en la que la calzada se estrecha por el lado de la izquierda. También puede ser utilizada cuando se reduzca la anchura del arcén derecho de la calzada. No se utilizará cuando, tras una reducción del número de carriles de la calzada por la derecha, la anchura de los carriles restantes y de los arcenes no haya variado.",
+    "imagen": "svg/P-17b.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-18",
+    "categoria": "peligro",
+    "nombre": "Obras",
+    "descripcion": "Peligro por la proximidad de un tramo de vía en obras.",
+    "imagen": "svg/P-18.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-19",
+    "categoria": "peligro",
+    "nombre": "Pavimento deslizante",
+    "descripcion": "Peligro por la proximidad de una zona de la calzada cuyo pavimento puede resultar deslizante.",
+    "imagen": "svg/P-19.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-20a",
+    "categoria": "peligro",
+    "nombre": "Paso para peatones",
+    "descripcion": "Peligro por la proximidad de uno o varios pasos para peatones",
+    "imagen": "svg/P-20a.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-20b",
+    "categoria": "peligro",
+    "nombre": "Peatones",
+    "descripcion": "Peligro por la proximidad de un lugar o tramo con elevado tránsito de peatones.",
+    "imagen": "svg/P-20b.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-20c",
+    "categoria": "peligro",
+    "nombre": "Paso para peatones y ciclistas",
+    "descripcion": "Peligro por la proximidad de un paso para peatones adosado o compartido con un paso para ciclistas.",
+    "imagen": "svg/P-20c.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-21a",
+    "categoria": "peligro",
+    "nombre": "Niños",
+    "descripcion": "Peligro por la proximidad de un lugar frecuentado por niños, como escuelas o zonas de juego.",
+    "imagen": "svg/P-21a.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-21b",
+    "categoria": "peligro",
+    "nombre": "Personas con dificultades motrices",
+    "descripcion": "Peligro por la proximidad de un lugar frecuentado por personas con dificultades motrices o sensoriales.",
+    "imagen": "svg/P-21b.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-22a",
+    "categoria": "peligro",
+    "nombre": "Ciclistas",
+    "descripcion": "Peligro por la proximidad de un paso para ciclistas o de un lugar donde frecuentemente salen a la vía o la cruzan.",
+    "imagen": "svg/P-22a.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-22b",
+    "categoria": "peligro",
+    "nombre": "Ciclistas",
+    "descripcion": "Peligro por la proximidad de un tramo con circulación frecuente de ciclistas.",
+    "imagen": "svg/P-22b.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-23",
+    "categoria": "peligro",
+    "nombre": "Paso de animales domésticos o ganado",
+    "descripcion": "Peligro por la proximidad de un lugar donde frecuentemente la vía puede ser atravesada por animales domésticos o ganado.",
+    "imagen": "svg/P-23.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-24",
+    "categoria": "peligro",
+    "nombre": "Paso de animales en libertad",
+    "descripcion": "Peligro por la proximidad de un lugar donde frecuentemente la vía puede ser atravesada por animales en libertad.",
+    "imagen": "svg/P-24.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-24a",
+    "categoria": "peligro",
+    "nombre": "Paso de animales en libertad (jabalíes)",
+    "descripcion": "Peligro por la proximidad de un lugar donde frecuentemente la vía puede ser atravesada por animales en libertad, tratándose en una proporción muy significativa de jabalíes.",
+    "imagen": "svg/P-24a.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-25",
+    "categoria": "peligro",
+    "nombre": "Circulación en los dos sentidos",
+    "descripcion": "Peligro por la proximidad de un tramo con circulación en ambos sentidos.",
+    "imagen": "svg/P-25.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-26",
+    "categoria": "peligro",
+    "nombre": "Desprendimiento",
+    "descripcion": "Peligro por la proximidad a una zona con desprendimientos frecuentes y la consiguiente posible presencia de obstáculos en la calzada.",
+    "imagen": "svg/P-26.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-27",
+    "categoria": "peligro",
+    "nombre": "Muelle",
+    "descripcion": "Peligro debido a que la vía desemboca en un muelle o en una corriente de agua.",
+    "imagen": "svg/P-27.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-28",
+    "categoria": "peligro",
+    "nombre": "Proyección de gravilla",
+    "descripcion": "Peligro por la proximidad de un tramo de vía donde existe el riesgo de que se proyecte gravilla al pasar los vehículos.",
+    "imagen": "svg/P-28.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-33",
+    "categoria": "peligro",
+    "nombre": "Visibilidad reducida",
+    "descripcion": "Peligro por la proximidad de un tramo en el que frecuentemente la circulación se ve dificultada por una pérdida notable de visibilidad debida a niebla, lluvia, nieve, humos, etc.",
+    "imagen": "svg/P-33.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-34",
+    "categoria": "peligro",
+    "nombre": "Presencia de hielo o nieve",
+    "descripcion": "Peligro por la proximidad de un tramo en el que frecuentemente, durante la época invernal, hay presencia de hielo o nieve y los consiguientes peligros asociados.",
+    "imagen": "svg/P-34.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "P-35",
+    "categoria": "peligro",
+    "nombre": "Trenzado",
+    "descripcion": "Peligro por la proximidad de un tramo comprendido entre una confluencia y una bifurcación donde se producen distintos movimientos de cambio de carril por parte de los vehículos, cruzándose sus trayectorias y aumentando por ello el riesgo de que se produzcan colisiones.",
+    "imagen": "svg/P-35.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "P-50",
+    "categoria": "peligro",
+    "nombre": "Otros peligros",
+    "descripcion": "Indica la proximidad de un peligro distinto de los advertidos por otras señales.",
+    "imagen": "svg/P-50.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-1",
+    "categoria": "prioridad",
+    "nombre": "Ceda el paso",
+    "descripcion": "Obligación para todo conductor de ceder el paso en la próxima intersección a los vehículos que circulen por la vía a la que se aproxime o al carril al que pretende incorporarse.",
+    "imagen": "svg/R-1.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-2",
+    "categoria": "prioridad",
+    "nombre": "Detención obligatoria o stop",
+    "descripcion": "Obligación para todo conductor de detener su vehículo ante la próxima línea de detención o, si no existe, inmediatamente antes de la intersección, y ceder el paso en ella a los vehículos que circulen por la vía a la que se aproxime. Si, por circunstancias excepcionales, desde el lugar donde se ha efectuado la detención no existe visibilidad suficiente, el conductor deberá detenerse de nuevo en el lugar desde donde tenga visibilidad, sin poner en peligro a ningún usuario de la vía.",
+    "imagen": "svg/R-2.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-3",
+    "categoria": "prioridad",
+    "nombre": "Calzada con prioridad",
+    "descripcion": "Indica a los conductores de los vehículos que circulen por una calzada su prioridad en las intersecciones sobre los vehículos que circulen por otra calzada o procedan de ella.",
+    "imagen": "svg/R-3.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-4",
+    "categoria": "prioridad",
+    "nombre": "Fin de prioridad",
+    "descripcion": "Indica la proximidad del lugar en que la calzada por la que se circula pierde su prioridad respecto a otra calzada.",
+    "imagen": "svg/R-4.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-5",
+    "categoria": "prioridad",
+    "nombre": "Prioridad del sentido contrario",
+    "descripcion": "Prohibición de entrada en un paso estrecho mientras no sea posible atravesarlo sin obligar a los vehículos que circulen en sentido contrario a detenerse.",
+    "imagen": "svg/R-5.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-6",
+    "categoria": "prioridad",
+    "nombre": "Prioridad respecto al sentido contrario",
+    "descripcion": "Indica a los conductores que, en un próximo paso estrecho, tienen prioridad con relación a los vehículos que circulen en sentido contrario.",
+    "imagen": "svg/R-6.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-100",
+    "categoria": "prohibicion",
+    "nombre": "Circulación prohibida",
+    "descripcion": "Circulación prohibida",
+    "imagen": "svg/R-100.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-101",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida",
+    "descripcion": "Entrada prohibida",
+    "imagen": "svg/R-101.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-102",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos de motor",
+    "descripcion": "Entrada prohibida a vehículos de motor",
+    "imagen": "svg/R-102.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-103",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos de motor, excepto motocicletas de dos ruedas y vehículos de tres ruedas asimilados a motocicletas",
+    "descripcion": "Entrada prohibida a vehículos de motor, excepto motocicletas de dos ruedas y vehículos de tres ruedas asimilados a motocicletas",
+    "imagen": "svg/R-103.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-104",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a motocicletas y vehículos de tres ruedas asimilados a motocicletas",
+    "descripcion": "Entrada prohibida a motocicletas y vehículos de tres ruedas asimilados a motocicletas",
+    "imagen": "svg/R-104.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-105",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a ciclomotores (y vehículos para personas de movilidad reducida)",
+    "descripcion": "Entrada prohibida a ciclomotores (y vehículos para personas de movilidad reducida)",
+    "imagen": "svg/R-105.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-106",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos destinados al transporte de mercancías",
+    "descripcion": "Entrada prohibida a vehículos destinados al transporte de mercancías",
+    "imagen": "svg/R-106.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-107",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos destinados al transporte de mercancías con mayor masa autorizada que la indicada",
+    "descripcion": "Prohibición de acceso a vehículos de transporte de mercancías cuya MMA supere la indicada (aunque circulen vacíos).",
+    "imagen": "svg/R-107.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-108",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos que transporten mercancías peligrosas",
+    "descripcion": "Entrada prohibida a vehículos que transporten mercancías peligrosas",
+    "imagen": "svg/R-108.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-109",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos que transporten mercancías explosivas o inflamables",
+    "descripcion": "Entrada prohibida a vehículos que transporten mercancías explosivas o inflamables",
+    "imagen": "svg/R-109.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-110",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos que transporten productos contaminantes del agua (más de 1.000 litros)",
+    "descripcion": "Entrada prohibida a vehículos que transporten productos contaminantes del agua (más de 1.000 litros)",
+    "imagen": "svg/R-110.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-111",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos agrícolas de motor",
+    "descripcion": "Entrada prohibida a vehículos agrícolas de motor",
+    "imagen": "svg/R-111.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-112",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos de motor con remolque, que no sea un semirremolque o un remolque de un solo eje",
+    "descripcion": "Entrada prohibida a vehículos de motor con remolque, que no sea un semirremolque o un remolque de un solo eje",
+    "imagen": "svg/R-112.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-113",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos de tracción animal",
+    "descripcion": "Entrada prohibida a vehículos de tracción animal",
+    "imagen": "svg/R-113.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-114",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a ciclos",
+    "descripcion": "Entrada prohibida a ciclos",
+    "imagen": "svg/R-114.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-115",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a carros de mano",
+    "descripcion": "Entrada prohibida a carros de mano",
+    "imagen": "svg/R-115.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-116",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a peatones",
+    "descripcion": "Entrada prohibida a peatones",
+    "imagen": "svg/R-116.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-117",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a animales de montura",
+    "descripcion": "Entrada prohibida a animales de montura",
+    "imagen": "svg/R-117.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-118",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos de movilidad personal",
+    "descripcion": "Entrada prohibida a vehículos de movilidad personal",
+    "imagen": "svg/R-118.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-119",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos de movilidad personal y ciclos",
+    "descripcion": "Entrada prohibida a vehículos de movilidad personal y ciclos",
+    "imagen": "svg/R-119.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-120",
+    "categoria": "prohibicion",
+    "nombre": "Entrada prohibida a vehículos en función de distintivo ambiental u otros criterios ambientales",
+    "descripcion": "Entrada prohibida a vehículos en función de distintivo ambiental u otros criterios ambientales",
+    "imagen": "svg/R-120.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-300",
+    "categoria": "prohibicion",
+    "nombre": "Separación mínima",
+    "descripcion": "Separación mínima",
+    "imagen": "svg/R-300.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-301",
+    "categoria": "prohibicion",
+    "nombre": "Velocidad máxima",
+    "descripcion": "Prohibición de circular a velocidad superior, en kilómetros por hora, a la indicada en la señal.",
+    "imagen": "svg/R-301.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-302",
+    "categoria": "prohibicion",
+    "nombre": "Giro a la derecha prohibido",
+    "descripcion": "Giro a la derecha prohibido",
+    "imagen": "svg/R-302.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-303",
+    "categoria": "prohibicion",
+    "nombre": "Giro a la izquierda prohibido",
+    "descripcion": "Giro a la izquierda prohibido",
+    "imagen": "svg/R-303.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-304",
+    "categoria": "prohibicion",
+    "nombre": "Media vuelta prohibida",
+    "descripcion": "Media vuelta prohibida",
+    "imagen": "svg/R-304.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-305",
+    "categoria": "prohibicion",
+    "nombre": "Adelantamiento prohibido",
+    "descripcion": "Adelantamiento prohibido",
+    "imagen": "svg/R-305.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-306",
+    "categoria": "prohibicion",
+    "nombre": "Adelantamiento prohibido para camiones",
+    "descripcion": "Adelantamiento prohibido para camiones",
+    "imagen": "svg/R-306.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-307",
+    "categoria": "prohibicion",
+    "nombre": "Parada y estacionamiento prohibido",
+    "descripcion": "Parada y estacionamiento prohibido",
+    "imagen": "svg/R-307.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-308",
+    "categoria": "prohibicion",
+    "nombre": "Estacionamiento prohibido",
+    "descripcion": "Estacionamiento prohibido",
+    "imagen": "svg/R-308.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-308c",
+    "categoria": "prohibicion",
+    "nombre": "Estacionamiento prohibido la primera quincena",
+    "descripcion": "Estacionamiento prohibido la primera quincena",
+    "imagen": "svg/R-308c.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-308d",
+    "categoria": "prohibicion",
+    "nombre": "Estacionamiento prohibido la segunda quincena",
+    "descripcion": "Estacionamiento prohibido la segunda quincena",
+    "imagen": "svg/R-308d.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-308e",
+    "categoria": "prohibicion",
+    "nombre": "Estacionamiento prohibido en vado",
+    "descripcion": "Estacionamiento prohibido en vado",
+    "imagen": "svg/R-308e.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-200",
+    "categoria": "restriccion",
+    "nombre": "Prohibición de pasar sin detenerse (peaje)",
+    "descripcion": "Prohibición de pasar sin detenerse (peaje)",
+    "imagen": "svg/R-200.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-201",
+    "categoria": "restriccion",
+    "nombre": "Limitación de masa",
+    "descripcion": "Limitación de masa",
+    "imagen": "svg/R-201.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-202",
+    "categoria": "restriccion",
+    "nombre": "Limitación de masa por eje",
+    "descripcion": "Limitación de masa por eje",
+    "imagen": "svg/R-202.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-203",
+    "categoria": "restriccion",
+    "nombre": "Limitación de longitud",
+    "descripcion": "Limitación de longitud",
+    "imagen": "svg/R-203.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-204",
+    "categoria": "restriccion",
+    "nombre": "Limitación de anchura",
+    "descripcion": "Limitación de anchura",
+    "imagen": "svg/R-204.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-205",
+    "categoria": "restriccion",
+    "nombre": "Limitación de altura",
+    "descripcion": "Limitación de altura",
+    "imagen": "svg/R-205.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-401a",
+    "categoria": "obligacion",
+    "nombre": "Paso obligatorio",
+    "descripcion": "Paso obligatorio",
+    "imagen": "svg/R-401a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-401b",
+    "categoria": "obligacion",
+    "nombre": "Paso obligatorio",
+    "descripcion": "Paso obligatorio",
+    "imagen": "svg/R-401b.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-402",
+    "categoria": "obligacion",
+    "nombre": "Rotonda",
+    "descripcion": "Rotonda",
+    "imagen": "svg/R-402.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-403a",
+    "categoria": "obligacion",
+    "nombre": "Únicas direcciones y sentidos permitidos",
+    "descripcion": "Únicas direcciones y sentidos permitidos",
+    "imagen": "svg/R-403a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-404",
+    "categoria": "obligacion",
+    "nombre": "Calzada obligatoria para automóviles, excepto motocicletas de dos ruedas y vehículos de tres ruedas asimilados a motocicletas",
+    "descripcion": "Calzada obligatoria para automóviles, excepto motocicletas de dos ruedas y vehículos de tres ruedas asimilados a motocicletas",
+    "imagen": "svg/R-404.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-405",
+    "categoria": "obligacion",
+    "nombre": "Calzada obligatoria para motocicletas de dos ruedas y vehículos de tres ruedas asimilados a motocicletas",
+    "descripcion": "Calzada obligatoria para motocicletas de dos ruedas y vehículos de tres ruedas asimilados a motocicletas",
+    "imagen": "svg/R-405.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-406",
+    "categoria": "obligacion",
+    "nombre": "Calzada obligatoria para camiones, tractocamiones, furgones y furgonetas",
+    "descripcion": "Calzada obligatoria para camiones, tractocamiones, furgones y furgonetas",
+    "imagen": "svg/R-406.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-407a",
+    "categoria": "obligacion",
+    "nombre": "Vía obligatoria y reservada para ciclos",
+    "descripcion": "Vía obligatoria y reservada para ciclos",
+    "imagen": "svg/R-407a.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-407b",
+    "categoria": "obligacion",
+    "nombre": "Vía reservada para vehículos de movilidad personal",
+    "descripcion": "Obligación para los conductores de VMP de circular por la vía reservada y prohibición a los demás usuarios.",
+    "imagen": "svg/R-407b.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-408",
+    "categoria": "obligacion",
+    "nombre": "Camino obligatorio para vehículos de tracción animal",
+    "descripcion": "Camino obligatorio para vehículos de tracción animal",
+    "imagen": "svg/R-408.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-410",
+    "categoria": "obligacion",
+    "nombre": "Vía reservada para animales de montura",
+    "descripcion": "Obligación para los jinetes de circular por la vía reservada y prohibición a los demás usuarios.",
+    "imagen": "svg/R-410.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-411",
+    "categoria": "obligacion",
+    "nombre": "Velocidad mínima",
+    "descripcion": "Velocidad mínima",
+    "imagen": "svg/R-411.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-413",
+    "categoria": "obligacion",
+    "nombre": "Alumbrado de corto alcance",
+    "descripcion": "Alumbrado de corto alcance",
+    "imagen": "svg/R-413.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-414",
+    "categoria": "obligacion",
+    "nombre": "Calzada obligatoria para vehículos que transporten mercancías peligrosas",
+    "descripcion": "Calzada obligatoria para vehículos que transporten mercancías peligrosas",
+    "imagen": "svg/R-414.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-415",
+    "categoria": "obligacion",
+    "nombre": "Calzada obligatoria para vehículos que transporten productos contaminantes del agua",
+    "descripcion": "Calzada obligatoria para vehículos que transporten productos contaminantes del agua",
+    "imagen": "svg/R-415.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-416",
+    "categoria": "obligacion",
+    "nombre": "Calzada obligatoria para vehículos que transporten materias explosivas o inflamables",
+    "descripcion": "Calzada obligatoria para vehículos que transporten materias explosivas o inflamables",
+    "imagen": "svg/R-416.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-417",
+    "categoria": "obligacion",
+    "nombre": "Uso obligatorio del cinturón de seguridad",
+    "descripcion": "Uso obligatorio del cinturón de seguridad",
+    "imagen": "svg/R-417.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-419",
+    "categoria": "obligacion",
+    "nombre": "Camino obligatorio a tractores",
+    "descripcion": "Camino obligatorio a tractores",
+    "imagen": "svg/R-419.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-420",
+    "categoria": "obligacion",
+    "nombre": "Vía reservada y obligatoria para vehículos de movilidad personal",
+    "descripcion": "Vía reservada y obligatoria para vehículos de movilidad personal",
+    "imagen": "svg/R-420.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-421",
+    "categoria": "obligacion",
+    "nombre": "Vía reservada y obligatoria para ciclos y para vehículos de movilidad personal.",
+    "descripcion": "Vía reservada y obligatoria para ciclos y para vehículos de movilidad personal.",
+    "imagen": "svg/R-421.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-422",
+    "categoria": "obligacion",
+    "nombre": "Obligatorio desmontar y continuar a pie.",
+    "descripcion": "Obligatorio desmontar y continuar a pie.",
+    "imagen": "svg/R-422.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "R-500",
+    "categoria": "fin_prohibicion",
+    "nombre": "Fin de prohibiciones",
+    "descripcion": "Fin de prohibiciones",
+    "imagen": "svg/R-500.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-501",
+    "categoria": "fin_prohibicion",
+    "nombre": "Fin de la limitación de velocidad",
+    "descripcion": "Fin de la limitación de velocidad",
+    "imagen": "svg/R-501.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-503",
+    "categoria": "fin_prohibicion",
+    "nombre": "Fin de la prohibición de adelantamiento para camiones",
+    "descripcion": "Fin de la prohibición de adelantamiento para camiones",
+    "imagen": "svg/R-503.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-504",
+    "categoria": "fin_prohibicion",
+    "nombre": "Fin de zona de estacionamiento limitado",
+    "descripcion": "Fin de zona de estacionamiento limitado",
+    "imagen": "svg/R-504.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "R-505",
+    "categoria": "fin_prohibicion",
+    "nombre": "Fin de vía reservada y obligatoria para ciclos",
+    "descripcion": "Fin de vía reservada y obligatoria para ciclos",
+    "imagen": "svg/R-505.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-1",
+    "categoria": "indicacion",
+    "nombre": "Autopista",
+    "descripcion": "Indica el principio de una autopista y, por tanto, el lugar a partir del cual se aplican las reglas especiales de circulación en este tipo de vía. El símbolo de esta señal puede anunciar la proximidad de una autopista o indicar el ramal de una intersección que conduce a una autopista.",
+    "imagen": "svg/S-1.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-1a",
+    "categoria": "indicacion",
+    "nombre": "Autovía",
+    "descripcion": "Indica el principio de una autovía y, por tanto, el lugar a partir del cual se aplican las reglas especiales de circulación en este tipo de vía. El símbolo de esta señal puede anunciar la proximidad de una autovía o indicar el ramal de una intersección que conduce a una autovía.",
+    "imagen": "svg/S-1a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-1b",
+    "categoria": "indicacion",
+    "nombre": "Carretera multicarril",
+    "descripcion": "Indica el principio de una carretera multicarril y, por tanto, el lugar a partir del cual se aplican las reglas especiales de circulación en este tipo de vía. Esta señal puede indicar el ramal de un nudo que conduce a una carretera multicarril.",
+    "imagen": "svg/S-1b.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "S-2",
+    "categoria": "indicacion",
+    "nombre": "Fin de autopista",
+    "descripcion": "Indica el final de una autopista.",
+    "imagen": "svg/S-2.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-2a",
+    "categoria": "indicacion",
+    "nombre": "Fin de autovía",
+    "descripcion": "Indica el final de una autovía.",
+    "imagen": "svg/S-2a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-3",
+    "categoria": "indicacion",
+    "nombre": "Vía reservada para automóviles",
+    "descripcion": "Indica el principio de una vía reservada a la circulación de automóviles.",
+    "imagen": "svg/S-3.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-5",
+    "categoria": "indicacion",
+    "nombre": "Túnel",
+    "descripcion": "Indica el principio y en algún momento el nombre de un túnel, de un paso inferior o de un tramo de vía equiparado a túnel. Podrá llevar en su parte inferior la indicación de la longitud del túnel en metros.",
+    "imagen": "svg/S-5.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-7",
+    "categoria": "indicacion",
+    "nombre": "Velocidad máxima aconsejada",
+    "descripcion": "Recomienda una velocidad aproximada de circulación, en kilómetros por hora, que se aconseja no sobrepasar, aunque las condiciones meteorológicas y ambientales de la vía y de la circulación sean favorables. Cuando está colocada bajo una señal de advertencia de peligro, la recomendación se refiere al tramo en que dicho peligro subsista.",
+    "imagen": "svg/S-7.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-11",
+    "categoria": "indicacion",
+    "nombre": "Calzada de un carril de sentido único",
+    "descripcion": "Indica que en la calzada de un carril que se prolonga en la dirección de la flecha los vehículos deben circular en el sentido indicado por esta, y que está prohibida la circulación en sentido contrario.",
+    "imagen": "svg/S-11.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-13",
+    "categoria": "indicacion",
+    "nombre": "Situación de un paso de peatones",
+    "descripcion": "Indica la situación de un paso para peatones.",
+    "imagen": "svg/S-13.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-15a",
+    "categoria": "indicacion",
+    "nombre": "Calzada sin salida",
+    "descripcion": "Indican que, de la calzada que figura en la señal con un recuadro rojo, los vehículos solo pueden salir por el lugar de entrada.",
+    "imagen": "svg/S-15a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-17",
+    "categoria": "indicacion",
+    "nombre": "Estacionamiento",
+    "descripcion": "Indica un emplazamiento donde está autorizado el estacionamiento de vehículos. Una inscripción o un símbolo, que representa ciertas clases de vehículos, indica que el estacionamiento está reservado a esas clases. Una inscripción con indicaciones de tiempo limita la duración del estacionamiento señalado.",
+    "imagen": "svg/S-17.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-20",
+    "categoria": "indicacion",
+    "nombre": "Parada de tranvías",
+    "descripcion": "Indica el lugar reservado para parada de tranvías.",
+    "imagen": "svg/S-20.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-21",
+    "categoria": "indicacion",
+    "nombre": "Puerto de montaña",
+    "descripcion": "Indica la situación de transitabilidad del puerto o tramo definido en la parte superior de la señal. Consta de 4 subcarteles. El primer subcartel indicará el nombre del puerto de montaña o tramo conflictivo al que hace referencia. El segundo subcartel informa de la situación general del tramo, independientemente del tipo de vehículo. Puede llevar las inscripciones “Abierto”, “Con restricción” o “Cerrado”. El tercer subcartel informa de las condiciones de circulación para vehículos pesados y puede llevar las inscripciones “Abierto” o “Cerrado”. El cuarto subcartel informa de las condiciones de circulación para vehículos ligeros y puede llevar las inscripciones “Abierto”, “Cerrado” o “Cadenas”. Los subcarteles tercero y cuarto solo se utilizarán cuando en el segundo subcartel se señalice “Con restricción”.",
+    "imagen": "svg/S-21.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-22",
+    "categoria": "indicacion",
+    "nombre": "Cambio de sentido al mismo nivel",
+    "descripcion": "Indica la proximidad de una salida a través de la cual se puede efectuar un cambio de sentido a un mismo nivel.",
+    "imagen": "svg/S-22.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-23",
+    "categoria": "indicacion",
+    "nombre": "Hospital",
+    "descripcion": "Indica, además, a los conductores de vehículos la conveniencia de tomar las precauciones que requiere la proximidad de establecimientos médicos, especialmente la de evitar la producción de ruido.",
+    "imagen": "svg/S-23.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-24",
+    "categoria": "indicacion",
+    "nombre": "Fin de obligación de alumbrado de corto alcance",
+    "descripcion": "Indica el final de un tramo en que es obligatorio el alumbrado de cruce o corto alcance y recuerda la posibilidad de prescindir de este, siempre que no venga impuesto por circunstancias de visibilidad, horario o iluminación de la vía.",
+    "imagen": "svg/S-24.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-25",
+    "categoria": "indicacion",
+    "nombre": "Cambio de sentido a distinto nivel",
+    "descripcion": "Indica la proximidad de una salida a través de la cual se puede efectuar un cambio de sentido a distinto nivel.",
+    "imagen": "svg/S-25.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-28",
+    "categoria": "indicacion",
+    "nombre": "Zona de estancia y juego",
+    "descripcion": "Indica las zonas de circulación que están destinadas en primer lugar a los peatones y en las que se aplican las normas especiales de circulación siguientes: la velocidad máxima de los vehículos está fijada en 10 kilómetros por hora y los conductores deben conceder prioridad a los peatones; los vehículos pueden estacionarse únicamente en los lugares designados por señales o por marcas; los ciclos y, en su caso, los VMP, pueden circular en ambos sentidos, salvo que la autoridad competente establezca lo contrario; los peatones pueden utilizar toda la zona de circulación y por tanto no se señalizan los pasos peatonales; los juegos y los deportes están autorizados en ella. Irá siempre acompañada de R-301 que limitará la velocidad a 10 km/h.",
+    "imagen": "svg/S-28.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "S-32",
+    "categoria": "indicacion",
+    "nombre": "Telepeaje",
+    "descripcion": "Indica que el vehículo que circule por el carril o carriles así señalizados puede efectuar el pago del peaje mediante el sistema de peaje dinámico o telepeaje, siempre que esté provisto del medio técnico que posibilite su uso.",
+    "imagen": "svg/S-32.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-33",
+    "categoria": "indicacion",
+    "nombre": "Senda ciclopeatonal",
+    "descripcion": "Indica la existencia de una vía para peatones, ciclos y, en su caso, VMP, segregada del tráfico motorizado, y que discurre habitualmente por espacios abiertos, parques, jardines o bosques, si bien fuera de poblado puede discurrir también paralela a la carretera. En presencia de personas caminando, los ciclos y, en su caso, los VMP deberán reducir su velocidad para garantizar la seguridad y la convivencia. Asimismo, las personas viandantes facilitarán el paso de los ciclos y, en su caso, los VMP.",
+    "imagen": "svg/S-33.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "S-34",
+    "categoria": "indicacion",
+    "nombre": "Apartadero",
+    "descripcion": "Indica la situación de un lugar donde se puede apartar el vehículo en caso de emergencia, a fin de dejar libre el paso.",
+    "imagen": "svg/S-34.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-440",
+    "categoria": "indicacion",
+    "nombre": "Carretera autonómica de segundo nivel",
+    "descripcion": "Identifica una carretera del segundo nivel, que no sea autopista o autovía, de la red autonómica de la comunidad autónoma a la que corresponden las siglas de identificación.",
+    "imagen": "svg/S-440.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-450",
+    "categoria": "indicacion",
+    "nombre": "Carretera autonómica de tercer nivel",
+    "descripcion": "Identifica una carretera del tercer nivel, que no sea autopista o autovía, de la red autonómica de la comunidad autónoma a la que corresponden las siglas de identificación.",
+    "imagen": "svg/S-450.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-800",
+    "categoria": "paneles",
+    "nombre": "Distancia al comienzo del peligro o prescripción",
+    "descripcion": "Indica la distancia desde el lugar donde está la señal a aquel en que comienza el peligro o comienza a regir la prescripción de aquella. En el caso de que esté colocada bajo la señal de advertencia de peligro estrechamiento de calzada, puede indicar la anchura libre del citado estrechamiento.",
+    "imagen": "svg/S-800.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-810",
+    "categoria": "paneles",
+    "nombre": "Longitud del tramo peligroso o sujeto a prescripción",
+    "descripcion": "Indica la longitud en que existe el peligro o en que se aplica la prescripción.",
+    "imagen": "svg/S-810.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-820",
+    "categoria": "paneles",
+    "nombre": "Extensión de la prohibición, a un lado",
+    "descripcion": "S-821 Colocada bajo una señal de prohibición, indica la distancia en que se aplica esta prohibición en el sentido de la flecha.",
+    "imagen": "svg/S-820.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-830",
+    "categoria": "paneles",
+    "nombre": "Extensión de la prohibición, a ambos lados",
+    "descripcion": "Colocada bajo una señal de prohibición, indica las distancias en que se aplica esta prohibición en cada sentido indicado por las flechas.",
+    "imagen": "svg/S-830.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-850",
+    "categoria": "paneles",
+    "nombre": "Itinerario con prioridad",
+    "descripcion": "S-851 S-852 S-853 Panel adicional de la señal calzada con prioridad (R-3), que indica el itinerario con prioridad.",
+    "imagen": "svg/S-850.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-860",
+    "categoria": "paneles",
+    "nombre": "Genérico",
+    "descripcion": "Panel para cualquier otra aclaración o delimitación de la señal o semáforo bajo el que esté colocado.",
+    "imagen": "svg/S-860.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-880",
+    "categoria": "paneles",
+    "nombre": "Aplicación de señalización a determinados vehículos",
+    "descripcion": "Indica, bajo la señal, vertical correspondiente, que la señal se refiere exclusivamente a los vehículos que figuran en el panel, y que pueden ser camiones, vehículos con remolque, autobuses, ciclos o VMP.",
+    "imagen": "svg/S-880.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-890",
+    "categoria": "paneles",
+    "nombre": "Panel complementario de una señal vertical",
+    "descripcion": "Indica, bajo otra señal vertical, que esta se refiere a las circunstancias que se señalan en el panel como nieve, lluvia o niebla.",
+    "imagen": "svg/S-890.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "S-991c",
+    "categoria": "paneles",
+    "nombre": "Control de semáforo en rojo",
+    "descripcion": "Indica la existencia de un dispositivo de control de paso con semáforo en rojo. Se podrán añadir subcarteles superiores o inferiores con información adicional.",
+    "imagen": "svg/S-991c.svg",
+    "es_nueva_2025": true
+  },
+  {
+    "codigo": "TP-13a",
+    "categoria": "obras",
+    "nombre": "Curva peligrosa hacia la derecha",
+    "descripcion": "Curva peligrosa hacia la derecha",
+    "imagen": "svg/TP-13a.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "TP-17",
+    "categoria": "obras",
+    "nombre": "Estrechamiento de calzada",
+    "descripcion": "Estrechamiento de calzada",
+    "imagen": "svg/TP-17.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "TP-18",
+    "categoria": "obras",
+    "nombre": "Obras",
+    "descripcion": "Obras",
+    "imagen": "svg/TP-18.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "TP-19",
+    "categoria": "obras",
+    "nombre": "Pavimento deslizante",
+    "descripcion": "Pavimento deslizante",
+    "imagen": "svg/TP-19.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "TP-25",
+    "categoria": "obras",
+    "nombre": "Circulación en los dos sentidos",
+    "descripcion": "Circulación en los dos sentidos",
+    "imagen": "svg/TP-25.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "TR-301",
+    "categoria": "obras",
+    "nombre": "Prohibición velocidad máxima a 100 km/h",
+    "descripcion": "Prohibición velocidad máxima a 100 km/h",
+    "imagen": "svg/TR-301.svg",
+    "es_nueva_2025": false
+  },
+  {
+    "codigo": "TR-500",
+    "categoria": "obras",
+    "nombre": "Fin de prohibiciones.",
+    "descripcion": "Fin de prohibiciones.",
+    "imagen": "svg/TR-500.svg",
+    "es_nueva_2025": false
+  }
+]

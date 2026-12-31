@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ApruebApp">
+  <rect width="512" height="512" rx="112" fill="#0F6E6E"/>
+  <rect x="44" y="44" width="424" height="424" rx="84" fill="#0B5656" opacity="0.55"/>
+  <!-- Stylized converging road lanes forming an 'A' silhouette -->
+  <path d="M128 404 L214 146 C220 128 236 116 256 116 C276 116 292 128 298 146 L384 404" fill="none" stroke="#F7F6F2" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="256" y1="184" x2="256" y2="218" stroke="#F7F6F2" stroke-width="18" stroke-linecap="round" opacity="0.9"/>
+  <line x1="256" y1="258" x2="256" y2="294" stroke="#F7F6F2" stroke-width="18" stroke-linecap="round" opacity="0.9"/>
+  <!-- Clean check badge in lower road opening -->
+  <circle cx="256" cy="364" r="56" fill="#F7F6F2"/>
+  <path d="M230 364 L249 383 L284 345" fill="none" stroke="#0F6E6E" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

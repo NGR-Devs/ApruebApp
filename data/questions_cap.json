@@ -1,0 +1,3202 @@
+[
+  {
+    "id": "CAP-CR-001",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 284/2021 (CAP)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la zona óptima de revoluciones del cuentarrevoluciones para obtener el menor consumo específico en un motor diésel moderno?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La zona verde, próxima al par máximo."
+      },
+      {
+        "key": "B",
+        "text": "La zona roja de máximas revoluciones."
+      },
+      {
+        "key": "C",
+        "text": "Al ralentí prolongado con marchas cortas."
+      },
+      {
+        "key": "D",
+        "text": "Por encima del corte de inyección."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La zona verde marca el régimen de par máximo y menor consumo específico del motor, optimizando eficiencia y durabilidad.",
+    "mnemonic_trick": "Zona verde = par máximo y bolsillo contento.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-002",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 284/2021 (CAP)",
+    "sign_id": null,
+    "question_text": "¿Qué ocurre con el consumo de carburante al descender una pendiente con una marcha engranada y sin pisar el acelerador?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Se consume el doble que en punto muerto."
+      },
+      {
+        "key": "B",
+        "text": "Es prácticamente nulo gracias al corte de inyección electrónico."
+      },
+      {
+        "key": "C",
+        "text": "No existe diferencia respecto a pisar el embrague."
+      },
+      {
+        "key": "D",
+        "text": "Aumenta la temperatura de las pastillas de freno."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Con marcha engranada y sin acelerar, el motor gira arrastrado por la inercia del vehículo y la centralita corta el suministro de combustible.",
+    "mnemonic_trick": "Marcha puesta + pie fuera = consumo cero.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-003",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Física del automóvil",
+    "sign_id": null,
+    "question_text": "¿Qué se entiende por «par motor»?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La capacidad del depósito de carburante."
+      },
+      {
+        "key": "B",
+        "text": "El número de cilindros en línea."
+      },
+      {
+        "key": "C",
+        "text": "La fuerza de giro que transmite el motor en el cigüeñal."
+      },
+      {
+        "key": "D",
+        "text": "La velocidad máxima teórica."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "El par motor (medido en Nm) representa la capacidad de giro o fuerza de empuje que genera el motor; es clave para subir pendientes y mover carga pesada.",
+    "mnemonic_trick": "Par = fuerza de empuje (Nm); potencia = rapidez con que se entrega.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-004",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción eficiente",
+    "sign_id": null,
+    "question_text": "¿Qué efecto tiene circular con deflectores aerodinámicos mal ajustados o lonas sueltas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reduce la resistencia del aire."
+      },
+      {
+        "key": "B",
+        "text": "No tiene ningún efecto por encima de 80 km/h."
+      },
+      {
+        "key": "C",
+        "text": "Mejora el enfriamiento de los frenos."
+      },
+      {
+        "key": "D",
+        "text": "Aumenta la resistencia aerodinámica y dispara el consumo de combustible."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "La resistencia aerodinámica crece con el cuadrado de la velocidad; una lona abierta o deflector mal reglado penaliza notablemente el consumo en autovía.",
+    "mnemonic_trick": "Cierre limpio y deflector alineado = menos muro de aire.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-005",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Conducción racional / Frenos",
+    "sign_id": null,
+    "question_text": "¿En qué consiste el fenómeno «fading» en el sistema de frenado?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pérdida progresiva de eficacia por sobrecalentamiento de pastillas/zapatas y discos/tambores."
+      },
+      {
+        "key": "B",
+        "text": "Exceso de aire en el circuito del embrague."
+      },
+      {
+        "key": "C",
+        "text": "Bloqueo automático de los cinturones de seguridad."
+      },
+      {
+        "key": "D",
+        "text": "Congelación del líquido limpiaparabrisas."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "El abuso continuado del freno de servicio en bajadas largas sobrecalienta los elementos de fricción, reduciendo drásticamente la capacidad de frenada.",
+    "mnemonic_trick": "Fading = fatiga por calor en frenos; se previene con ralentizador.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-006",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Sistemas de seguridad",
+    "sign_id": null,
+    "question_text": "¿Qué sistema mantiene un control electrónico sobre la estabilidad lateral evitando derrapes o vuelcos al comparar giro deseado y real?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ABS."
+      },
+      {
+        "key": "B",
+        "text": "ESP / ESC."
+      },
+      {
+        "key": "C",
+        "text": "ASR."
+      },
+      {
+        "key": "D",
+        "text": "AdBlue."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El ESP/ESC frena selectivamente ruedas y regula el par motor para corregir subviraje o sobreviraje. El ASR evita patinamiento al acelerar y el ABS evita bloqueo al frenar.",
+    "mnemonic_trick": "ABS = frenar · ASR = acelerar · ESP = estabilidad en curva.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-007",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Física / Adherencia",
+    "sign_id": null,
+    "question_text": "¿Qué fuerza tiende a expulsar al vehículo hacia el exterior cuando toma una curva?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fuerza centrípeta."
+      },
+      {
+        "key": "B",
+        "text": "Resistencia a la rodadura."
+      },
+      {
+        "key": "C",
+        "text": "Fuerza centrífuga."
+      },
+      {
+        "key": "D",
+        "text": "Fuerza de compresión."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "La fuerza centrífuga crece con el cuadrado de la velocidad y con la masa del vehículo, e inversamente al radio de la curva.",
+    "mnemonic_trick": "Centrífuga = fuga hacia fuera de la curva.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-008",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción eficiente",
+    "sign_id": null,
+    "question_text": "¿Cómo se calcula aproximadamente el ahorro energético al practicar conducción preventiva y anticipación?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Se aumenta el consumo un 25%."
+      },
+      {
+        "key": "B",
+        "text": "Solo sirve en vehículos eléctricos."
+      },
+      {
+        "key": "C",
+        "text": "Obliga a circular siempre a 50 km/h en autopista."
+      },
+      {
+        "key": "D",
+        "text": "Se evitan aceleraciones y frenazos inútiles reduciendo consumo, emisiones y desgaste mecánico."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Observar lejos, levantar el pie con antelación y aprovechar la inercia permite ahorros medios relevantes de carburante y menor fatiga de frenos y embrague.",
+    "mnemonic_trick": "Mirar lejos = frenar menos = gastar menos.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-009",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mecánica diésel",
+    "sign_id": null,
+    "question_text": "¿En qué consiste la resistencia a la rodadura en un camión?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La oposición al avance debida a la deformación del neumático y del firme."
+      },
+      {
+        "key": "B",
+        "text": "La fricción aerodinámica del techo."
+      },
+      {
+        "key": "C",
+        "text": "El rozamiento interno del filtro de aire."
+      },
+      {
+        "key": "D",
+        "text": "La presión ejercida por el ralentizador."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La resistencia a la rodadura aumenta con el peso y con una presión baja en los neumáticos; mantener la presión óptima reduce el consumo.",
+    "mnemonic_trick": "Rodadura = deformación de rueda en el asfalto.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-010",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mecánica / Transmisión",
+    "sign_id": null,
+    "question_text": "¿Para qué sirve el bloqueo del diferencial en un camión con ejes motrices?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Para girar más rápido en autovía seca."
+      },
+      {
+        "key": "B",
+        "text": "Para igualar el giro de las ruedas motrices al salir de barro, nieve o terreno deslizante."
+      },
+      {
+        "key": "C",
+        "text": "Para ahorrar combustible en recta."
+      },
+      {
+        "key": "D",
+        "text": "Para activar el freno motor."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El bloqueo se usa temporalmente a baja velocidad y en recta en superficies con baja adherencia; debe desconectarse al recuperar firme normal.",
+    "mnemonic_trick": "Bloqueo diferencial = solo en barro/nieve y quitarlo al salir.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-011",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Normativa Euro / Medio Ambiente",
+    "sign_id": null,
+    "question_text": "¿Qué gas contaminante reduce específicamente el sistema EGR (recirculación de gases de escape)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El oxígeno."
+      },
+      {
+        "key": "B",
+        "text": "El nitrógeno puro."
+      },
+      {
+        "key": "C",
+        "text": "Los óxidos de nitrógeno (NOx)."
+      },
+      {
+        "key": "D",
+        "text": "El vapor de agua."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "La EGR reduce la temperatura de combustión devolviendo una fracción controlada de gases al cilindro, limitando la formación de NOx.",
+    "mnemonic_trick": "EGR y SCR (AdBlue) atacan ambos al NOx.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-012",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción eficiente",
+    "sign_id": null,
+    "question_text": "En un vehículo industrial, ¿por qué conviene usar el control de crucero (tempomat) con criterio en llano pero no siempre en pendientes fuertes?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Porque desactiva el tacógrafo."
+      },
+      {
+        "key": "B",
+        "text": "Porque apaga el ABS."
+      },
+      {
+        "key": "C",
+        "text": "Porque está prohibido en autopista."
+      },
+      {
+        "key": "D",
+        "text": "Porque en subidas pronunciadas el crucero puede acelerar a fondo innecesariamente para mantener la velocidad fija, elevando el consumo."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "El crucero predictivo (con GPS) gestiona mejor la orografía, pero el crucero básico suele forzar aceleraciones ineficientes al inicio de subidas.",
+    "mnemonic_trick": "Crucero básico brilla en llano; en puertos usa anticipación.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-013",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mecánica / Neumáticos",
+    "sign_id": null,
+    "question_text": "¿Qué significa el código de velocidad e índice de carga «295/80 R 22.5 152/148 M» en un neumático de camión?",
+    "options": [
+      {
+        "key": "A",
+        "text": "295 mm ancho, perfil 80%, radial, llanta 22,5 pulgadas, carga simple/gemela 152/148, velocidad máx. M (130 km/h)."
+      },
+      {
+        "key": "B",
+        "text": "Solo indica la fecha de fabricación."
+      },
+      {
+        "key": "C",
+        "text": "Indica la presión en PSI."
+      },
+      {
+        "key": "D",
+        "text": "Corresponde exclusivamente a remolques agrícolas."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "En vehículos industriales aparecen dos índices de carga: el primero para montaje simple y el segundo (menor) para rueda gemela.",
+    "mnemonic_trick": "Doble número en camión = carga rueda simple / rueda gemela.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-014",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción racional / Motor",
+    "sign_id": null,
+    "question_text": "¿Cómo influye en la potencia y consumo circular con el filtro de aire muy sucio?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aumenta la potencia máxima."
+      },
+      {
+        "key": "B",
+        "text": "Reduce la entrada de aire, aumenta el consumo y la emisión de humo negro."
+      },
+      {
+        "key": "C",
+        "text": "Elimina la formación de CO₂."
+      },
+      {
+        "key": "D",
+        "text": "No tiene ningún efecto."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "La combustión incompleta por falta de oxígeno desperdicia carburante y genera carbonilla y humos oscuros.",
+    "mnemonic_trick": "Filtro de aire atascado = motor ahogado y humo negro.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-015",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Sistemas de frenado",
+    "sign_id": null,
+    "question_text": "¿Qué diferencia existe entre un retardador eléctrico (Telma) y un retardador hidráulico (Intarder)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El eléctrico solo funciona a menos de 5 km/h."
+      },
+      {
+        "key": "B",
+        "text": "Ambos son frenos de tambor convencionales."
+      },
+      {
+        "key": "C",
+        "text": "El eléctrico usa corrientes de Foucault y calienta el estator; el hidráulico usa aceite y disipa el calor mediante el refrigerante del motor."
+      },
+      {
+        "key": "D",
+        "text": "El hidráulico sustituye al freno de mano."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Conviene recordar que ambos pierden eficacia a muy bajas velocidades y actúan habitualmente sobre el eje motriz.",
+    "mnemonic_trick": "Eléctrico = corrientes magnéticas; hidráulico = aceite + refrigerante.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-016",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción eficiente",
+    "sign_id": null,
+    "question_text": "Tras arrancar un motor diésel moderno, ¿cuál es la práctica más recomendable?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dejarlo al ralentí 20 minutos."
+      },
+      {
+        "key": "B",
+        "text": "Apagarlo y arrancarlo tres veces."
+      },
+      {
+        "key": "C",
+        "text": "Acelerar en vacío al máximo."
+      },
+      {
+        "key": "D",
+        "text": "Esperar solo unos instantes a que lubrique/cargue aire y comenzar suavemente sin exigir altas revoluciones hasta coger temperatura."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "El motor alcanza su temperatura óptima mucho antes y con menor desgaste rodando suave que estando parado al ralentí.",
+    "mnemonic_trick": "Arranca, carga aire y rueda suave para calentar.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-017",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad activa / Frenos",
+    "sign_id": null,
+    "question_text": "¿Qué sistema evita que las ruedas motrices patinen al acelerar sobre firme deslizante?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ASR / TCS (control de tracción)."
+      },
+      {
+        "key": "B",
+        "text": "EBD."
+      },
+      {
+        "key": "C",
+        "text": "TPMS."
+      },
+      {
+        "key": "D",
+        "text": "EDR."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "El ASR (Anti-Slip Regulation) reduce el par motor o aplica frenado ligero en la rueda que patina para transferir par a la que tiene tracción.",
+    "mnemonic_trick": "ASR = Anti-patinazo al acelerar.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-018",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Estabilidad / Suspensión",
+    "sign_id": null,
+    "question_text": "¿Qué ventaja principal ofrece la suspensión neumática en camiones frente a las ballestas tradicionales?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Elimina la necesidad de frenos."
+      },
+      {
+        "key": "B",
+        "text": "Mantiene constante la altura de la plataforma con independencia de la carga y protege mejor mercancía frágil y asfalto."
+      },
+      {
+        "key": "C",
+        "text": "Permite circular a 120 km/h."
+      },
+      {
+        "key": "D",
+        "text": "Aumenta la altura total a 5 metros."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Además permite regular altura en muelles de carga y facilita el desenganche de cajas móviles.",
+    "mnemonic_trick": "Suspensión neumática = altura constante y carga mimada.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-019",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción eficiente",
+    "sign_id": null,
+    "question_text": "Al utilizar el aire acondicionado o climatizador a temperatura excesivamente baja, ¿qué ocurre con el consumo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Se reduce un 10%."
+      },
+      {
+        "key": "B",
+        "text": "No tiene ningún efecto energético."
+      },
+      {
+        "key": "C",
+        "text": "Aumenta ligeramente por la carga adicional del compresor sobre el motor."
+      },
+      {
+        "key": "D",
+        "text": "Aumenta la potencia útil en ruedas."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Usar el climatizador de forma equilibrada (unos 21–23 °C) mantiene al conductor alerta y limita el consumo adicional.",
+    "mnemonic_trick": "Cabina a 21–23 °C: alerta alta y consumo controlado.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-020",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mecánica / Turbo",
+    "sign_id": null,
+    "question_text": "¿Qué cuidado debe tenerse con un motor turboalimentado tras un largo esfuerzo en carretera?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Apagarlo de golpe mientras sigue girando a altísimas revoluciones."
+      },
+      {
+        "key": "B",
+        "text": "Desconectar la batería con el motor en marcha."
+      },
+      {
+        "key": "C",
+        "text": "Acelerar dos veces al máximo y cortar el contacto."
+      },
+      {
+        "key": "D",
+        "text": "Mantenerlo unos instantes al ralentí antes de parar para permitir su refrigeración y lubricación."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Cortar el motor de golpe deja el eje del turbo girando en caliente sin presión de aceite, deteriorando sus cojinetes.",
+    "mnemonic_trick": "Turbo caliente: déjalo respirar un minuto antes de apagar.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-021",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Física / Desplazamiento de masas",
+    "sign_id": null,
+    "question_text": "Durante una frenada brusca, ¿hacia qué eje se transfiere parte del peso del vehículo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hacia el eje delantero."
+      },
+      {
+        "key": "B",
+        "text": "Hacia el eje trasero."
+      },
+      {
+        "key": "C",
+        "text": "Hacia el lateral izquierdo."
+      },
+      {
+        "key": "D",
+        "text": "No existe transferencia de masas."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La inercia desplaza carga al eje anterior (cabeceo), incrementando su adherencia y descargando el eje trasero.",
+    "mnemonic_trick": "Al frenar el peso cae delante; al acelerar se va atrás.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-022",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Medio Ambiente / Euro VI",
+    "sign_id": null,
+    "question_text": "¿Qué tipo de contaminante retiene principalmente el filtro de partículas diésel (DPF/FAP)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hidrocarburos en forma de agua."
+      },
+      {
+        "key": "B",
+        "text": "Partículas sólidas (hollín) de los gases de escape."
+      },
+      {
+        "key": "C",
+        "text": "Vapor del refrigerante."
+      },
+      {
+        "key": "D",
+        "text": "Gases de la suspensión."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El DPF atrapa partículas finas y realiza regeneraciones periódicas a alta temperatura para quemar el hollín acumulado.",
+    "mnemonic_trick": "DPF = trampa de hollín / partículas sólidas.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-023",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción eficiente / Pendientes",
+    "sign_id": null,
+    "question_text": "Al bajar una pendiente pronunciada, ¿qué relación de cambio suele recomendarse?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Punto muerto."
+      },
+      {
+        "key": "B",
+        "text": "La marcha más larga posible siempre."
+      },
+      {
+        "key": "C",
+        "text": "Una marcha más corta que la que se usaría en llano (similar a la necesaria para subirla)."
+      },
+      {
+        "key": "D",
+        "text": "Marcha atrás."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Una marcha suficientemente corta permite aprovechar al máximo la retención del motor sin sobrecargar el freno de servicio.",
+    "mnemonic_trick": "Baja en la marcha que te haría falta para subir.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-024",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mecánica / Refrigeración",
+    "sign_id": null,
+    "question_text": "¿Qué debe verificarse si la aguja de temperatura del refrigerante se acerca a la zona roja?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Abrir en caliente inmediatamente el tapón del vaso de expansión."
+      },
+      {
+        "key": "B",
+        "text": "Añadir gasolina al radiador."
+      },
+      {
+        "key": "C",
+        "text": "Acelerar más para mover el ventilador."
+      },
+      {
+        "key": "D",
+        "text": "Detenerse en lugar seguro, esperar a que enfríe y revisar nivel/posibles fugas o correa."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Nunca debe abrirse el circuito presurizado en caliente por grave riesgo de quemaduras.",
+    "mnemonic_trick": "Motor hirviendo: para, enfría y jamás abras el tapón caliente.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-CR-025",
+    "license_type": "CAP",
+    "topic": "cap_conduccion_racional",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Conducción racional / Potencia",
+    "sign_id": null,
+    "question_text": "¿En qué unidad del Sistema Internacional se mide la potencia de un motor (junto con el CV comercial)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "En kilovatios (kW)."
+      },
+      {
+        "key": "B",
+        "text": "En bares."
+      },
+      {
+        "key": "C",
+        "text": "En newton-metro (Nm)."
+      },
+      {
+        "key": "D",
+        "text": "En decibelios (dB)."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La potencia legal en fichas técnicas se expresa en kW (1 CV ≈ 0,736 kW). El par motor se mide en Nm.",
+    "mnemonic_trick": "Potencia = kW (1 CV ≈ 0,736 kW) · Par = Nm.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-001",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "RD 284/2021 (Renovación CAP)",
+    "sign_id": null,
+    "question_text": "¿En qué consiste la formación continua (renovación) del CAP para conductores profesionales?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Un examen de 100 preguntas cada 2 años."
+      },
+      {
+        "key": "B",
+        "text": "Un curso obligatorio de 35 horas cada 5 años, sin examen final."
+      },
+      {
+        "key": "C",
+        "text": "Un curso de 140 horas cada 10 años."
+      },
+      {
+        "key": "D",
+        "text": "No existe renovación una vez obtenido."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Para renovar la tarjeta CAP (código 95) deben completarse 35 horas de formación continua cada 5 años en un centro autorizado, sin examen.",
+    "mnemonic_trick": "CAP renovación: 35 horas / 5 años / sin examen.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-002",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 284/2021 (CAP Inicial)",
+    "sign_id": null,
+    "question_text": "¿Qué duración tiene el curso CAP inicial en modalidad acelerada y cuál en modalidad ordinaria?",
+    "options": [
+      {
+        "key": "A",
+        "text": "140 horas acelerada y 280 horas ordinaria."
+      },
+      {
+        "key": "B",
+        "text": "70 horas acelerada y 140 horas ordinaria."
+      },
+      {
+        "key": "C",
+        "text": "35 horas acelerada y 100 horas ordinaria."
+      },
+      {
+        "key": "D",
+        "text": "200 horas ambas."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La modalidad ordinaria dura 280 h (20 h prácticas) y rebaja la edad mínima del C/C+E profesional a 18 años; la acelerada dura 140 h (10 h prácticas) desde 21 años.",
+    "mnemonic_trick": "CAP inicial: 140 h (acelerada) / 280 h (ordinaria).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-003",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "RD 284/2021 (Examen CAP)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la penalización por cada respuesta incorrecta en el examen oficial del CAP inicial?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No penaliza."
+      },
+      {
+        "key": "B",
+        "text": "Resta 0,25 puntos."
+      },
+      {
+        "key": "C",
+        "text": "Resta 1 punto completo."
+      },
+      {
+        "key": "D",
+        "text": "Resta 0,50 puntos (las no contestadas no restan)."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "En el examen de 100 preguntas (75 comunes + 25 específicas), cada acierto suma +1, cada fallo resta -0,5 y las en blanco ni suman ni restan; se aprueba con al menos 50 puntos.",
+    "mnemonic_trick": "CAP: +1 acierto · −0,5 fallo · 0 en blanco · ≥50 aprueba.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-004",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 6 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "¿Qué se entiende por «semana» a efectos de los tiempos de conducción y descanso del Reglamento (CE) 561/2006?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El periodo comprendido entre las 00:00 h del lunes y las 24:00 h del domingo."
+      },
+      {
+        "key": "B",
+        "text": "Cualquier periodo móvil de 7 días."
+      },
+      {
+        "key": "C",
+        "text": "De martes a lunes."
+      },
+      {
+        "key": "D",
+        "text": "Solo días laborables."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La semana fija va de lunes 00:00 a domingo 24:00 h (hora UTC o local según cómputo del aparato).",
+    "mnemonic_trick": "Semana fija: lunes 00:00 → domingo 24:00.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-005",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 7 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "Tras conducir 4 h 30 min continuadas, ¿qué pausa mínima debe realizarse?",
+    "options": [
+      {
+        "key": "A",
+        "text": "15 minutos."
+      },
+      {
+        "key": "B",
+        "text": "45 minutos ininterrumpidos (o 15 + 30 min en ese orden)."
+      },
+      {
+        "key": "C",
+        "text": "30 minutos."
+      },
+      {
+        "key": "D",
+        "text": "60 minutos."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Ningún conductor puede conducir más de 4 h 30 min sin pausa de 45 min (o fracción de 15 seguida de 30 min).",
+    "mnemonic_trick": "4h30 conducción → 45 min (o 15 + 30).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-006",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 8 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "¿Cuál es la duración mínima de un periodo de descanso semanal normal?",
+    "options": [
+      {
+        "key": "A",
+        "text": "24 horas."
+      },
+      {
+        "key": "B",
+        "text": "36 horas."
+      },
+      {
+        "key": "C",
+        "text": "45 horas."
+      },
+      {
+        "key": "D",
+        "text": "60 horas."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Descanso semanal normal = mínimo 45 h; descanso semanal reducido = mínimo 24 h (con obligación de compensar).",
+    "mnemonic_trick": "Semanal: normal 45 h · reducido 24 h.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-007",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reg. (UE) 165/2014 (Conducción en equipo)",
+    "sign_id": null,
+    "question_text": "En conducción en equipo (dos conductores a bordo), ¿en qué periodo de tiempo debe tomar cada uno su descanso diario de al menos 9 horas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "En un periodo de 24 horas."
+      },
+      {
+        "key": "B",
+        "text": "No necesitan descanso diario."
+      },
+      {
+        "key": "C",
+        "text": "En un periodo de 48 horas."
+      },
+      {
+        "key": "D",
+        "text": "En un periodo de 30 horas."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "En conducción en equipo cada conductor debe disfrutar de un descanso diario mínimo de 9 h dentro de cada periodo de 30 horas.",
+    "mnemonic_trick": "Equipo (2 chóferes): 9 h de descanso dentro de 30 h.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-008",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reg. (UE) 165/2014 (Tacógrafo)",
+    "sign_id": null,
+    "question_text": "¿Qué plazo de validez administrativa tiene la tarjeta de conductor del tacógrafo digital?",
+    "options": [
+      {
+        "key": "A",
+        "text": "5 años."
+      },
+      {
+        "key": "B",
+        "text": "3 años."
+      },
+      {
+        "key": "C",
+        "text": "2 años."
+      },
+      {
+        "key": "D",
+        "text": "10 años."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La tarjeta personal de conductor caduca cada 5 años y debe solicitarse renovación con antelación antes de su vencimiento.",
+    "mnemonic_trick": "Tarjeta tacógrafo = 5 años (como el CAP y el permiso C).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-009",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reg. (CE) 561/2006 (Excepciones)",
+    "sign_id": null,
+    "question_text": "¿En qué caso general queda exento del uso de tacógrafo un vehículo de transporte de mercancías?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cualquier vehículo de 16 toneladas en autopista."
+      },
+      {
+        "key": "B",
+        "text": "Vehículos de MMA ≤3,5 t (salvo transporte internacional >2,5 t sujeto al Paquete de Movilidad a partir de jul-2026)."
+      },
+      {
+        "key": "C",
+        "text": "Todos los camiones en lunes."
+      },
+      {
+        "key": "D",
+        "text": "Cualquier camión que lleve fruta."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Con el Paquete de Movilidad europeo (vigente desde julio de 2026), los vehículos comerciales ligeros >2,5 t hasta 3,5 t en transporte internacional o cabotaje quedan sujetos al tacógrafo inteligente de 2.ª generación.",
+    "mnemonic_trick": "Desde jul-2026: furgonetas >2,5 t en internacional también llevan tacógrafo.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-010",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reg. (UE) 165/2014 (Revisión tacógrafo)",
+    "sign_id": null,
+    "question_text": "¿Cada cuánto tiempo debe revisarse y calibrarse el aparato de tacógrafo en un taller autorizado?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cada 6 meses."
+      },
+      {
+        "key": "B",
+        "text": "Cada año."
+      },
+      {
+        "key": "C",
+        "text": "Cada 2 años (y siempre tras reparación, cambio de neumáticos de diferente tamaño o placa)."
+      },
+      {
+        "key": "D",
+        "text": "Cada 5 años."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "La inspección periódica obligatoria del tacógrafo se realiza como máximo cada 2 años.",
+    "mnemonic_trick": "Revisión del tacógrafo = cada 2 años.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-011",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 284/2021 (CAP)",
+    "sign_id": null,
+    "question_text": "¿Qué código comunitario armonizado se inscribe en el permiso de conducir (o tarjeta CAP) para acreditar la cualificación CAP?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Código 01."
+      },
+      {
+        "key": "B",
+        "text": "Código 78."
+      },
+      {
+        "key": "C",
+        "text": "Código 96."
+      },
+      {
+        "key": "D",
+        "text": "Código 95."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "El código 95 acredita el CAP en vigor junto con su fecha de caducidad (el 01 son gafas, el 78 automáticos y el 96 la autorización B96).",
+    "mnemonic_trick": "95 = CAP · 96 = remolque B96.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-012",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 284/2021 (Plazo examen)",
+    "sign_id": null,
+    "question_text": "Tras finalizar el curso CAP inicial, ¿de qué plazo dispone el alumno para aprobar el examen oficial?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 año."
+      },
+      {
+        "key": "B",
+        "text": "6 meses."
+      },
+      {
+        "key": "C",
+        "text": "3 meses."
+      },
+      {
+        "key": "D",
+        "text": "2 años."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "El examen debe superarse en el plazo máximo de 1 año contado desde la finalización del curso de formación inicial.",
+    "mnemonic_trick": "Terminas curso CAP → 1 año para aprobar el examen.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-013",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 1211/1990 (ROTT)",
+    "sign_id": null,
+    "question_text": "¿En qué plazo de días deben mostrarse los registros del tacógrafo ante un control en carretera (desde finales de 2024 / Paquete de Movilidad)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Solo el día en curso."
+      },
+      {
+        "key": "B",
+        "text": "El día en curso y los 56 días anteriores."
+      },
+      {
+        "key": "C",
+        "text": "Los últimos 10 días."
+      },
+      {
+        "key": "D",
+        "text": "El año natural completo."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Desde el 31 de diciembre de 2024 (Paquete de Movilidad UE), en controles en carretera se deben presentar el día en curso y los 56 días anteriores (antes eran 28).",
+    "mnemonic_trick": "Control en ruta: hoy + 56 días atrás.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-014",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reg. (CE) 561/2006 (Art. 8)",
+    "sign_id": null,
+    "question_text": "¿Cuándo debe iniciarse un nuevo periodo de descanso semanal tras el anterior?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Solo cuando se superen 90 horas."
+      },
+      {
+        "key": "B",
+        "text": "Cada 10 días naturales."
+      },
+      {
+        "key": "C",
+        "text": "A más tardar al concluir 6 periodos consecutivos de 24 horas desde el final del descanso semanal anterior."
+      },
+      {
+        "key": "D",
+        "text": "Al terminar 4 días de conducción."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Un conductor no puede encadenar más de seis jornadas de 24 horas consecutivas sin iniciar un descanso semanal (normal de 45 h o reducido de 24 h).",
+    "mnemonic_trick": "Máximo 6 bloques de 24 h antes del descanso semanal.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-015",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 12 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "¿En qué caso excepcional permite el Art. 12 superar los límites de conducción para llegar a un lugar seguro?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Siempre que el cliente tenga prisa."
+      },
+      {
+        "key": "B",
+        "text": "En cualquier viernes por la tarde."
+      },
+      {
+        "key": "C",
+        "text": "Para adelantar el descanso del mes."
+      },
+      {
+        "key": "D",
+        "text": "Para garantizar la seguridad de las personas, el vehículo o la carga, dejando constancia escrita/impresa del motivo al llegar."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Solo circunstancias imprevistas de seguridad justifican alargar hasta un punto de parada seguro; se debe imprimir ticket o anotar el motivo al detenerse.",
+    "mnemonic_trick": "Art. 12 = motivo de seguridad real + ticket anotado al parar.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-016",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 8.8 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "¿Dónde está prohibido realizar el descanso semanal NORMAL de 45 horas (o más) tras el Paquete de Movilidad?",
+    "options": [
+      {
+        "key": "A",
+        "text": "En el interior de la cabina del vehículo."
+      },
+      {
+        "key": "B",
+        "text": "En un hotel o domicilio del conductor."
+      },
+      {
+        "key": "C",
+        "text": "En un apartamento rural."
+      },
+      {
+        "key": "D",
+        "text": "En casa de la empresa fuera de ruta."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Los descansos semanales normales (>45 h) deben tomarse en un alojamiento adecuado fuera del vehículo costeado por el empresario.",
+    "mnemonic_trick": "Semanal de 45 h: cama de verdad fuera de la cabina.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-017",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 284/2021 (Exenciones CAP)",
+    "sign_id": null,
+    "question_text": "¿Cuál de estos vehículos está EXENTO del certificado CAP?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Un tráiler comercial de 40 toneladas en ruta nacional."
+      },
+      {
+        "key": "B",
+        "text": "Un vehículo de bomberos, policía o emergencias y los utilizados en pruebas técnicas o transporte privado no comercial."
+      },
+      {
+        "key": "C",
+        "text": "Un camión de paquetería de 12 toneladas."
+      },
+      {
+        "key": "D",
+        "text": "Un autocar de línea regular."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Están exentos vehículos de emergencias/Fuerzas Armadas, pruebas de carretera para mantenimiento, aprendizaje en autoescuela y transporte particular sin ánimo comercial.",
+    "mnemonic_trick": "CAP exime: emergencias, pruebas taller, autoescuela y uso particular.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-018",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reg. (UE) 165/2014",
+    "sign_id": null,
+    "question_text": "¿Qué símbolo del tacógrafo se selecciona durante un periodo de espera cuya duración previsible se conoce de antemano (sin conducir ni trabajar)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Martillos cruzados (otros trabajos)."
+      },
+      {
+        "key": "B",
+        "text": "Volante (conducción)."
+      },
+      {
+        "key": "C",
+        "text": "Cuadrado tachado (disponibilidad)."
+      },
+      {
+        "key": "D",
+        "text": "Reloj roto."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "La disponibilidad incluye tiempos de espera en frontera, prohibiciones o acompañando al segundo conductor en ruta.",
+    "mnemonic_trick": "Cuadrado tachado = disponible (esperando sin trabajar).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-019",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 9 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "¿Cuántas veces puede interrumpirse un descanso diario normal (o semanal reducido/normal) al acompañar a un vehículo en ferri o tren?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nunca."
+      },
+      {
+        "key": "B",
+        "text": "Solo si el barco viaja de día."
+      },
+      {
+        "key": "C",
+        "text": "Hasta 5 veces sin límite de tiempo."
+      },
+      {
+        "key": "D",
+        "text": "Máximo 2 veces por otras actividades que no excedan 1 hora en total, disponiendo de litera/camarote."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Para embarcar y desembarcar se admiten hasta 2 interrupciones sumando máximo 1 hora siempre que se cuente con cama o litera.",
+    "mnemonic_trick": "Ferri/tren: máx. 2 cortes y máx. 1 h total + litera.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-020",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "LOTT / Inspección transporte",
+    "sign_id": null,
+    "question_text": "¿Quiénes pueden realizar la inspección del transporte por carretera en España además de la Guardia Civil de Tráfico y policías autonómicas con competencia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Los servicios de inspección de transporte terrestre del Ministerio/CCAA."
+      },
+      {
+        "key": "B",
+        "text": "Cualquier ciudadano particular."
+      },
+      {
+        "key": "C",
+        "text": "Los talleres de neumáticos."
+      },
+      {
+        "key": "D",
+        "text": "Las estaciones de servicio."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Los inspectores de transporte acreditados y los agentes de tráfico competentes pueden controlar documentación, tacógrafo, pesos y estiba.",
+    "mnemonic_trick": "Inspección = agentes de tráfico + inspectores de transporte.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-021",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 15 RDL 6/2015 / Normativa laboral",
+    "sign_id": null,
+    "question_text": "Según el RD 1561/1995 (jornadas especiales en transporte), ¿qué es el «tiempo de presencia»?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El tiempo de sueño en casa."
+      },
+      {
+        "key": "B",
+        "text": "El tiempo que el trabajador está a disposición del empresario sin prestar trabajo efectivo (esperas, guardias, averías en ruta, acompañante)."
+      },
+      {
+        "key": "C",
+        "text": "Las vacaciones anuales."
+      },
+      {
+        "key": "D",
+        "text": "Solo las horas de conducción."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "En España la jornada laboral de conductores móviles combina tiempo de trabajo efectivo (conducción y otros trabajos) y tiempo de presencia.",
+    "mnemonic_trick": "Presencia = disponible para la empresa sin volante ni carga.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-022",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 284/2021 (CAP)",
+    "sign_id": null,
+    "question_text": "En caso de no haber realizado la renovación de 35 h antes de caducar el CAP, ¿puede el conductor seguir ejerciendo profesionalmente?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sí, dispone de 6 meses de prórroga automática."
+      },
+      {
+        "key": "B",
+        "text": "Sí, solo en trayectos menores a 50 km."
+      },
+      {
+        "key": "C",
+        "text": "No, deberá completar las 35 horas de formación continua antes de volver a conducir profesionalmente."
+      },
+      {
+        "key": "D",
+        "text": "Debe repetir obligatoriamente el permiso B."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Sin código 95 vigente no puede efectuarse transporte profesional sujeto al CAP; para reactivarlo basta cursar las 35 horas de formación continua.",
+    "mnemonic_trick": "CAP caducado = para de trabajar hasta hacer las 35 h.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-023",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reg. (UE) 165/2014",
+    "sign_id": null,
+    "question_text": "¿Qué tipo de tacógrafo inteligente (G2V2) se instala obligatoriamente en vehículos pesados nuevos matriculados en la UE desde agosto de 2023?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tacógrafo analógico de disco de papel."
+      },
+      {
+        "key": "B",
+        "text": "Una aplicación móvil libre."
+      },
+      {
+        "key": "C",
+        "text": "Un simple cuentakilómetros mecánico."
+      },
+      {
+        "key": "D",
+        "text": "Tacógrafo inteligente de 2.ª generación con registro automático de cruces de frontera y carga/descarga."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Los tacógrafos inteligentes de 2.ª versión registran mediante GNSS los pasos fronterizos, posiciones de carga/descarga y admiten comunicación remota temprana (DSRC).",
+    "mnemonic_trick": "G2V2 = tacógrafo inteligente con fronteras por GPS.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-024",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Sanciones / Tacógrafo",
+    "sign_id": null,
+    "question_text": "¿Qué consecuencias tiene manipular el tacógrafo o conducir con la tarjeta de otro conductor?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Infracción muy grave con multa elevada (hasta 4.000–6.000 €), pérdida de honorabilidad y posible responsabilidad penal (falsedad documental)."
+      },
+      {
+        "key": "B",
+        "text": "Una advertencia verbal."
+      },
+      {
+        "key": "C",
+        "text": "Una multa leve de 50 €."
+      },
+      {
+        "key": "D",
+        "text": "Ninguna si la empresa lo ordena."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La manipulación del tacógrafo o el uso indebido de tarjeta ajena acarrea sanciones administrativas muy graves, inmovilización y puede constituir delito penal.",
+    "mnemonic_trick": "Trucar el tacógrafo = infracción muy grave y posible delito.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-REG-025",
+    "license_type": "CAP",
+    "topic": "cap_reglamentacion",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Permiso por puntos / Profesionales",
+    "sign_id": null,
+    "question_text": "Para un conductor profesional, ¿qué plazo de prohibición de conducir aplica en caso de pérdida total de puntos (0 puntos) por primera vez?",
+    "options": [
+      {
+        "key": "A",
+        "text": "12 meses."
+      },
+      {
+        "key": "B",
+        "text": "3 meses (frente a 6 meses para no profesionales)."
+      },
+      {
+        "key": "C",
+        "text": "15 días."
+      },
+      {
+        "key": "D",
+        "text": "2 años."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Los conductores profesionales tienen reducidos los plazos de pérdida de vigencia a 3 meses (6 meses en reincidencia) y pueden hacer el curso de recuperación parcial una vez al año.",
+    "mnemonic_trick": "Profesional 0 puntos: 3 meses (no prof.: 6 meses); parcial cada 1 año.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-001",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad y Salud Laboral",
+    "sign_id": null,
+    "question_text": "¿Cuál es la técnica ergonómica correcta para levantar una caja pesada del suelo sin dañar la columna?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Doblar la cintura con las piernas rectas."
+      },
+      {
+        "key": "B",
+        "text": "Girar el tronco bruscamente al subir."
+      },
+      {
+        "key": "C",
+        "text": "Flexionar las rodillas, mantener la espalda recta y acercar la carga al cuerpo usando la fuerza de las piernas."
+      },
+      {
+        "key": "D",
+        "text": "Levantarla solo con un brazo."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Las piernas deben realizar el esfuerzo principal manteniendo la columna neutra y evitando torsiones del tronco.",
+    "mnemonic_trick": "Carga del suelo: rodillas dobladas, espalda recta y pegada al pecho.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-002",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Salud del conductor / Sueño",
+    "sign_id": null,
+    "question_text": "¿Qué trastorno del sueño afecta con frecuencia a conductores profesionales provocando somnolencia diurna grave?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La hipotensión postural."
+      },
+      {
+        "key": "B",
+        "text": "La miopía leve."
+      },
+      {
+        "key": "C",
+        "text": "El astigmatismo."
+      },
+      {
+        "key": "D",
+        "text": "La apnea obstructiva del sueño (SAOS)."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "La apnea no tratada fragmenta el descanso nocturno y multiplica el riesgo de microsueños al volante; se evalúa en los reconocimientos médicos.",
+    "mnemonic_trick": "SAOS = pausas respiratorias que roban sueño reparador.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-003",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Primeros auxilios / PAS",
+    "sign_id": null,
+    "question_text": "Al atender a una víctima de accidente que lleva casco y respira con dificultad, ¿debe quitársele el casco?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No, salvo que sea imprescindible para realizar maniobras de reanimación (RCP) o asegurar vía aérea y conozca la técnica entre dos personas."
+      },
+      {
+        "key": "B",
+        "text": "Sí, siempre de forma inmediata."
+      },
+      {
+        "key": "C",
+        "text": "Solo si es menor de edad."
+      },
+      {
+        "key": "D",
+        "text": "Depende del color del casco."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Quitar mal un casco puede agravar una lesión cervical irreversible; solo personal formado o en riesgo vital inminente debe retirarlo.",
+    "mnemonic_trick": "Casco puesto salvo peligro vital extremo o RCP.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-004",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Primeros auxilios / RCP",
+    "sign_id": null,
+    "question_text": "En una reanimación cardiopulmonar (RCP) básica en un adulto, ¿cuál es la relación estándar entre compresiones torácicas y ventilaciones?",
+    "options": [
+      {
+        "key": "A",
+        "text": "15 compresiones y 2 ventilaciones."
+      },
+      {
+        "key": "B",
+        "text": "30 compresiones y 2 ventilaciones (a un ritmo de 100–120 compresiones/min)."
+      },
+      {
+        "key": "C",
+        "text": "5 compresiones y 5 ventilaciones."
+      },
+      {
+        "key": "D",
+        "text": "60 compresiones y 10 ventilaciones."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El protocolo internacional de soporte vital básico establece ciclos de 30:2 y un ritmo de 100 a 120 compresiones por minuto en el centro del pecho.",
+    "mnemonic_trick": "RCP adulto = 30:2 a ritmo 100–120/min.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-005",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Primeros auxilios / PLS",
+    "sign_id": null,
+    "question_text": "¿Cuándo se coloca a un herido en Posición Lateral de Seguridad (PLS)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cuando no respira ni tiene pulso."
+      },
+      {
+        "key": "B",
+        "text": "Cuando está consciente y sentado."
+      },
+      {
+        "key": "C",
+        "text": "Cuando está inconsciente pero respira normalmente y no se sospecha lesión vertebral grave."
+      },
+      {
+        "key": "D",
+        "text": "En caso de fractura de cadera."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "La PLS mantiene abierta la vía aérea y evita que la lengua o un vómito ahoguen a una persona inconsciente que conserva la respiración.",
+    "mnemonic_trick": "Inconsciente + respira = PLS; no respira = RCP.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-006",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Extinción de incendios",
+    "sign_id": null,
+    "question_text": "¿Qué tipo de agente extintor es adecuado para un incendio de líquidos inflamables (Clase B) o fuegos eléctricos en un vehículo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agua a chorro."
+      },
+      {
+        "key": "B",
+        "text": "Gasolina."
+      },
+      {
+        "key": "C",
+        "text": "Aceite mineral."
+      },
+      {
+        "key": "D",
+        "text": "Polvo químico seco ABC o CO₂."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Jamás debe usarse agua sobre combustibles líquidos (flotan y propagan el fuego) ni en circuitos eléctricos activos; los extintores de polvo ABC o CO₂ son seguros.",
+    "mnemonic_trick": "Combustible o cables = polvo ABC o CO₂, nunca agua a chorro.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-007",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Extinción de incendios",
+    "sign_id": null,
+    "question_text": "Al utilizar un extintor en exteriores ante un conato de incendio en un neumático, ¿hacia dónde debe dirigirse el chorro?",
+    "options": [
+      {
+        "key": "A",
+        "text": "De espaldas al viento, apuntando a la base de las llamas en zigzag."
+      },
+      {
+        "key": "B",
+        "text": "De frente al viento, apuntando a la parte alta del humo."
+      },
+      {
+        "key": "C",
+        "text": "A 15 metros de distancia."
+      },
+      {
+        "key": "D",
+        "text": "Directamente sobre la cabina cerrada."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Colocarse con el viento a favor evita inhalar humo y polvo, y apuntar a la base sofoca la fuente del fuego.",
+    "mnemonic_trick": "Viento en tu espalda y chorro a la base.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-008",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad vial / Túneles",
+    "sign_id": null,
+    "question_text": "Si su camión se incendia dentro de un túnel y no logra salir al exterior ni sofocar el fuego, ¿qué debe hacer?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Permanecer dentro de la cabina con las ventanillas cerradas."
+      },
+      {
+        "key": "B",
+        "text": "Apagar el motor, dejar las llaves puestas, encender emergencia y evacuar a pie hacia la salida de emergencia más cercana."
+      },
+      {
+        "key": "C",
+        "text": "Dar marcha atrás 1 km."
+      },
+      {
+        "key": "D",
+        "text": "Quitar la batería y cerrar el vehículo con llave."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Dejar las llaves permite a los equipos de rescate mover el vehículo si es posible; el humo tóxico es el mayor peligro, por lo que debe evacuarse inmediatamente hacia el refugio/salida.",
+    "mnemonic_trick": "Fuego en túnel: llaves puestas, motor off y evacuación a pie.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-009",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Prevención / Ergonomía",
+    "sign_id": null,
+    "question_text": "¿Cómo debe ajustarse la postura en el asiento de un camión para reducir la fatiga lumbar?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Respaldo muy reclinado y piernas totalmente estiradas."
+      },
+      {
+        "key": "B",
+        "text": "Asiento al máximo de altura tocando el techo."
+      },
+      {
+        "key": "C",
+        "text": "Respaldo casi vertical con apoyo lumbar, brazos ligeramente flexionados y acceso cómodo a pedales sin estirar las piernas."
+      },
+      {
+        "key": "D",
+        "text": "Sin cinturón para moverse libremente."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Una postura ergonómica mejora el control de pedales y volante y evita lesiones crónicas de espalda en jornadas largas.",
+    "mnemonic_trick": "Lumbar apoyado, codos suaves y rodillas ligeramente flexionadas.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-010",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Alimentación y conducción",
+    "sign_id": null,
+    "question_text": "¿Qué pauta alimentaria es más adecuada durante una jornada de transporte de larga distancia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Una sola comida copiosa y rica en grasas."
+      },
+      {
+        "key": "B",
+        "text": "No beber agua en 12 horas para no parar."
+      },
+      {
+        "key": "C",
+        "text": "Sustituir el sueño por bebidas energéticas."
+      },
+      {
+        "key": "D",
+        "text": "Comidas ligeras y frecuentes, hidratación constante con agua y evitar alcohol y exceso de azúcares."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Las comidas pesadas desvían flujo sanguíneo a la digestión y disparan la somnolencia posprandial; la deshidratación merma la concentración.",
+    "mnemonic_trick": "Plato ligero y agua fresca = mente despierta.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-011",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Seguridad fronteriza",
+    "sign_id": null,
+    "question_text": "Para prevenir robos de carga y accesos clandestinos en paradas internacionales, ¿qué medida es esencial?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aparcar en áreas de descanso vigiladas, cerrar lonas/puertas con precintos y revisar el vehículo antes de reiniciar la marcha."
+      },
+      {
+        "key": "B",
+        "text": "Dejar las llaves en el contacto para mayor rapidez."
+      },
+      {
+        "key": "C",
+        "text": "Estacionar en zonas oscuras sin tránsito."
+      },
+      {
+        "key": "D",
+        "text": "Compartir la ruta exacta de mercancía valiosa en redes sociales."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Los estacionamientos seguros/certificados y la inspección perimetral (lona, sellos, bajos y remolque) reducen riesgos de intrusión y sustracción.",
+    "mnemonic_trick": "Parking seguro + precinto íntegro + vuelta de revisión.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-012",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad vial / Visión",
+    "sign_id": null,
+    "question_text": "¿En qué consiste el «efecto túnel» visual relacionado con la velocidad?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La visión lateral se amplía a 180°."
+      },
+      {
+        "key": "B",
+        "text": "A mayor velocidad se estrecha el campo visual útil, impidiendo percibir riesgos laterales."
+      },
+      {
+        "key": "C",
+        "text": "Solo ocurre dentro de túneles subterráneos."
+      },
+      {
+        "key": "D",
+        "text": "Desaparece la percepción frontal."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "A unos 100–130 km/h el campo visual efectivo se reduce drásticamente; la fatiga, el estrés y el alcohol acentúan este efecto.",
+    "mnemonic_trick": "Más velocidad = menos vista lateral (efecto túnel).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-013",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Primeros auxilios / Hemorragias",
+    "sign_id": null,
+    "question_text": "Ante una hemorragia externa abundante en una extremidad, ¿cuál es la primera medida eficaz?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Retirar los objetos clavados profundamente."
+      },
+      {
+        "key": "B",
+        "text": "Dar alcohol al herido para calmar el dolor."
+      },
+      {
+        "key": "C",
+        "text": "Aplicar presión directa y firme sobre la herida con gasas o tela limpia."
+      },
+      {
+        "key": "D",
+        "text": "Dejar la herida al aire sin tocarla."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "La presión directa detiene la mayoría de hemorragias. No deben retirarse objetos incrustados ni dar comida o bebida a los heridos.",
+    "mnemonic_trick": "Hemorragia: aprieta directo y nunca saques objetos clavados.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-014",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Factor humano / Estrés",
+    "sign_id": null,
+    "question_text": "¿Cómo influye el estrés crónico en la siniestralidad del conductor profesional?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mejora el autocontrol."
+      },
+      {
+        "key": "B",
+        "text": "No tiene ningún efecto."
+      },
+      {
+        "key": "C",
+        "text": "Reduce la distancia de frenado."
+      },
+      {
+        "key": "D",
+        "text": "Favorece decisiones impulsivas, agresividad, distracciones y mayor fatiga."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "La presión horaria y los atascos generan irritabilidad y asunción indebida de riesgos; planificar rutas con margen reduce el estrés.",
+    "mnemonic_trick": "Estrés = prisa y fallos; margen de horario = seguridad.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-015",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad vial / Fatiga",
+    "sign_id": null,
+    "question_text": "¿Cuál es la única solución realmente eficaz cuando aparecen síntomas claros de sueño al volante?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Detenerse en un lugar seguro y dormir al menos 20–30 minutos."
+      },
+      {
+        "key": "B",
+        "text": "Tomar café y seguir 3 horas más."
+      },
+      {
+        "key": "C",
+        "text": "Abrir la ventanilla y subir la radio."
+      },
+      {
+        "key": "D",
+        "text": "Acelerar para llegar antes."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "El café o el aire frío solo producen una breve alerta superficial; únicamente dormir mitiga la fatiga acumulada.",
+    "mnemonic_trick": "Contra el sueño: parar y dormir, no hay truco mágico.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-016",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad en vía / Chaleco",
+    "sign_id": null,
+    "question_text": "¿Cuándo debe ponerse el chaleco reflectante de alta visibilidad al salir de la cabina de un camión en carretera interurbana?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Solo tras colocar la baliza V-16."
+      },
+      {
+        "key": "B",
+        "text": "Antes de bajar del vehículo si se pisa la calzada o el arcén."
+      },
+      {
+        "key": "C",
+        "text": "Solo de noche y con lluvia."
+      },
+      {
+        "key": "D",
+        "text": "Únicamente en autopistas de peaje."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El chaleco debe llevarse dentro del habitáculo para ponérselo antes de bajar a la calzada o arcén fuera de poblado.",
+    "mnemonic_trick": "Chaleco puesto dentro, pies en el asfalto después.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-017",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Imagen y trato al cliente",
+    "sign_id": null,
+    "question_text": "¿Por qué la conducta del conductor profesional es decisiva para la imagen de su empresa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No guarda ninguna relación con la calidad del servicio."
+      },
+      {
+        "key": "B",
+        "text": "Porque la empresa solo se conoce por sus facturas."
+      },
+      {
+        "key": "C",
+        "text": "Porque es el representante directo visible en carretera y en la entrega ante clientes y otros usuarios."
+      },
+      {
+        "key": "D",
+        "text": "Solo importa el color del camión."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Puntualidad, conducción cortés, limpieza y trato respetuoso refuerzan la reputación de la compañía y del sector.",
+    "mnemonic_trick": "El conductor es la cara visible de la empresa.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-018",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Medicamentos",
+    "sign_id": null,
+    "question_text": "¿Qué significa el pictograma de un coche rojo dentro de un triángulo rojo en la caja de un medicamento?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Que está prohibido transportarlo en maletero."
+      },
+      {
+        "key": "B",
+        "text": "Que es de uso exclusivo en hospitales."
+      },
+      {
+        "key": "C",
+        "text": "Que mejora los reflejos."
+      },
+      {
+        "key": "D",
+        "text": "Que puede afectar a la capacidad de conducir (conviene leer el prospecto y consultar al médico)."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "No prohíbe automáticamente conducir, pero advierte de efectos secundarios como somnolencia, mareos o visión borrosa.",
+    "mnemonic_trick": "Triángulo con coche = precaución al volante y consulta al médico.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-019",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Alcohol",
+    "sign_id": null,
+    "question_text": "En un conductor profesional, ¿cuándo alcanza la alcoholemia su pico máximo en sangre tras la última copa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Entre 30 y 90 minutos aproximadamente."
+      },
+      {
+        "key": "B",
+        "text": "Al cabo de 1 minuto."
+      },
+      {
+        "key": "C",
+        "text": "Después de 8 horas."
+      },
+      {
+        "key": "D",
+        "text": "Nunca si se bebe agua."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La absorción es más rápida en ayunas y con bebidas carbonatadas o calientes; la eliminación suele rondar 0,10–0,15 g/l por hora y solo baja con el tiempo.",
+    "mnemonic_trick": "Pico a los 30–90 min; solo el reloj elimina el alcohol.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-020",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad laboral / Muelles",
+    "sign_id": null,
+    "question_text": "¿Qué medida evita que un camión se aleje accidentalmente de un muelle mientras una carretilla está cargando en su interior?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dejar la primera marcha puesta con el motor encendido."
+      },
+      {
+        "key": "B",
+        "text": "Colocar calzos en las ruedas, activar el freno de estacionamiento y entregar o custodiar las llaves según protocolo."
+      },
+      {
+        "key": "C",
+        "text": "No avisar al carretillero."
+      },
+      {
+        "key": "D",
+        "text": "Desactivar las luces de posición."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "La salida intempestiva en muelles es una causa grave de accidentes laborales; el bloqueo físico y la coordinación de llaves evitan caídas.",
+    "mnemonic_trick": "En muelle: freno + calzo + llaves controladas.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-021",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Primeros auxilios / Quemaduras",
+    "sign_id": null,
+    "question_text": "¿Qué se debe hacer ante una quemadura térmica leve en el brazo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aplicar pasta de dientes o mantequilla."
+      },
+      {
+        "key": "B",
+        "text": "Frotar con alcohol de 96°."
+      },
+      {
+        "key": "C",
+        "text": "Refrescar con agua fría limpia sin reventar las ampollas y cubrir con apósito estéril."
+      },
+      {
+        "key": "D",
+        "text": "Pinchar todas las ampollas inmediatamente."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "El agua limpia fresca corta la lesión térmica y calma el dolor; nunca se aplican remedios caseros grasos ni se rompen ampollas.",
+    "mnemonic_trick": "Quemadura = agua fresca, no revientes ampollas, gasa limpia.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-022",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Monóxido de carbono",
+    "sign_id": null,
+    "question_text": "¿Qué peligro conlleva dormir en cabina con el motor principal en marcha en un espacio cerrado o sin ventilación?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Se descarga antes el AdBlue."
+      },
+      {
+        "key": "B",
+        "text": "Ninguno si se enciende la radio."
+      },
+      {
+        "key": "C",
+        "text": "Solo aumenta la humedad del parabrisas."
+      },
+      {
+        "key": "D",
+        "text": "Intoxicación silenciosa por monóxido de carbono (gas incoloro e inodoro)."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Las calefacciones autónomas homologadas mantienen el ambiente seguro y deben tener salidas de escape despejadas.",
+    "mnemonic_trick": "Motor al ralentí en garaje cerrado = riesgo letal de CO.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-023",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Subida y bajada de cabina",
+    "sign_id": null,
+    "question_text": "¿Cuál es la causa más frecuente de lesión laboral no debida a colisión entre conductores de camión?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Resbalones y caídas al bajar de la cabina de espaldas o saltando."
+      },
+      {
+        "key": "B",
+        "text": "Rotura del espejo interior."
+      },
+      {
+        "key": "C",
+        "text": "Uso de gafas de sol."
+      },
+      {
+        "key": "D",
+        "text": "Abrir la guantera."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Se recomienda bajar siempre de cara a la cabina manteniendo la regla de los tres puntos de apoyo (dos manos y un pie o dos pies y una mano).",
+    "mnemonic_trick": "Sube y baja mirando a la cabina con 3 puntos de apoyo.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-024",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad vial / Usuarios vulnerables",
+    "sign_id": null,
+    "question_text": "Al circular con un camión por entorno urbano, ¿qué grupo de usuarios presenta mayor riesgo de quedar oculto en el ángulo muerto derecho?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Otros tráilers de 16,50 m."
+      },
+      {
+        "key": "B",
+        "text": "Ciclistas, peatones y usuarios de patinete eléctrico (VMP)."
+      },
+      {
+        "key": "C",
+        "text": "Helicópteros sanitarios."
+      },
+      {
+        "key": "D",
+        "text": "Tranvías únicamente."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Los vehículos pesados cuentan con retrovisores Clase IV, V y VI y, en muchos modelos, alertas laterales BSIS/MOIS para proteger vulnerables al girar a la derecha.",
+    "mnemonic_trick": "Giro derecha en ciudad = vigila espejos de acera por bicis y VMP.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-SEG-025",
+    "license_type": "CAP",
+    "topic": "cap_seguridad_salud",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Primeros auxilios / 112",
+    "sign_id": null,
+    "question_text": "¿Qué número telefónico gratuito de emergencias funciona de forma unificada en toda la Unión Europea?",
+    "options": [
+      {
+        "key": "A",
+        "text": "060."
+      },
+      {
+        "key": "B",
+        "text": "911."
+      },
+      {
+        "key": "C",
+        "text": "112."
+      },
+      {
+        "key": "D",
+        "text": "012."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "El 112 es el teléfono europeo único de emergencias (funciona incluso sin saldo y con red de otro operador).",
+    "mnemonic_trick": "112 = emergencias en toda la UE (060 = información administrativa).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-001",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Convenio CMR",
+    "sign_id": null,
+    "question_text": "¿Qué documento ampara un contrato de transporte internacional de mercancías por carretera sujeto al Convenio CMR?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El carné escolar."
+      },
+      {
+        "key": "B",
+        "text": "El permiso de circulación."
+      },
+      {
+        "key": "C",
+        "text": "La ficha de ITV."
+      },
+      {
+        "key": "D",
+        "text": "La carta de porte CMR."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "La carta de porte CMR se expide generalmente en tres ejemplares originales (remitente, porteador y destinatario).",
+    "mnemonic_trick": "Internacional de mercancías = carta de porte CMR (3 copias).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-002",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 563/2017 (Estiba)",
+    "sign_id": null,
+    "question_text": "En una etiqueta azul de una cinta de amarre (eslinga) EN 12195-2, ¿qué significa LC (Lashing Capacity)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La capacidad de amarre o fuerza máxima admisible en uso recto (daN)."
+      },
+      {
+        "key": "B",
+        "text": "La longitud total en centímetros."
+      },
+      {
+        "key": "C",
+        "text": "La fecha de fabricación."
+      },
+      {
+        "key": "D",
+        "text": "El peso en gramos del gancho."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "LC indica la tensión máxima que soporta la cinta en tiro directo. STF indica la fuerza estándar de tensión aplicada por el trinquete.",
+    "mnemonic_trick": "LC = aguante máximo de la cinta · STF = fuerza del trinquete.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-003",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Acuerdo ATP (Perecederos)",
+    "sign_id": null,
+    "question_text": "¿Qué significa el código «FRC» rotulado en un camión isotermo/frigorífico?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Furgón rápido de correo."
+      },
+      {
+        "key": "B",
+        "text": "Frigorífico reforzado de clase C (capaz de mantener temperaturas entre +12 °C y −20 °C)."
+      },
+      {
+        "key": "C",
+        "text": "Fruta reservada comercial."
+      },
+      {
+        "key": "D",
+        "text": "Cisterna de combustible."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "En el acuerdo ATP, F = frigorífico, R = reforzado (isotermo con coeficiente K ≤0,4), C = clase C (hasta −20 °C).",
+    "mnemonic_trick": "FRC = Frigo Reforzado hasta −20 °C.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-004",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Acuerdo ADR",
+    "sign_id": null,
+    "question_text": "¿Qué identifica el número de cuatro cifras situado en la parte INFERIOR de un panel naranja ADR?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La matrícula del semirremolque."
+      },
+      {
+        "key": "B",
+        "text": "La velocidad máxima autorizada."
+      },
+      {
+        "key": "C",
+        "text": "El número ONU identificador de la materia peligrosa concreta."
+      },
+      {
+        "key": "D",
+        "text": "El peso neto en kilogramos."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Arriba figura el número de identificación de peligro (HIN, 2 o 3 cifras y eventual X); abajo figura el número ONU de 4 dígitos (ej. 1203 = gasolina, 1202 = gasóleo).",
+    "mnemonic_trick": "Panel naranja: arriba peligro, abajo número ONU (1203 gasolina).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-005",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Acuerdo ADR",
+    "sign_id": null,
+    "question_text": "En el panel naranja ADR, ¿qué indica la repetición de dos cifras iguales en la parte superior (ej. 33, 66 o 88)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Que se transporta en sacos."
+      },
+      {
+        "key": "B",
+        "text": "Que la carga va refrigerada."
+      },
+      {
+        "key": "C",
+        "text": "Que el producto es inocuo."
+      },
+      {
+        "key": "D",
+        "text": "Una intensificación del peligro principal (ej. 33 = muy inflamable)."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "El dígito repetido indica peligro intensificado: 3 inflamable / 33 muy inflamable; 8 corrosivo / 88 muy corrosivo.",
+    "mnemonic_trick": "Cifra doble arriba = peligro al cuadrado.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-006",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Logística / Incoterms",
+    "sign_id": null,
+    "question_text": "En comercio internacional, ¿qué significa el Incoterm EXW (Ex Works)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El vendedor entrega la mercancía puesta a disposición en sus instalaciones; el comprador asume transporte, seguros y aduanas."
+      },
+      {
+        "key": "B",
+        "text": "El vendedor entrega descargada dentro del almacén del comprador."
+      },
+      {
+        "key": "C",
+        "text": "El porteador paga todos los aranceles."
+      },
+      {
+        "key": "D",
+        "text": "Solo aplica al transporte aéreo."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "EXW supone la mínima obligación para el vendedor y la máxima para el comprador. DDP representa el extremo contrario.",
+    "mnemonic_trick": "EXW = recoger en fábrica · DDP = todo pagado hasta destino.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-007",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reg. (CE) 1072/2009 (Cabotaje)",
+    "sign_id": null,
+    "question_text": "¿Qué se entiende por «transporte de cabotaje» en la Unión Europea?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Llevar mercancía en barco por río."
+      },
+      {
+        "key": "B",
+        "text": "Realizar transportes nacionales temporales por cuenta ajena dentro de un Estado miembro distinto al de establecimiento."
+      },
+      {
+        "key": "C",
+        "text": "Transporte exclusivo entre dos ciudades del mismo país de origen."
+      },
+      {
+        "key": "D",
+        "text": "Circular con el remolque vacío siempre."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Tras una entrega internacional completa, se permiten hasta 3 operaciones de cabotaje en un plazo máximo de 7 días (con periodo de enfriamiento de 4 días tras el Paquete de Movilidad).",
+    "mnemonic_trick": "Cabotaje UE: máx. 3 portes en 7 días (y 4 de enfriamiento).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-008",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Logística / Paletización",
+    "sign_id": null,
+    "question_text": "¿Cuáles son las medidas estándar de un europalé (EPAL / EUR)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.000 × 600 mm."
+      },
+      {
+        "key": "B",
+        "text": "1.200 × 1.000 mm."
+      },
+      {
+        "key": "C",
+        "text": "1.200 × 800 mm."
+      },
+      {
+        "key": "D",
+        "text": "1.500 × 1.200 mm."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "El europalé mide 1,20 × 0,80 m (caben 33 en un semirremolque estándar de 13,60 m). El palé americano/universal mide 1,20 × 1,00 m.",
+    "mnemonic_trick": "Europalé = 1,20 × 0,80 m (33 en un tráiler de 13,6 m).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-009",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Contrato de transporte / Responsabilidad",
+    "sign_id": null,
+    "question_text": "Al recibir una mercancía con golpes visibles o falta de bultos, ¿qué debe hacerse en el albarán o carta de porte?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Firmar en blanco sin escribir nada."
+      },
+      {
+        "key": "B",
+        "text": "Esperar 2 meses para comentarlo."
+      },
+      {
+        "key": "C",
+        "text": "Tirar la carta de porte."
+      },
+      {
+        "key": "D",
+        "text": "Anotar reservas claras y detalladas especificando los daños o bultos faltantes."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Las reservas escritas en origen o entrega protegen jurídicamente ante reclamaciones por daños en el transporte.",
+    "mnemonic_trick": "Daño visible = reserva escrita en la carta de porte al instante.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-010",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "LOTT / Licencias",
+    "sign_id": null,
+    "question_text": "¿Qué licencia exige la UE para realizar transporte internacional de mercancías por carretera por cuenta ajena en vehículos >2,5 t?",
+    "options": [
+      {
+        "key": "A",
+        "text": "La licencia comunitaria (copia certificada a bordo)."
+      },
+      {
+        "key": "B",
+        "text": "Solo el DNI del conductor."
+      },
+      {
+        "key": "C",
+        "text": "Un certificado de idiomas."
+      },
+      {
+        "key": "D",
+        "text": "La tarjeta bancaria de la empresa."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Desde el Paquete de Movilidad se exige licencia comunitaria también para vehículos comerciales ligeros de más de 2,5 t en transporte internacional.",
+    "mnemonic_trick": "Internacional UE >2,5 t = licencia comunitaria a bordo.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-011",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Transporte de animales vivos",
+    "sign_id": null,
+    "question_text": "En el transporte por carretera de animales vivos (más de 65 km), ¿qué requiere el conductor o cuidador?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Solo permiso B."
+      },
+      {
+        "key": "B",
+        "text": "Certificado de competencia de bienestar animal y autorización específica del vehículo."
+      },
+      {
+        "key": "C",
+        "text": "Ningún documento adicional."
+      },
+      {
+        "key": "D",
+        "text": "Carnet de manipulador de combustibles."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "El Reglamento (CE) 1/2005 regula temperaturas, paradas, abrevado y densidades de carga para proteger el bienestar animal.",
+    "mnemonic_trick": "Animales vivos >65 km = certificado de bienestar animal.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-012",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Física de la carga / Rozamiento",
+    "sign_id": null,
+    "question_text": "En estiba de mercancías, ¿qué ocurre al apilar cargas pesadas directamente encima de cajas frágiles?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aumenta la estabilidad."
+      },
+      {
+        "key": "B",
+        "text": "Reduce la altura del centro de gravedad."
+      },
+      {
+        "key": "C",
+        "text": "Puede colapsar la base y provocar desplazamiento grave de la estiba y vuelco."
+      },
+      {
+        "key": "D",
+        "text": "Ahorra combustible en curva."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Lo pesado debe ir siempre abajo y lo ligero o frágil arriba para bajar el centro de gravedad y evitar aplastamientos.",
+    "mnemonic_trick": "Pesado abajo, ligero arriba.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-013",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Transporte de mercancías peligrosas",
+    "sign_id": null,
+    "question_text": "¿Qué significa el código de restricción en túneles «(D/E)» en la carta de porte ADR?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Que está autorizado en todos los túneles sin excepción."
+      },
+      {
+        "key": "B",
+        "text": "Que solo puede circular en autopista de peaje."
+      },
+      {
+        "key": "C",
+        "text": "Que debe encender las luces largas."
+      },
+      {
+        "key": "D",
+        "text": "Que el paso está prohibido en túneles de categoría D y E cuando se transporta en cisterna/granel o en bultos según la primera o segunda letra."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "La clasificación de túneles va de la A (sin restricciones) a la E (más restrictiva). La primera letra del código afecta al transporte en cisterna/granel y la segunda al resto (bultos).",
+    "mnemonic_trick": "Túnel A = abierto · E = más estricto.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-014",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Aduanas / Convenio TIR",
+    "sign_id": null,
+    "question_text": "¿Qué permite el cuaderno TIR en el transporte internacional de mercancías?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cruzar fronteras en tránsito aduanero con vehículos precintados sin pagar aranceles ni sufrir inspecciones repetidas en cada aduana intermedia."
+      },
+      {
+        "key": "B",
+        "text": "Conducir sin permiso C."
+      },
+      {
+        "key": "C",
+        "text": "Superar el límite de velocidad en autopistas europeas."
+      },
+      {
+        "key": "D",
+        "text": "Omitir las pausas de tacógrafo."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Se aplica habitualmente en rutas hacia o desde países fuera de la UE adheridos al Convenio TIR.",
+    "mnemonic_trick": "TIR = precinto aduanero directo hasta destino.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-015",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Amarre por bloqueo",
+    "sign_id": null,
+    "question_text": "¿Cuál es la técnica de estiba más eficaz cuando los bultos rígidos llenan todo el ancho y largo apoyados en la cabecera?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dejar 1 metro vacío detrás de la cabina."
+      },
+      {
+        "key": "B",
+        "text": "El amarre por bloqueo directo sin dejar holguras."
+      },
+      {
+        "key": "C",
+        "text": "Atar todo con cuerda doméstica."
+      },
+      {
+        "key": "D",
+        "text": "No asegurar ninguna esquina."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Eliminar huecos con puntales, barras, air-bags o madera impide que la carga coja inercia antes de impactar contra las paredes.",
+    "mnemonic_trick": "Cero huecos = cero golpes por inercia.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-016",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Ley de Ordenación de los Transportes (LOTT)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la diferencia entre transporte público y transporte privado complementario de mercancías?",
+    "options": [
+      {
+        "key": "A",
+        "text": "El público es gratuito."
+      },
+      {
+        "key": "B",
+        "text": "El privado solo se realiza en turismos."
+      },
+      {
+        "key": "C",
+        "text": "El público se realiza por cuenta ajena a cambio de retribución; el privado complementario traslada mercancías propias de una empresa cuya actividad principal no es el transporte."
+      },
+      {
+        "key": "D",
+        "text": "No existe ninguna diferencia legal."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Por ejemplo, un fabricante que reparte sus propios muebles en su camión hace transporte privado complementario.",
+    "mnemonic_trick": "Público = cobras por llevar cosas de otros · Privado = llevas lo tuyo.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-017",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Ley de Contrato de Transporte",
+    "sign_id": null,
+    "question_text": "¿Qué prohibición general rige en España desde 2022 respecto a que el conductor realice tareas de carga y descarga en vehículos de más de 7,5 t de MMA?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Solo está prohibido los domingos."
+      },
+      {
+        "key": "B",
+        "text": "Es obligatorio que el conductor descargue siempre a mano."
+      },
+      {
+        "key": "C",
+        "text": "Solo aplica a furgonetas."
+      },
+      {
+        "key": "D",
+        "text": "Está prohibido con carácter general que el conductor cargue o descargue, salvo excepciones como mudanzas, portavehículos, cisternas, grúas o paquetería."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "El RDL 3/2022 protege al conductor profesional frente a sobreesfuerzos, salvo en tipos de transporte específicos donde resulta inherente al servicio.",
+    "mnemonic_trick": "Camión >7,5 t: el conductor conduce, no descarga (salvo excepciones de ley).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-018",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Logística / Documentación",
+    "sign_id": null,
+    "question_text": "¿Qué dato fundamental NO puede faltar en un documento de control de transporte nacional de mercancías?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Identificación de cargador/porteador, lugar de origen y destino, naturaleza y peso de la mercancía y matrícula."
+      },
+      {
+        "key": "B",
+        "text": "El grupo sanguíneo del destinatario."
+      },
+      {
+        "key": "C",
+        "text": "El color de los neumáticos."
+      },
+      {
+        "key": "D",
+        "text": "El precio del gasóleo del día anterior."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "La Orden FOM/2861/2012 (y el formato digital e-CMR / eFTI) define el contenido obligatorio de control para su inspección en carretera.",
+    "mnemonic_trick": "Quién carga, quién lleva, qué lleva, cuánto pesa, de dónde y a dónde.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-019",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Carga de ganado / Líquidos / Cargas colgantes",
+    "sign_id": null,
+    "question_text": "¿Por qué las cargas colgantes (ej. canales de carne en ganchos) elevan notablemente el riesgo de vuelco?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Porque reducen la anchura del camión."
+      },
+      {
+        "key": "B",
+        "text": "Porque elevan el centro de gravedad y el movimiento pendular en curva desplaza la masa lateralmente."
+      },
+      {
+        "key": "C",
+        "text": "Porque bloquean el ralentizador."
+      },
+      {
+        "key": "D",
+        "text": "Porque no tienen peso real."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "Las cargas suspendidas actúan como un péndulo dinámico: deben abordarse las curvas y rotondas con suavidad extrema.",
+    "mnemonic_trick": "Carga colgada = péndulo arriba = curvas muy suaves.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-020",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Transporte combinado",
+    "sign_id": null,
+    "question_text": "¿Qué ventajas ofrece el transporte intermodal o combinado (camión + tren o barco)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Obliga a descargar cada caja individualmente en cada estación."
+      },
+      {
+        "key": "B",
+        "text": "Impide usar contenedores estandarizados."
+      },
+      {
+        "key": "C",
+        "text": "Reduce emisiones, congestión vial, consumo de combustible y permite mayor MMA en contenedor ISO (hasta 44 t en ciertos tramos)."
+      },
+      {
+        "key": "D",
+        "text": "Aumenta el riesgo de robo en carretera."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "El contenedor o semirremolque se transfiere completo (UTI: unidad de transporte intermodal), agilizando tiempos y mejorando la sostenibilidad.",
+    "mnemonic_trick": "Intermodal = la caja cambia de modo sin tocar la mercancía.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-021",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Acuerdo ATP (Termógrafo)",
+    "sign_id": null,
+    "question_text": "¿Qué obligación de control térmico rige en el transporte de alimentos ultracongelados (ej. −18 °C)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Medir la temperatura una vez al mes."
+      },
+      {
+        "key": "B",
+        "text": "Apagar el equipo de frío durante la noche para ahorrar gasoil."
+      },
+      {
+        "key": "C",
+        "text": "Abrir las puertas cada 2 horas para ventilar."
+      },
+      {
+        "key": "D",
+        "text": "Mantener la cadena de frío y registrar continuamente la temperatura mediante un termógrafo homologado."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Los registros de temperatura deben conservarse a disposición de las autoridades sanitarias y del destinatario.",
+    "mnemonic_trick": "Cadena de frío = termógrafo encendido y sin romper el frío.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-022",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Estiba / Normas generales",
+    "sign_id": null,
+    "question_text": "¿Por qué no deben usarse cinchas de amarre que presenten cortes, quemaduras o sin etiqueta legible?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Porque pierden su resistencia certificada y no pueden verificarse en una inspección de carretera (RD 563/2017)."
+      },
+      {
+        "key": "B",
+        "text": "Porque manchan la lona."
+      },
+      {
+        "key": "C",
+        "text": "Porque pesan demasiado."
+      },
+      {
+        "key": "D",
+        "text": "Porque alteran el GPS."
+      }
+    ],
+    "correct_key": "A",
+    "explanation": "Una cinta dañada o sin etiqueta identificativa EN 12195-2 debe retirarse inmediatamente del servicio.",
+    "mnemonic_trick": "Cincha sin etiqueta o con corte = fuera de servicio.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-023",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Cargas líquidas / Viscosas",
+    "sign_id": null,
+    "question_text": "¿Por qué las cisternas de líquidos deben llenarse al menos por encima del 80% o mantenerse por debajo del 20% cuando carecen de mamparas rompeolas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Para que no se congele la bomba."
+      },
+      {
+        "key": "B",
+        "text": "Para evitar el violento desplazamiento de ola interna que desestabiliza frenadas y giros."
+      },
+      {
+        "key": "C",
+        "text": "Por estética en báscula."
+      },
+      {
+        "key": "D",
+        "text": "Para ahorrar presión en los frenos."
+      }
+    ],
+    "correct_key": "B",
+    "explanation": "La franja intermedia (20–80%) deja demasiado espacio libre para que el líquido genere golpes dinámicos fuertes.",
+    "mnemonic_trick": "Cisterna sin rompeolas: o casi llena (>80%) o casi vacía (<20%).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-024",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "LOTT / Competencia profesional",
+    "sign_id": null,
+    "question_text": "¿Qué requisito económico/empresarial exige la normativa europea para obtener autorización de transporte público de mercancías pesado?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ser propietario de un barco."
+      },
+      {
+        "key": "B",
+        "text": "Únicamente saber conducir un turismo."
+      },
+      {
+        "key": "C",
+        "text": "Establecimiento efectivo, honorabilidad, capacidad financiera y competencia profesional (gestor de transporte)."
+      },
+      {
+        "key": "D",
+        "text": "Tener menos de 25 años."
+      }
+    ],
+    "correct_key": "C",
+    "explanation": "Son los cuatro pilares del Reglamento (CE) 1071/2009 para operar legalmente en el transporte profesional.",
+    "mnemonic_trick": "4 requisitos de empresa: sede, honorabilidad, dinero y competencia.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "CAP-MER-025",
+    "license_type": "CAP",
+    "topic": "cap_mercancias_especifico",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Pesos",
+    "sign_id": null,
+    "question_text": "En el transporte de mercancías, ¿qué se considera una infracción por exceso de peso sobre un vehículo de >12 t?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Repartir el peso equitativamente."
+      },
+      {
+        "key": "B",
+        "text": "Llevar el vehículo vacío."
+      },
+      {
+        "key": "C",
+        "text": "Llevar menos carga útil de la máxima."
+      },
+      {
+        "key": "D",
+        "text": "Superar la MMA total o la masa máxima autorizada en cualquiera de sus ejes por encima del margen reglamentario."
+      }
+    ],
+    "correct_key": "D",
+    "explanation": "Tanto el exceso total como la sobrecarga por eje comprometen frenos, neumáticos, dirección y dañan la infraestructura vial.",
+    "mnemonic_trick": "Vigila la báscula total y cada eje por separado.",
+    "content_version": "2026.12.1"
+  }
+]

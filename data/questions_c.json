@@ -1,0 +1,861 @@
+[
+  {
+    "id": "C-MD-001",
+    "license_type": "C",
+    "topic": "masas_dimensiones_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo IX RGVeh (RD 2822/1998)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la longitud máxima reglamentaria de un camión rígido de carga general, incluida la carga?",
+    "options": [
+      { "key": "A", "text": "12,00 metros." },
+      { "key": "B", "text": "13,50 metros." },
+      { "key": "C", "text": "16,50 metros." }
+    ],
+    "correct_key": "A",
+    "explanation": "Un vehículo rígido de motor no puede superar los 12,00 m de longitud total (16,50 m para articulado y 18,75 m para tren de carretera).",
+    "mnemonic_trick": "Rígido = 12 m · Tráiler = 16,50 m · Tren = 18,75 m.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MD-002",
+    "license_type": "C",
+    "topic": "masas_dimensiones_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo IX RGVeh (RD 2822/1998)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la anchura máxima autorizada para un camión frigorífico acondicionado con paredes gruesas?",
+    "options": [
+      { "key": "A", "text": "2,55 metros." },
+      { "key": "B", "text": "2,60 metros." },
+      { "key": "C", "text": "2,75 metros." }
+    ],
+    "correct_key": "B",
+    "explanation": "La anchura general máxima es de 2,55 m, pero las superestructuras de vehículos acondicionados/frigoríficos pueden alcanzar 2,60 m.",
+    "mnemonic_trick": "General 2,55 m; frigo con aislamiento gana 5 cm (2,60 m).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MD-003",
+    "license_type": "C",
+    "topic": "masas_dimensiones_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo IX RGVeh (RD 2822/1998)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la altura máxima general de un camión rígido con su carga incluida?",
+    "options": [
+      { "key": "A", "text": "3,80 metros." },
+      { "key": "B", "text": "4,20 metros." },
+      { "key": "C", "text": "4,00 metros." }
+    ],
+    "correct_key": "C",
+    "explanation": "Como norma general, la altura máxima (incluida la carga) es de 4,00 m. Solo determinados vehículos especiales como portavehículos o contenedores cerrados pueden alcanzar 4,50 m.",
+    "mnemonic_trick": "Techo estándar de camión: 4 metros clavados.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MD-004",
+    "license_type": "C",
+    "topic": "masas_dimensiones_c",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Anexo IX RGVeh (RD 2822/1998)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la MMA máxima de un camión rígido de 2 ejes con carácter general?",
+    "options": [
+      { "key": "A", "text": "18 toneladas." },
+      { "key": "B", "text": "26 toneladas." },
+      { "key": "C", "text": "16 toneladas." }
+    ],
+    "correct_key": "A",
+    "explanation": "Un camión rígido de 2 ejes tiene una MMA máxima general de 18 t (25/26 t para 3 ejes y 32 t para 4 ejes).",
+    "mnemonic_trick": "Rígidos: 2 ejes = 18 t · 3 ejes = 25/26 t · 4 ejes = 32 t.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MD-005",
+    "license_type": "C",
+    "topic": "masas_dimensiones_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo XI RGVeh (Señal V-6)",
+    "sign_id": "v6_largo",
+    "question_text": "¿A partir de qué longitud debe llevar un vehículo o conjunto de vehículos la placa V-6 (fondo amarillo con borde rojo)?",
+    "options": [
+      { "key": "A", "text": "Más de 10 metros." },
+      { "key": "B", "text": "Más de 12 metros." },
+      { "key": "C", "text": "Más de 15 metros." }
+    ],
+    "correct_key": "B",
+    "explanation": "La señal V-6 advierte de que el vehículo o conjunto supera los 12 metros de longitud total.",
+    "mnemonic_trick": "V-6 = vehículo largo (>12 m).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MD-006",
+    "license_type": "C",
+    "topic": "masas_dimensiones_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 15.3 RGCir (RD 1428/2003)",
+    "sign_id": "v20",
+    "question_text": "En un camión de 4,5 metros de longitud (≤5 m) que transporta una viga indivisible, ¿cuánto puede sobresalir por delante y por detrás?",
+    "options": [
+      { "key": "A", "text": "2 m delante y 3 m detrás." },
+      { "key": "B", "text": "1/3 de su longitud por delante y 1/3 por detrás (1,5 m cada extremo)." },
+      { "key": "C", "text": "Solo el 15% por detrás." }
+    ],
+    "correct_key": "B",
+    "explanation": "En vehículos de mercancías de longitud igual o inferior a 5 metros, las cargas indivisibles longitudinales pueden sobresalir hasta un tercio de la longitud por delante y un tercio por detrás.",
+    "mnemonic_trick": "Mercancías ≤5 m = 1/3 delante + 1/3 detrás; >5 m = 2 m + 3 m (máx. 12 m rígido).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MD-007",
+    "license_type": "C",
+    "topic": "masas_dimensiones_c",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 15.4 RGCir (RD 1428/2003)",
+    "sign_id": null,
+    "question_text": "¿Cuánto puede sobresalir lateralmente una carga indivisible en un camión?",
+    "options": [
+      { "key": "A", "text": "Hasta 0,40 m por cada lado, sin superar los 2,55 m de anchura total." },
+      { "key": "B", "text": "Hasta 0,50 m por cada lado aunque alcance 3 m." },
+      { "key": "C", "text": "Nunca puede sobresalir por los lados." }
+    ],
+    "correct_key": "A",
+    "explanation": "Cuando la dimensión menor de la carga indivisible supere el ancho del vehículo, podrá sobresalir hasta 0,40 m por cada lateral sin exceder la anchura total de 2,55 m.",
+    "mnemonic_trick": "Lateral indivisible camión: 40 cm por lado y tope total 2,55 m.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MD-008",
+    "license_type": "C",
+    "topic": "masas_dimensiones_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 4 RD 818/2009 (RGCon)",
+    "sign_id": null,
+    "question_text": "¿Qué vehículos autoriza a conducir el permiso C respecto al número de plazas?",
+    "options": [
+      { "key": "A", "text": "Vehículos de mercancías >3.500 kg y hasta 9 plazas incluido el conductor (con remolque ligero ≤750 kg)." },
+      { "key": "B", "text": "Cualquier vehículo hasta 16 plazas." },
+      { "key": "C", "text": "Solo camiones hasta 12.000 kg." }
+    ],
+    "correct_key": "A",
+    "explanation": "El permiso C habilita camiones rígidos de más de 3.500 kg de MMA sin límite superior de MMA, diseñados para transportar no más de 8 pasajeros además del conductor, pudiendo arrastrar un remolque ≤750 kg.",
+    "mnemonic_trick": "Permiso C: >3.500 kg, máx. 9 plazas (8+1) y remolque ≤750 kg.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MD-009",
+    "license_type": "C",
+    "topic": "masas_dimensiones_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo IX RGVeh",
+    "sign_id": null,
+    "question_text": "¿Qué es la masa máxima técnicamente admisible (MMTA)?",
+    "options": [
+      { "key": "A", "text": "El peso del camión vacío con conductor." },
+      { "key": "B", "text": "La masa máxima del vehículo basada en su construcción y especificada por el fabricante." },
+      { "key": "C", "text": "La carga útil únicamente." }
+    ],
+    "correct_key": "B",
+    "explanation": "La MMTA es la capacidad estructural máxima definida por el fabricante, mientras que la MMA es el máximo permitido legalmente para circular por vías públicas.",
+    "mnemonic_trick": "MMTA = lo que aguanta la fábrica; MMA = lo que deja la ley.",
+    "content_version": "2026.12.1"
+  },
+
+  {
+    "id": "C-TAC-001",
+    "license_type": "C",
+    "topic": "tacografo_tiempos",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 7 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "Tras conducir 4 h 30 min ininterrumpidas, ¿cómo puede fraccionarse la pausa reglamentaria de 45 minutos?",
+    "options": [
+      { "key": "A", "text": "En dos pausas de 25 y 20 minutos en cualquier orden." },
+      { "key": "B", "text": "Primero al menos 15 minutos y después al menos 30 minutos, en ese orden estricto." },
+      { "key": "C", "text": "Primero 30 minutos y después 15 minutos." }
+    ],
+    "correct_key": "B",
+    "explanation": "El Reglamento (CE) 561/2006 permite sustituir la pausa de 45 min por dos periodos: primero de al menos 15 min y segundo de al menos 30 min (nunca al revés).",
+    "mnemonic_trick": "Pausa fraccionada: 15 → 30 (el pequeño siempre va primero).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-TAC-002",
+    "license_type": "C",
+    "topic": "tacografo_tiempos",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 6 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "¿Cuántas veces a la semana puede ampliarse la conducción diaria de 9 horas hasta un máximo de 10 horas?",
+    "options": [
+      { "key": "A", "text": "Máximo 2 veces por semana." },
+      { "key": "B", "text": "Máximo 3 veces por semana." },
+      { "key": "C", "text": "1 vez cada dos semanas." }
+    ],
+    "correct_key": "A",
+    "explanation": "El límite ordinario de conducción diaria es de 9 horas, ampliable a 10 horas no más de dos veces por semana (de lunes 00:00 a domingo 24:00).",
+    "mnemonic_trick": "Conducción 10 h = máximo 2 veces por semana.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-TAC-003",
+    "license_type": "C",
+    "topic": "tacografo_tiempos",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 6 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "¿Cuál es el tiempo máximo de conducción en una sola semana y en dos semanas consecutivas (bisemanal)?",
+    "options": [
+      { "key": "A", "text": "45 h semanales y 80 h bisemanales." },
+      { "key": "B", "text": "56 h semanales y 90 h bisemanales." },
+      { "key": "C", "text": "60 h semanales y 100 h bisemanales." }
+    ],
+    "correct_key": "B",
+    "explanation": "El máximo semanal es de 56 horas y el acumulado de dos semanas consecutivas no puede exceder las 90 horas (si una semana haces 56 h, la siguiente solo te quedan 34 h).",
+    "mnemonic_trick": "56 en una semana, 90 en dos juntas.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-TAC-004",
+    "license_type": "C",
+    "topic": "tacografo_tiempos",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 4 y 8 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "Si un conductor fracciona su descanso diario normal de 11 horas en dos tramos, ¿cuál es el orden y duración mínimos exigidos?",
+    "options": [
+      { "key": "A", "text": "Primero 3 horas como mínimo y luego 9 horas como mínimo (12 h totales)." },
+      { "key": "B", "text": "Dos periodos de 5 h 30 min." },
+      { "key": "C", "text": "Primero 9 horas y luego 3 horas." }
+    ],
+    "correct_key": "A",
+    "explanation": "El descanso diario normal fraccionado suma 12 horas: primero un mínimo de 3 horas y después un mínimo de 9 horas ininterrumpidas.",
+    "mnemonic_trick": "Descanso partido: 3 → 9 (=12 h; otra vez el corto va primero).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-TAC-005",
+    "license_type": "C",
+    "topic": "tacografo_tiempos",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 8 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "¿Cuántos descansos diarios reducidos (entre 9 y menos de 11 horas) puede tomar un conductor entre dos descansos semanales?",
+    "options": [
+      { "key": "A", "text": "Máximo 2 veces." },
+      { "key": "B", "text": "Máximo 3 veces." },
+      { "key": "C", "text": "Máximo 4 veces." }
+    ],
+    "correct_key": "B",
+    "explanation": "Entre dos periodos de descanso semanal solo se admiten un máximo de 3 descansos diarios reducidos (≥9 h y <11 h).",
+    "mnemonic_trick": "Ampliar conducción a 10 h: 2 veces · Reducir descanso a 9 h: 3 veces.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-TAC-006",
+    "license_type": "C",
+    "topic": "tacografo_tiempos",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 8 Reg. (CE) 561/2006",
+    "sign_id": null,
+    "question_text": "Si se efectúa un descanso semanal reducido de 24 horas en lugar del normal de 45 horas, ¿antes de cuándo debe compensarse la reducción?",
+    "options": [
+      { "key": "A", "text": "Antes del final de la tercera semana siguiente a la semana de referencia." },
+      { "key": "B", "text": "Al mes siguiente." },
+      { "key": "C", "text": "No es obligatorio compensarlo." }
+    ],
+    "correct_key": "A",
+    "explanation": "Las horas no descansadas (21 h si se tomó 24 h) deben recuperarse de una sola vez unidas a otro descanso de al menos 9 horas antes de terminar la tercera semana siguiente.",
+    "mnemonic_trick": "Compensar semana reducida: todo junto + ≥9 h antes de acabar la 3.ª semana.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-TAC-007",
+    "license_type": "C",
+    "topic": "tacografo_tiempos",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reg. (UE) 165/2014 (Tacógrafo)",
+    "sign_id": null,
+    "question_text": "¿Cada cuántos días como máximo deben descargarse los datos de la tarjeta de conductor y de la unidad intravehicular del tacógrafo digital?",
+    "options": [
+      { "key": "A", "text": "Cada 28 días la tarjeta y cada 90 días la memoria del vehículo." },
+      { "key": "B", "text": "Cada 7 días ambos." },
+      { "key": "C", "text": "Cada 60 días la tarjeta y cada año el vehículo." }
+    ],
+    "correct_key": "A",
+    "explanation": "En España, la normativa obliga a transferir los datos de la tarjeta de conductor cada 28 días (máx.) y los del tacógrafo (unidad intravehicular) cada 90 días (máx.), conservándolos al menos 1 año.",
+    "mnemonic_trick": "Descargas: tarjeta 28 días · camión 90 días · guarda 1 año.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-TAC-008",
+    "license_type": "C",
+    "topic": "tacografo_tiempos",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Reg. (UE) 165/2014 (Tacógrafo)",
+    "sign_id": null,
+    "question_text": "En el tacógrafo, el selector de actividades con el símbolo de los martillos cruzados indica:",
+    "options": [
+      { "key": "A", "text": "Tiempo de conducción." },
+      { "key": "B", "text": "Otros trabajos (por ejemplo, carga/descarga o mantenimiento)." },
+      { "key": "C", "text": "Tiempo de disponibilidad." }
+    ],
+    "correct_key": "B",
+    "explanation": "Volante = conducción, martillos cruzados = otros trabajos, cuadrado tachado = disponibilidad, cama = descanso/pausa.",
+    "mnemonic_trick": "Martillos = currando fuera del volante (otros trabajos).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-TAC-009",
+    "license_type": "C",
+    "topic": "tacografo_tiempos",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 16 y 27 Reg. (UE) 165/2014",
+    "sign_id": null,
+    "question_text": "¿Durante cuánto tiempo máximo puede circularse con una tarjeta de conductor deteriorada, perdida o robada usando registros manuales?",
+    "options": [
+      { "key": "A", "text": "Hasta 15 días naturales (o más solo si es indispensable para volver a la base)." },
+      { "key": "B", "text": "Hasta 30 días naturales." },
+      { "key": "C", "text": "48 horas." }
+    ],
+    "correct_key": "A",
+    "explanation": "Se puede circular sin tarjeta hasta 15 días naturales (más solo si es preciso para retornar el vehículo a su sede), imprimiendo tickets al iniciar y finalizar el día con los datos firmados.",
+    "mnemonic_trick": "Sin tarjeta por extravío/fallo: máx. 15 días con tickets firmados.",
+    "content_version": "2026.12.1"
+  },
+
+  {
+    "id": "C-VC-001",
+    "license_type": "C",
+    "topic": "velocidades_circulacion_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 48 RGCir (RD 1428/2003)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la velocidad máxima genérica para un camión de 12.000 kg de MMA en autopista y en carretera convencional?",
+    "options": [
+      { "key": "A", "text": "100 km/h y 90 km/h." },
+      { "key": "B", "text": "90 km/h en autopista/autovía y 80 km/h en carretera convencional." },
+      { "key": "C", "text": "80 km/h en autopista y 70 km/h en convencional." }
+    ],
+    "correct_key": "B",
+    "explanation": "Los camiones de más de 3.500 kg tienen límite genérico de 90 km/h en autopista/autovía y 80 km/h en carretera convencional (con mercancías peligrosas bajan 10 km/h en todas las vías).",
+    "mnemonic_trick": "Camión >3,5 t: 90/80 (y -10 si lleva ADR).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-VC-002",
+    "license_type": "C",
+    "topic": "velocidades_circulacion_c",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 48 y Art. 50 RGCir",
+    "sign_id": null,
+    "question_text": "Un camión que transporta mercancías peligrosas (paneles naranjas ADR) por una vía urbana de dos carriles por sentido limitada a 50 km/h, ¿a qué velocidad máxima puede circular?",
+    "options": [
+      { "key": "A", "text": "40 km/h (reducción de 10 km/h incluso dentro de poblado)." },
+      { "key": "B", "text": "50 km/h, la reducción solo aplica fuera de poblado." },
+      { "key": "C", "text": "30 km/h." }
+    ],
+    "correct_key": "A",
+    "explanation": "Los vehículos de mercancías peligrosas reducen en 10 km/h la velocidad máxima fijada para su tipo de vehículo y vía tanto dentro como fuera de poblado (en travesías también).",
+    "mnemonic_trick": "Panel ADR = -10 km/h siempre, dentro y fuera de poblado.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-VC-003",
+    "license_type": "C",
+    "topic": "velocidades_circulacion_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 54 RGCir (RD 1428/2003)",
+    "sign_id": null,
+    "question_text": "Sin intención de adelantar, ¿qué distancia mínima de seguridad debe guardar un camión >3.500 kg fuera de poblado en una carretera convencional de un carril por sentido?",
+    "options": [
+      { "key": "A", "text": "50 metros." },
+      { "key": "B", "text": "100 metros." },
+      { "key": "C", "text": "150 metros." }
+    ],
+    "correct_key": "A",
+    "explanation": "Los vehículos de más de 3.500 kg de MMA y los conjuntos de más de 10 m de longitud deben mantener al menos 50 m cuando no pretendan adelantar (y 150 m o 6 s en túneles).",
+    "mnemonic_trick": "Camión: 50 m en carretera · 150 m (6 s) en túnel.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-VC-004",
+    "license_type": "C",
+    "topic": "velocidades_circulacion_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 54 RGCir (RD 1428/2003)",
+    "sign_id": null,
+    "question_text": "Dentro de un túnel, ¿qué distancia de seguridad mínima (o tiempo) debe dejar un camión de 16 toneladas respecto al vehículo precedente?",
+    "options": [
+      { "key": "A", "text": "100 metros o 4 segundos." },
+      { "key": "B", "text": "150 metros o 6 segundos." },
+      { "key": "C", "text": "50 metros o 2 segundos." }
+    ],
+    "correct_key": "B",
+    "explanation": "Para vehículos de más de 3.500 kg de MMA, en túneles y pasos inferiores la separación mínima es de 150 m o 6 segundos.",
+    "mnemonic_trick": "Túnel >3,5 t = 150 m o 6 segundos.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-VC-005",
+    "license_type": "C",
+    "topic": "velocidades_circulacion_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 32 RGCir (RD 1428/2003)",
+    "sign_id": null,
+    "question_text": "En una autopista de tres carriles en su sentido, ¿cuál de los siguientes vehículos NO puede usar el carril izquierdo (tercero)?",
+    "options": [
+      { "key": "A", "text": "Un camión de 5.500 kg de MMA." },
+      { "key": "B", "text": "Un turismo de 1.900 kg de MMA." },
+      { "key": "C", "text": "Una motocicleta de 1.000 cc." }
+    ],
+    "correct_key": "A",
+    "explanation": "Los camiones y furgones de más de 3.500 kg de MMA y los conjuntos de vehículos de más de 7 m tienen prohibido usar el tercer o sucesivos carriles por la izquierda.",
+    "mnemonic_trick": "Camión >3,5 t o conjunto >7 m: solo carril derecho e inmediato.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-VC-006",
+    "license_type": "C",
+    "topic": "velocidades_circulacion_c",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "Art. 20 RGCir (RD 1428/2003)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la tasa máxima de alcohol en aire espirado permitida para un conductor de camión de más de 3.500 kg?",
+    "options": [
+      { "key": "A", "text": "0,25 mg/l." },
+      { "key": "B", "text": "0,15 mg/l (0,30 g/l en sangre)." },
+      { "key": "C", "text": "0,05 mg/l." }
+    ],
+    "correct_key": "B",
+    "explanation": "Todo conductor de vehículo destinado al transporte de mercancías con MMA superior a 3.500 kg está sujeto a la tasa profesional de 0,15 mg/l en aire espirado (0,30 g/l en sangre).",
+    "mnemonic_trick": "Camión >3,5 t = tasa profesional 0,15 mg/l aire.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-VC-007",
+    "license_type": "C",
+    "topic": "velocidades_circulacion_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo XI RGVeh (Panel ADR)",
+    "sign_id": "adr_naranja",
+    "question_text": "En un panel naranja ADR de mercancías peligrosas con el número de peligro «X336» arriba, ¿qué significa la letra «X»?",
+    "options": [
+      { "key": "A", "text": "Que la materia reacciona peligrosamente con el agua." },
+      { "key": "B", "text": "Que es un residuo reciclable." },
+      { "key": "C", "text": "Que solo puede transportarse de noche." }
+    ],
+    "correct_key": "A",
+    "explanation": "La letra «X» delante del número de identificación de peligro (HIN) advierte de que la sustancia reacciona peligrosamente con el agua y está prohibido usar agua para apagar incendios sin autorización experta.",
+    "mnemonic_trick": "X en el panel naranja = NO echar agua.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-VC-008",
+    "license_type": "C",
+    "topic": "velocidades_circulacion_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 151 RGCir / R-107",
+    "sign_id": null,
+    "question_text": "Si en un túnel existe señalización que prohíbe la entrada a vehículos de mercancías de más de 3.500 kg, ¿afecta a un camión vacío de 7.500 kg de MMA?",
+    "options": [
+      { "key": "A", "text": "No, si va descargado." },
+      { "key": "B", "text": "Sí, porque la señal de camión con cifra limita la MMA documental." },
+      { "key": "C", "text": "Solo si lleva remolque." }
+    ],
+    "correct_key": "B",
+    "explanation": "La prohibición R-107/R-201 con pictograma de camión se refiere a la MMA del permiso/ficha técnica, aunque el vehículo circule en vacío.",
+    "mnemonic_trick": "Silueta de camión = MMA de papeles aunque vayas vacío.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-VC-009",
+    "license_type": "C",
+    "topic": "velocidades_circulacion_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 50 RGCir y Limitador de velocidad",
+    "sign_id": null,
+    "question_text": "¿A qué velocidad máxima debe estar tarado el limitador de velocidad obligatorio en camiones de más de 3.500 kg?",
+    "options": [
+      { "key": "A", "text": "85 km/h." },
+      { "key": "B", "text": "90 km/h." },
+      { "key": "C", "text": "100 km/h." }
+    ],
+    "correct_key": "B",
+    "explanation": "Los vehículos de categoría N2 (>3,5 t hasta 12 t) y N3 (>12 t) deben incorporar un dispositivo limitador tarado para que no superen 90 km/h (los autobuses a 100 km/h).",
+    "mnemonic_trick": "Limitador: camiones 90 · autobuses 100.",
+    "content_version": "2026.12.1"
+  },
+
+  {
+    "id": "C-MEC-001",
+    "license_type": "C",
+    "topic": "mecanica_itv_seguridad_c",
+    "is_trap": true,
+    "is_update_2026": false,
+    "law_ref": "RD 920/2017 (ITV pesados)",
+    "sign_id": null,
+    "question_text": "Un camión rígido de 16.000 kg de MMA con 11 años de antigüedad, ¿con qué frecuencia debe pasar la ITV?",
+    "options": [
+      { "key": "A", "text": "Anualmente." },
+      { "key": "B", "text": "Cada 6 meses (semestralmente)." },
+      { "key": "C", "text": "Cada 2 años." }
+    ],
+    "correct_key": "B",
+    "explanation": "Los vehículos de mercancías de más de 3.500 kg pasan la ITV anualmente hasta cumplir los 10 años, y semestralmente a partir de los 10 años.",
+    "mnemonic_trick": "Camión >3,5 t: anual hasta 10 años → cada 6 meses después.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MEC-002",
+    "license_type": "C",
+    "topic": "mecanica_itv_seguridad_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mecánica vehículo pesado",
+    "sign_id": null,
+    "question_text": "¿Cuál es la principal ventaja de utilizar un ralentizador (freno motor, retardador hidráulico o eléctrico) al bajar un puerto prolongado?",
+    "options": [
+      { "key": "A", "text": "Evita el sobrecalentamiento y fatiga (efecto fading) de los frenos de servicio." },
+      { "key": "B", "text": "Sustituye al freno de estacionamiento." },
+      { "key": "C", "text": "Aumenta la presión de los neumáticos." }
+    ],
+    "correct_key": "A",
+    "explanation": "Los ralentizadores ayudan a retener el vehículo en descensos largos reduciendo el uso de las zapatas/pastillas del freno de servicio y previniendo el efecto fading por calor.",
+    "mnemonic_trick": "Ralentizador = salva los frenos de disco/tambor en bajadas.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MEC-003",
+    "license_type": "C",
+    "topic": "mecanica_itv_seguridad_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo III RGCon / Seguridad",
+    "sign_id": null,
+    "question_text": "En un camión de más de 3.500 kg, ¿es obligatorio llevar extintor a bordo?",
+    "options": [
+      { "key": "A", "text": "Sí, homologado, en vigor y adecuado a la MMA del vehículo." },
+      { "key": "B", "text": "Solo si transporta mercancías peligrosas." },
+      { "key": "C", "text": "No es obligatorio en ningún camión rígido." }
+    ],
+    "correct_key": "A",
+    "explanation": "Los vehículos de mercancías de más de 3.500 kg deben llevar un equipo de extinción adecuado a su masa máxima autorizada (además de V-16 conectada y chalecos).",
+    "mnemonic_trick": "Camión >3,5 t siempre con extintor revisado.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MEC-004",
+    "license_type": "C",
+    "topic": "mecanica_itv_seguridad_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mantenimiento / AdBlue",
+    "sign_id": null,
+    "question_text": "¿Qué función cumple el aditivo AdBlue en un camión diésel Euro VI con sistema SCR?",
+    "options": [
+      { "key": "A", "text": "Aumenta el octanaje del gasoil." },
+      { "key": "B", "text": "Reduce las emisiones de óxidos de nitrógeno (NOx) en el catalizador SCR." },
+      { "key": "C", "text": "Lubrica los cilindros del motor." }
+    ],
+    "correct_key": "B",
+    "explanation": "El AdBlue (disolución de urea al 32,5% en agua desmineralizada) se inyecta en el escape para transformar los NOx en nitrógeno y vapor de agua.",
+    "mnemonic_trick": "AdBlue = urea que neutraliza NOx (nunca se echa al depósito de gasoil).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MEC-005",
+    "license_type": "C",
+    "topic": "mecanica_itv_seguridad_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 12 RD 818/2009 (RGCon)",
+    "sign_id": null,
+    "question_text": "¿Cada cuántos años debe renovarse el permiso de la clase C antes y después de los 65 años?",
+    "options": [
+      { "key": "A", "text": "Cada 10 años hasta los 65 y cada 5 después." },
+      { "key": "B", "text": "Cada 5 años hasta los 65 y cada 3 años a partir de los 65." },
+      { "key": "C", "text": "Cada 2 años desde los 50." }
+    ],
+    "correct_key": "B",
+    "explanation": "Los permisos profesionales del Grupo 2 (C, C+E, D, etc.) se renuevan cada 5 años hasta los 65 años y cada 3 años a partir de los 65.",
+    "mnemonic_trick": "Profesionales: 5 años (<65) y 3 años (≥65).",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MEC-006",
+    "license_type": "C",
+    "topic": "mecanica_itv_seguridad_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Mecánica / Refrigeración",
+    "sign_id": null,
+    "question_text": "¿Qué consecuencias tiene un exceso de presión en un neumático de camión?",
+    "options": [
+      { "key": "A", "text": "Desgaste acelerado en el centro de la banda de rodadura y menor adherencia." },
+      { "key": "B", "text": "Desgaste exclusivo en los bordes externos (hombros)." },
+      { "key": "C", "text": "Aumento de la superficie de contacto." }
+    ],
+    "correct_key": "A",
+    "explanation": "La sobrepresión abomba el neumático desgastando la parte central y restando superficie de apoyo; la baja presión desgasta ambos hombros y eleva calor y consumo.",
+    "mnemonic_trick": "Mucha presión = gasta el centro; poca presión = gasta los bordes.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MEC-007",
+    "license_type": "C",
+    "topic": "mecanica_itv_seguridad_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo V RGCon (Maniobras C)",
+    "sign_id": null,
+    "question_text": "En el examen de circuito cerrado (pista) del permiso C, ¿cuáles son las tres maniobras oficiales obligatorias?",
+    "options": [
+      { "key": "A", "text": "G (marcha atrás recta y curva), I (estacionamiento en línea) y K (aproximación a muelle)." },
+      { "key": "B", "text": "G, K y M (enganche)." },
+      { "key": "C", "text": "Frenado de emergencia y zigzag." }
+    ],
+    "correct_key": "A",
+    "explanation": "Las maniobras del permiso C son G, I y K. La maniobra M (acoplamiento y desacoplamiento) pertenece al permiso C+E.",
+    "mnemonic_trick": "C = G-I-K · C+E = G-K-M.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MEC-008",
+    "license_type": "C",
+    "topic": "mecanica_itv_seguridad_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo XI RGVeh (Calzos)",
+    "sign_id": null,
+    "question_text": "Al estacionar un camión pesado en una pendiente muy pronunciada, además del freno de estacionamiento, ¿qué elemento debe emplearse?",
+    "options": [
+      { "key": "A", "text": "Dejar las luces de cruce encendidas." },
+      { "key": "B", "text": "Calzos reglamentarios bajo las ruedas (o apoyo seguro contra bordillo si no dispone)." },
+      { "key": "C", "text": "Girar las ruedas alejándolas del bordillo siempre." }
+    ],
+    "correct_key": "B",
+    "explanation": "Los vehículos de más de 3.500 kg (y conjuntos) deben llevar al menos un calzo reglamentario para asegurar la inmovilización en pendientes pronunciadas.",
+    "mnemonic_trick": "Pendiente fuerte en camión = freno de mano + calzo + primera/marcha atrás.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-MEC-009",
+    "license_type": "C",
+    "topic": "mecanica_itv_seguridad_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Neumáticos",
+    "sign_id": null,
+    "question_text": "¿Qué ocurre en un neumático de camión si la presión de inflado es inferior a la recomendada por el fabricante?",
+    "options": [
+      { "key": "A", "text": "Aumenta la temperatura interna, el consumo y el riesgo de reventón." },
+      { "key": "B", "text": "Disminuye el consumo de combustible." },
+      { "key": "C", "text": "El desgaste es únicamente en el centro." }
+    ],
+    "correct_key": "A",
+    "explanation": "La falta de presión provoca deformaciones excesivas en los flancos, sobrecalentamiento peligroso, mayor desgaste lateral y alto consumo de carburante.",
+    "mnemonic_trick": "Rueda floja = flanco caliente = peligro de reventón.",
+    "content_version": "2026.12.1"
+  },
+
+  {
+    "id": "C-EST-001",
+    "license_type": "C",
+    "topic": "estiba_carga_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 563/2017 (Estiba de carga)",
+    "sign_id": null,
+    "question_text": "¿Cuál es la ubicación óptima del centro de gravedad de la carga en un camión rígido?",
+    "options": [
+      { "key": "A", "text": "Lo más alto posible y pegado a las puertas traseras." },
+      { "key": "B", "text": "Lo más bajo posible y centrado entre los ejes para repartir el peso." },
+      { "key": "C", "text": "Concentrado sobre el voladizo delantero." }
+    ],
+    "correct_key": "B",
+    "explanation": "Situar las piezas pesadas abajo y bien centradas mejora la estabilidad en curva, evita vuelcos y garantiza frenada y dirección equilibradas.",
+    "mnemonic_trick": "Peso abajo y centrado: estabilidad garantizada.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-EST-002",
+    "license_type": "C",
+    "topic": "estiba_carga_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 563/2017 (Norma EN 12195-1)",
+    "sign_id": null,
+    "question_text": "Según las reglas físicas de estiba en carretera, ¿hacia qué dirección debe retener el amarre una fuerza equivalente al menos al 80% del peso de la carga?",
+    "options": [
+      { "key": "A", "text": "Hacia delante (en frenada)." },
+      { "key": "B", "text": "Hacia atrás (en aceleración)." },
+      { "key": "C", "text": "Hacia los laterales." }
+    ],
+    "correct_key": "A",
+    "explanation": "La norma europea de estiba exige soportar al menos el 80% del peso de la carga hacia delante (frenadas fuertes), y el 50% hacia atrás y hacia cada lateral.",
+    "mnemonic_trick": "Regla 80-50-50: 80% delante, 50% atrás, 50% lados.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-EST-003",
+    "license_type": "C",
+    "topic": "estiba_carga_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 14 RGCir (RD 1428/2003)",
+    "sign_id": null,
+    "question_text": "Cuando se transportan materiales a granel que puedan levantar polvo o desprenderse (arena, escombro, gravilla), ¿qué es obligatorio?",
+    "options": [
+      { "key": "A", "text": "Circular por debajo de 60 km/h sin tapar la caja." },
+      { "key": "B", "text": "Cubrir totalmente y de forma eficaz la carga con una lona o toldo adecuado." },
+      { "key": "C", "text": "Humectar solo la parte trasera." }
+    ],
+    "correct_key": "B",
+    "explanation": "El Art. 14 RGCir obliga a cubrir de forma eficaz toda carga capaz de producir polvo, caer o desplazarse durante el transporte.",
+    "mnemonic_trick": "Polvo o granel = lona siempre bien sujeta.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-EST-004",
+    "license_type": "C",
+    "topic": "estiba_carga_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Física de la carga / Cisternas",
+    "sign_id": null,
+    "question_text": "¿Qué provoca el llamado «efecto ola» en un camión cisterna parcialmente lleno?",
+    "options": [
+      { "key": "A", "text": "Desplazamiento del líquido que empuja al vehículo al frenar, acelerar o tomar curvas, elevando el riesgo de vuelco." },
+      { "key": "B", "text": "Un menor consumo de combustible." },
+      { "key": "C", "text": "Mayor estabilidad lateral." }
+    ],
+    "correct_key": "A",
+    "explanation": "Si la cisterna no está compartimentada con mamparas/rompeolas ni casi llena o vacía, el oleaje interno desplaza violentamente el centro de gravedad.",
+    "mnemonic_trick": "Cisterna a medias sin rompeolas = peligro máximo de oleaje y vuelco.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-EST-005",
+    "license_type": "C",
+    "topic": "estiba_carga_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Anexo IX RGVeh / Carta de porte",
+    "sign_id": null,
+    "question_text": "¿Qué es la carga útil máxima de un camión?",
+    "options": [
+      { "key": "A", "text": "La diferencia entre la MMA y la Tara (MMA − Tara)." },
+      { "key": "B", "text": "La suma de la MMA y la Tara." },
+      { "key": "C", "text": "El peso de la cabina vacía." }
+    ],
+    "correct_key": "A",
+    "explanation": "La carga útil se calcula restando la masa en orden de marcha / Tara del vehículo a la Masa Máxima Autorizada (MMA).",
+    "mnemonic_trick": "Carga útil = MMA − Tara.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-EST-006",
+    "license_type": "C",
+    "topic": "estiba_carga_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "RD 563/2017 (Amarres)",
+    "sign_id": null,
+    "question_text": "En el amarre por fricción (trincaje superior), ¿qué efecto se busca al colocar alfombrillas antideslizantes bajo los palés?",
+    "options": [
+      { "key": "A", "text": "Aumentar el coeficiente de rozamiento y reducir el número de cinchas necesarias." },
+      { "key": "B", "text": "Hacer que la carga deslice más rápido en la descarga." },
+      { "key": "C", "text": "Sustituir completamente las eslingas." }
+    ],
+    "correct_key": "A",
+    "explanation": "Las alfombrillas antideslizantes multiplican el rozamiento entre carga y plataforma, reduciendo el esfuerzo de trincaje (pero nunca eliminan la necesidad de amarrar).",
+    "mnemonic_trick": "Alfombrilla = más agarre, menos cinchas, pero nunca cero cinchas.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-EST-007",
+    "license_type": "C",
+    "topic": "estiba_carga_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Ley de Contrato de Transporte",
+    "sign_id": null,
+    "question_text": "En el transporte de mercancías por carretera de carga completa, ¿quién realiza como norma general las operaciones de estiba y carga salvo pacto previo?",
+    "options": [
+      { "key": "A", "text": "El cargador (o expedidor), supervisando la seguridad el transportista." },
+      { "key": "B", "text": "El destinatario final en origen." },
+      { "key": "C", "text": "Los agentes de tráfico." }
+    ],
+    "correct_key": "A",
+    "explanation": "En régimen general de carga completa, la carga y estiba corresponden al cargador y la descarga al destinatario, salvo pacto expreso (en paquetería suele corresponder al porteador). En España está prohibida con carácter general la carga/descarga por el conductor en vehículos >7,5 t salvo excepciones.",
+    "mnemonic_trick": "Carga completa = carga el cargador, descarga el destinatario.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-EST-008",
+    "license_type": "C",
+    "topic": "estiba_carga_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Art. 14 RGCir (Señalización)",
+    "sign_id": null,
+    "question_text": "¿Qué debe evitarse siempre al colocar la carga en un vehículo comercial?",
+    "options": [
+      { "key": "A", "text": "Ocultar los dispositivos de alumbrado, las placas de matrícula o las advertencias luminosas." },
+      { "key": "B", "text": "Usar cinchas con etiqueta azul EN 12195-2." },
+      { "key": "C", "text": "Apoyar la carga contra la cabecera delantera homologada." }
+    ],
+    "correct_key": "A",
+    "explanation": "La carga no puede tapar luces, matrículas ni placas obligatorias, ni arrastrar, caer, producir ruido evitable o comprometer la estabilidad.",
+    "mnemonic_trick": "Nunca tapes luces ni matrículas ni dejes huecos sin asegurar.",
+    "content_version": "2026.12.1"
+  },
+  {
+    "id": "C-EST-009",
+    "license_type": "C",
+    "topic": "estiba_carga_c",
+    "is_trap": false,
+    "is_update_2026": false,
+    "law_ref": "Seguridad / Carga pesada",
+    "sign_id": null,
+    "question_text": "¿Qué riesgo produce concentrar demasiada carga en la parte trasera (sobre el voladizo posterior) de un camión rígido?",
+    "options": [
+      { "key": "A", "text": "Aligera el eje delantero, perdiendo capacidad de dirección y elevando el haz de las luces." },
+      { "key": "B", "text": "Mejora el agarre de las ruedas directrices." },
+      { "key": "C", "text": "Disminuye la distancia de frenado." }
+    ],
+    "correct_key": "A",
+    "explanation": "Exceder el peso atrás actúa como palanca, levantando el eje delantero (pérdida de dirección y frenada delante) y deslumbrando a los vehículos que vienen de frente.",
+    "mnemonic_trick": "Peso atrás = morro arriba = pierdes dirección y deslumbras.",
+    "content_version": "2026.12.1"
+  }
+]
