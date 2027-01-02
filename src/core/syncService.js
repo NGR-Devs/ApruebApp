@@ -125,6 +125,9 @@ export async function syncBanksFromGitHub({
         tagName,
         apkUrl: apkAsset?.browser_download_url || release.html_url || GITHUB_RELEASES_URL,
         releaseUrl: release.html_url || GITHUB_RELEASES_URL,
+        ...(typeof apkAsset?.size === 'number' && apkAsset.size > 0
+          ? { bytes: apkAsset.size }
+          : {}),
       }
     : { available: false, version: currentAppVersion };
 
@@ -181,6 +184,24 @@ export async function syncBanksFromGitHub({
       updated: [],
       appUpdate,
     };
+  }
+
+  if (appUpdate.available && remoteManifest?.apk && typeof remoteManifest.apk === 'object') {
+    const apkMeta = remoteManifest.apk;
+    const metaVersion =
+      typeof apkMeta.version === 'string' ? apkMeta.version.replace(/^v/i, '').trim() : '';
+    const versionMatches = !metaVersion || metaVersion === appUpdate.version;
+    if (versionMatches) {
+      if (typeof apkMeta.sha256 === 'string' && /^[a-f0-9]{64}$/i.test(apkMeta.sha256.trim())) {
+        appUpdate.sha256 = apkMeta.sha256.trim().toLowerCase();
+      }
+      if (typeof apkMeta.bytes === 'number' && apkMeta.bytes > 0) {
+        appUpdate.bytes = apkMeta.bytes;
+      }
+      if (typeof apkMeta.signed_release === 'boolean') {
+        appUpdate.signedRelease = apkMeta.signed_release;
+      }
+    }
   }
 
   const localManifest = (await getManifest()) || { schema_version: '0.0.0', assets: {} };

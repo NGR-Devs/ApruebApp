@@ -1,4 +1,4 @@
--keepclassmembers class dev.ngr.apruebapp.MainActivity$ThemeBridge {
+-keepclassmembers class dev.ngr.apruebapp.** {
     @android.webkit.JavascriptInterface <methods>;
 }
 -keepattributes JavascriptInterface

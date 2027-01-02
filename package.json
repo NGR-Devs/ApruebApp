@@ -1,6 +1,6 @@
 {
   "name": "apruebapp",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "private": true,
   "type": "module",
   "description": "Aplicación web PWA y Android offline-first para preparar el teórico de conducir en España (B, C, C+E y CAP).",

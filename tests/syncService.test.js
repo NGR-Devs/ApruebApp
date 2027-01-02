@@ -142,4 +142,96 @@ describe('syncBanksFromGitHub', () => {
     expect(res.status).toBe('checksum_error');
     expect(res.updated).toEqual([]);
   });
+
+  it('propagates apk sha256, bytes and signed_release from manifest.json when versions match', async () => {
+    const apkHash = sha256('fake-apk-binary');
+    const manifestWithApk = {
+      ...baseManifest,
+      apk: {
+        file: 'ApruebApp.apk',
+        version: '1.2.2',
+        tag: 'v1.2.2',
+        sha256: apkHash.toUpperCase(),
+        bytes: 3123456,
+        signed_release: true,
+      },
+    };
+
+    const fetchFn = async (url) => {
+      if (url.includes('/releases/latest')) {
+        return makeResponse({
+          tag_name: 'v1.2.2',
+          html_url: 'https://github.com/NGR-Devs/ApruebApp/releases/tag/v1.2.2',
+          assets: [
+            {
+              name: 'ApruebApp.apk',
+              size: 3120000,
+              browser_download_url: 'https://github.com/NGR-Devs/ApruebApp/releases/download/v1.2.2/ApruebApp.apk',
+            },
+            {
+              name: 'manifest.json',
+              browser_download_url: 'https://github.com/NGR-Devs/ApruebApp/releases/download/v1.2.2/manifest.json',
+            },
+          ],
+        });
+      }
+      if (url.endsWith('/manifest.json')) return makeResponse(manifestWithApk);
+      throw new Error(`Unexpected URL: ${url}`);
+    };
+
+    const res = await syncBanksFromGitHub({ fetchFn, currentAppVersion: '1.2.1' });
+    expect(res.status).toBe('app_update_available');
+    expect(res.appUpdate).toEqual({
+      available: true,
+      version: '1.2.2',
+      tagName: 'v1.2.2',
+      apkUrl: 'https://github.com/NGR-Devs/ApruebApp/releases/download/v1.2.2/ApruebApp.apk',
+      releaseUrl: 'https://github.com/NGR-Devs/ApruebApp/releases/tag/v1.2.2',
+      bytes: 3123456,
+      sha256: apkHash,
+      signedRelease: true,
+    });
+  });
+
+  it('ignores manifest apk sha256 when manifest apk version does not match release tag', async () => {
+    const manifestWrongApk = {
+      ...baseManifest,
+      apk: {
+        file: 'ApruebApp.apk',
+        version: '1.2.0',
+        tag: 'v1.2.0',
+        sha256: sha256('old-apk'),
+        bytes: 2999999,
+        signed_release: false,
+      },
+    };
+
+    const fetchFn = async (url) => {
+      if (url.includes('/releases/latest')) {
+        return makeResponse({
+          tag_name: 'v1.2.2',
+          html_url: 'https://github.com/NGR-Devs/ApruebApp/releases/tag/v1.2.2',
+          assets: [
+            {
+              name: 'ApruebApp.apk',
+              size: 3120000,
+              browser_download_url: 'https://github.com/NGR-Devs/ApruebApp/releases/download/v1.2.2/ApruebApp.apk',
+            },
+            {
+              name: 'manifest.json',
+              browser_download_url: 'https://github.com/NGR-Devs/ApruebApp/releases/download/v1.2.2/manifest.json',
+            },
+          ],
+        });
+      }
+      if (url.endsWith('/manifest.json')) return makeResponse(manifestWrongApk);
+      throw new Error(`Unexpected URL: ${url}`);
+    };
+
+    const res = await syncBanksFromGitHub({ fetchFn, currentAppVersion: '1.2.1' });
+    expect(res.status).toBe('app_update_available');
+    expect(res.appUpdate.sha256).toBeUndefined();
+    expect(res.appUpdate.signedRelease).toBeUndefined();
+    expect(res.appUpdate.bytes).toBe(3120000);
+  });
 });

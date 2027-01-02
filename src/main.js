@@ -2,7 +2,7 @@ import './styles/tokens.css';
 import './styles/base.css';
 import './styles/components.css';
 
-import { LICENSE_META, LICENSE_ORDER } from './core/config.js';
+import { APP_VERSION, LICENSE_META, LICENSE_ORDER } from './core/config.js';
 import {
   exportProgress,
   getManifest,
@@ -58,8 +58,19 @@ const state = {
   syncing: false,
   syncStatusText: '',
   availableAppUpdate: null,
+  apkUpdateState: null,
   installPromptEvent: null,
 };
+
+function getInstalledAppVersion() {
+  try {
+    const nativeVer = window.ApruebAppAndroid?.getAppVersionName?.();
+    if (typeof nativeVer === 'string' && nativeVer.trim()) return nativeVer.trim();
+  } catch {
+    // Fallback to bundled APP_VERSION
+  }
+  return APP_VERSION;
+}
 
 let timerInterval = null;
 let ignoreNextHashChange = false;
@@ -368,7 +379,9 @@ const actions = {
     state.syncStatusText = 'Comprobando…';
     render();
     try {
+      const prevVersion = state.availableAppUpdate?.version || null;
       const res = await syncBanksFromGitHub({
+        currentAppVersion: getInstalledAppVersion(),
         onProgress: (msg) => {
           state.syncStatusText = msg;
           render();
@@ -376,6 +389,9 @@ const actions = {
       });
       state.syncStatusText = res.message;
       state.availableAppUpdate = res.appUpdate?.available ? res.appUpdate : null;
+      if (!state.availableAppUpdate || state.availableAppUpdate.version !== prevVersion) {
+        state.apkUpdateState = null;
+      }
       if (res.status === 'updated' && res.downloadedBanks) {
         for (const [k, list] of Object.entries(res.downloadedBanks)) {
           state.banks[k] = list;
@@ -390,6 +406,45 @@ const actions = {
     } finally {
       state.syncing = false;
       render();
+    }
+  },
+  startApkUpdate() {
+    const upd = state.availableAppUpdate;
+    if (!upd?.available) return;
+    if (
+      !window.ApruebAppAndroid ||
+      typeof window.ApruebAppAndroid.startApkUpdate !== 'function'
+    ) {
+      window.open(upd.apkUrl, '_blank', 'noopener,noreferrer');
+      return;
+    }
+    state.apkUpdateState = {
+      stage: 'starting',
+      version: upd.version,
+      progress: 0,
+      downloadedBytes: 0,
+      totalBytes: upd.bytes || 0,
+      message: `Preparando descarga de ApruebApp v${upd.version}…`,
+    };
+    render();
+    try {
+      window.ApruebAppAndroid.startApkUpdate(upd.apkUrl, upd.sha256 || '', upd.version);
+    } catch (err) {
+      state.apkUpdateState = {
+        stage: 'error',
+        version: upd.version,
+        progress: -1,
+        message: `No se pudo iniciar la actualización nativa: ${err?.message || 'error interno'}.`,
+      };
+      render();
+      showToast(state.apkUpdateState.message);
+    }
+  },
+  cancelApkUpdate() {
+    try {
+      window.ApruebAppAndroid?.cancelApkUpdate?.();
+    } catch {
+      // Ignore bridge cancellation errors
     }
   },
   async exportData() {
@@ -668,6 +723,43 @@ window.__apruebappHandleBack = () => {
     return true;
   }
   return false;
+};
+
+// Native Android APK self-updater event bridge
+window.__apruebappUpdateEvent = (ev) => {
+  if (!ev || typeof ev !== 'object') return;
+  state.apkUpdateState = ev;
+  if (ev.stage === 'downloading') {
+    const fillEl = document.getElementById('apk-update-progress-fill');
+    const statusEl = document.getElementById('apk-update-status');
+    if (fillEl && statusEl) {
+      if (typeof ev.progress === 'number' && ev.progress >= 0) {
+        fillEl.classList.remove('indeterminate');
+        fillEl.style.width = `${Math.min(100, Math.max(0, ev.progress))}%`;
+        fillEl.parentElement?.setAttribute('aria-valuenow', String(Math.min(100, Math.max(0, ev.progress))));
+      } else {
+        fillEl.classList.add('indeterminate');
+        fillEl.style.width = '40%';
+        fillEl.parentElement?.removeAttribute('aria-valuenow');
+      }
+      statusEl.textContent = ev.message || 'Descargando actualización…';
+      return;
+    }
+  }
+  render();
+  if (
+    ev.message &&
+    [
+      'permission_required',
+      'permission_denied',
+      'installing',
+      'signature_mismatch',
+      'cancelled',
+      'error',
+    ].includes(ev.stage)
+  ) {
+    showToast(ev.message);
+  }
 };
 
 // Browser Back / Forward handling (fixes getting trapped inside an active exam)

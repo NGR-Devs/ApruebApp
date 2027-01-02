@@ -45,6 +45,10 @@ jobs:
           if [ -n "$KEYSTORE_BASE64" ]; then
             echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
             echo "KEYSTORE_FILE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+            echo "APK_SIGNED_RELEASE=true" >> "$GITHUB_ENV"
+          else
+            echo "APK_SIGNED_RELEASE=false" >> "$GITHUB_ENV"
+            echo "::warning::KEYSTORE_BASE64 no está configurado: la APK se firmará con una clave debug efímera y Android no permitirá actualizarla encima en futuras releases."
           fi
 
       - name: Build lightweight Android APK (no Gradle cache)
@@ -67,6 +71,7 @@ jobs:
           cp android/app/build/outputs/apk/release/app-release.apk "release-assets/ApruebApp-${TAG}.apk"
           cp android/app/build/outputs/apk/release/app-release.apk "release-assets/ApruebApp.apk"
           cp public/data/manifest.json release-assets/
+          node scripts/attach-apk-manifest.mjs release-assets/manifest.json release-assets/ApruebApp.apk "${TAG}" "${APK_SIGNED_RELEASE:-false}"
           cp public/data/questions_*.json release-assets/
           cp public/data/senales_espana_2025.json release-assets/
           echo "RELEASE_TAG=${TAG}" >> "$GITHUB_ENV"

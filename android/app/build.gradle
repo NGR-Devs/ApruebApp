@@ -13,8 +13,8 @@ android {
         applicationId "dev.ngr.apruebapp"
         minSdk 24
         targetSdk 35
-        versionCode 4
-        versionName "1.2.1"
+        versionCode 5
+        versionName "1.2.2"
     }
 
     signingConfigs {
@@ -51,5 +51,6 @@ android {
 }
 
 dependencies {
+    implementation 'androidx.core:core:1.13.1'
     implementation 'androidx.webkit:webkit:1.12.1'
 }

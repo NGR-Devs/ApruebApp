@@ -505,6 +505,19 @@
   background: var(--danger);
 }
 
+.progress-fill.indeterminate {
+  animation: progress-indeterminate 1.25s ease-in-out infinite;
+}
+
+@keyframes progress-indeterminate {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(260%);
+  }
+}
+
 /* Exam interface */
 .exam-header {
   display: flex;
@@ -1013,6 +1026,16 @@
   background: var(--ok-soft);
   border-color: transparent;
   color: var(--text);
+}
+
+.apk-update-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.apk-update-panel .progress-bar {
+  border: 1px solid var(--border);
 }
 
 /* Toast notification */

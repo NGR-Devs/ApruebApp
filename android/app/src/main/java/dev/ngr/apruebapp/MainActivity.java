@@ -22,6 +22,7 @@ import android.widget.FrameLayout;
 import android.window.OnBackInvokedCallback;
 import android.window.OnBackInvokedDispatcher;
 import androidx.webkit.WebViewAssetLoader;
+import org.json.JSONObject;
 
 public class MainActivity extends Activity {
 
@@ -29,12 +30,15 @@ public class MainActivity extends Activity {
     private static final String START_URL = "https://" + ASSET_HOST + "/assets/www/index.html";
 
     private WebView webView;
+    private AppUpdater appUpdater;
     private OnBackInvokedCallback backCallback;
 
     @SuppressLint("SetJavaScriptEnabled")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
+        appUpdater = new AppUpdater(this, this::dispatchUpdateEvent);
 
         FrameLayout root = new FrameLayout(this);
         root.setBackgroundColor(Color.parseColor("#F7F6F2"));
@@ -75,7 +79,7 @@ public class MainActivity extends Activity {
         settings.setAllowContentAccess(false);
         settings.setCacheMode(WebSettings.LOAD_DEFAULT);
 
-        webView.addJavascriptInterface(new ThemeBridge(root), "ApruebAppAndroid");
+        webView.addJavascriptInterface(new AndroidBridge(root), "ApruebAppAndroid");
         webView.setWebChromeClient(new WebChromeClient());
 
         webView.setWebViewClient(new WebViewClient() {
@@ -112,7 +116,19 @@ public class MainActivity extends Activity {
             webView.restoreState(savedInstanceState);
         } else {
             webView.loadUrl(START_URL);
+            appUpdater.handleStartupCacheAndPendingInstall();
         }
+    }
+
+    private void dispatchUpdateEvent(JSONObject event) {
+        final String quotedPayload = JSONObject.quote(event.toString());
+        runOnUiThread(() -> {
+            if (webView == null || isFinishing() || isDestroyed()) return;
+            webView.evaluateJavascript(
+                    "window.__apruebappUpdateEvent && window.__apruebappUpdateEvent(JSON.parse("
+                            + quotedPayload + "));",
+                    null);
+        });
     }
 
     private void dispatchBackToWeb() {
@@ -127,6 +143,22 @@ public class MainActivity extends Activity {
                         runOnUiThread(this::finish);
                     }
                 });
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == AppUpdater.REQUEST_UNKNOWN_APP_SOURCES && appUpdater != null) {
+            appUpdater.onInstallPermissionReturn();
+        }
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (appUpdater != null) {
+            appUpdater.onInstallPermissionReturn();
+        }
     }
 
     @Override
@@ -159,6 +191,10 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        if (appUpdater != null) {
+            appUpdater.destroy();
+            appUpdater = null;
+        }
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && backCallback != null) {
             getOnBackInvokedDispatcher().unregisterOnBackInvokedCallback(backCallback);
             backCallback = null;
@@ -170,10 +206,10 @@ public class MainActivity extends Activity {
         super.onDestroy();
     }
 
-    private class ThemeBridge {
+    private class AndroidBridge {
         private final View rootView;
 
-        ThemeBridge(View rootView) {
+        AndroidBridge(View rootView) {
             this.rootView = rootView;
         }
 
@@ -208,6 +244,40 @@ public class MainActivity extends Activity {
                     // Ignore invalid color string
                 }
             });
+        }
+
+        @JavascriptInterface
+        public boolean canSelfUpdate() {
+            return true;
+        }
+
+        @JavascriptInterface
+        public String getAppVersionName() {
+            return appUpdater != null ? appUpdater.getInstalledVersionName() : "";
+        }
+
+        @JavascriptInterface
+        public long getAppVersionCode() {
+            return appUpdater != null ? appUpdater.getInstalledVersionCode() : 0L;
+        }
+
+        @JavascriptInterface
+        public boolean hasInstallPermission() {
+            return appUpdater != null && appUpdater.hasInstallPermission();
+        }
+
+        @JavascriptInterface
+        public void startApkUpdate(String apkUrl, String expectedSha256, String versionName) {
+            if (appUpdater != null) {
+                appUpdater.startUpdate(apkUrl, expectedSha256, versionName);
+            }
+        }
+
+        @JavascriptInterface
+        public void cancelApkUpdate() {
+            if (appUpdater != null) {
+                appUpdater.cancel();
+            }
         }
     }
 }

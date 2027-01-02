@@ -10,11 +10,145 @@ import { LEGAL_SOURCES } from '../data/studyGuides.js';
 import { getFontScale, getTheme } from './theme.js';
 import { escapeHtml } from './utils.js';
 
+function formatMb(bytes) {
+  if (typeof bytes !== 'number' || bytes <= 0) return '';
+  return `${(bytes / (1024 * 1024)).toFixed(1).replace('.', ',')} MB`;
+}
+
+function getInstalledAppVersion(isAndroid) {
+  if (isAndroid && typeof window.ApruebAppAndroid.getAppVersionName === 'function') {
+    try {
+      const nativeVersion = window.ApruebAppAndroid.getAppVersionName();
+      if (typeof nativeVersion === 'string' && nativeVersion.trim()) {
+        return nativeVersion.trim();
+      }
+    } catch {
+      // Fallback to bundled APP_VERSION
+    }
+  }
+  return APP_VERSION;
+}
+
+function renderApkUpdateBox(upd, updState, canNativeSelfUpdate) {
+  if (!upd?.available) return '';
+
+  const version = escapeHtml(upd.version);
+  const apkUrl = escapeHtml(upd.apkUrl);
+
+  if (!canNativeSelfUpdate) {
+    return `<div class="callout ok flex-between">
+      <div>
+        <strong>Nueva APK disponible: v${version}</strong>
+        <div class="xs muted">Actualiza la app para instalar las últimas mejoras y señales.</div>
+      </div>
+      <a class="btn btn-sm btn-primary" href="${apkUrl}" target="_blank" rel="noopener noreferrer">Descargar APK v${version}</a>
+    </div>`;
+  }
+
+  const stage = updState?.stage || 'idle';
+  const sizeLabel = formatMb(upd.bytes);
+  const integrityNote = upd.sha256 ? 'SHA-256 verificado' : 'verificación de firma';
+  const metaLabel = [sizeLabel, integrityNote].filter(Boolean).join(' · ');
+
+  if (stage === 'starting' || stage === 'downloading' || stage === 'verifying') {
+    const rawProgress = typeof updState?.progress === 'number' ? updState.progress : 0;
+    const isIndeterminate = stage === 'starting' || rawProgress < 0;
+    const barWidth = isIndeterminate ? 40 : Math.min(100, Math.max(0, rawProgress));
+    const statusText =
+      updState?.message ||
+      (stage === 'verifying'
+        ? 'Verificando integridad y firma de la APK…'
+        : 'Descargando actualización…');
+
+    return `<div class="callout apk-update-panel">
+      <div class="flex-between" style="gap:8px;flex-wrap:wrap;">
+        <strong>Actualizando a ApruebApp v${version}</strong>
+        <button type="button" class="btn btn-sm" data-action="cancel-apk-update" ${stage === 'verifying' ? 'disabled' : ''}>Cancelar</button>
+      </div>
+      <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" ${isIndeterminate ? '' : `aria-valuenow="${barWidth}"`}>
+        <div id="apk-update-progress-fill" class="progress-fill ${isIndeterminate ? 'indeterminate' : ''}" style="width:${barWidth}%;"></div>
+      </div>
+      <div id="apk-update-status" class="xs muted">${escapeHtml(statusText)}</div>
+    </div>`;
+  }
+
+  if (stage === 'permission_required' || stage === 'permission_denied') {
+    const statusText =
+      updState?.message ||
+      'Activa «Permitir desde esta fuente» en los ajustes de Android para completar la instalación.';
+    return `<div class="callout warn apk-update-panel">
+      <strong>Permiso necesario para instalar v${version}</strong>
+      <div class="xs">${escapeHtml(statusText)}</div>
+      <div class="flex-row" style="flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm btn-primary" data-action="install-apk-update">Reintentar instalación</button>
+      </div>
+    </div>`;
+  }
+
+  if (stage === 'installing') {
+    const statusText =
+      updState?.message || `Abriendo el instalador de Android para ApruebApp v${version}…`;
+    return `<div class="callout ok apk-update-panel">
+      <strong>Instalador de Android listo (v${version})</strong>
+      <div class="xs muted">${escapeHtml(statusText)}</div>
+      <div class="flex-row" style="flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm btn-primary" data-action="install-apk-update">Abrir instalador de nuevo</button>
+      </div>
+    </div>`;
+  }
+
+  if (stage === 'signature_mismatch') {
+    const statusText =
+      updState?.message ||
+      'La APK remota tiene una firma distinta a la instalada. Exporta tu progreso JSON, desinstala esta versión e instala la nueva una sola vez.';
+    return `<div class="callout warn apk-update-panel">
+      <strong>Firma incompatible con la versión instalada</strong>
+      <div class="xs">${escapeHtml(statusText)}</div>
+      <div class="flex-row" style="flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm btn-primary" data-action="export">Exportar respaldo JSON</button>
+        <a class="btn btn-sm" href="${apkUrl}" target="_blank" rel="noopener noreferrer">Descarga manual</a>
+      </div>
+    </div>`;
+  }
+
+  if (stage === 'error' || stage === 'cancelled') {
+    const statusText =
+      updState?.message ||
+      (stage === 'cancelled'
+        ? 'Descarga cancelada.'
+        : 'No se pudo completar la descarga de la actualización.');
+    return `<div class="callout warn apk-update-panel">
+      <strong>${stage === 'cancelled' ? 'Actualización cancelada' : 'Error al actualizar a v' + version}</strong>
+      <div class="xs">${escapeHtml(statusText)}</div>
+      <div class="flex-row" style="flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm btn-primary" data-action="install-apk-update">Reintentar descarga</button>
+        <a class="btn btn-sm" href="${apkUrl}" target="_blank" rel="noopener noreferrer">Descarga manual</a>
+      </div>
+    </div>`;
+  }
+
+  return `<div class="callout ok apk-update-panel">
+    <div class="flex-between" style="gap:12px;flex-wrap:wrap;">
+      <div>
+        <strong>Nueva APK disponible: v${version}</strong>
+        <div class="xs muted">Se descarga e instala dentro de la propia app (${escapeHtml(metaLabel)}).</div>
+      </div>
+      <button type="button" class="btn btn-sm btn-primary" data-action="install-apk-update">Descargar e instalar v${version}</button>
+    </div>
+  </div>`;
+}
+
 export function renderSettingsView(state, actions) {
   const theme = getTheme();
   const fontScale = getFontScale();
   const manifest = state.manifest || {};
   const isAndroid = Boolean(window.ApruebAppAndroid);
+  const canNativeSelfUpdate = Boolean(
+    isAndroid &&
+      typeof window.ApruebAppAndroid.canSelfUpdate === 'function' &&
+      window.ApruebAppAndroid.canSelfUpdate()
+  );
+  const installedAppVersion = getInstalledAppVersion(isAndroid);
 
   const container = document.createElement('div');
   container.className = 'stack-lg';
@@ -65,7 +199,7 @@ export function renderSettingsView(state, actions) {
         <div>
           <strong>Versión del banco local: v${escapeHtml(manifest.schema_version || DEFAULT_SCHEMA_VERSION)}</strong>
           <div class="xs muted">
-            ${escapeHtml(String(manifest.total_questions || 311))} preguntas · ${escapeHtml(String((state.signs || []).length))} señales RD 465/2025 · App v${APP_VERSION} · ${GITHUB_REPO}
+            ${escapeHtml(String(manifest.total_questions || 311))} preguntas · ${escapeHtml(String((state.signs || []).length))} señales RD 465/2025 · App v${escapeHtml(installedAppVersion)} · ${GITHUB_REPO}
           </div>
           ${state.syncStatusText ? `<div class="xs" style="margin-top:6px;color:var(--accent);font-weight:600;">${escapeHtml(state.syncStatusText)}</div>` : ''}
         </div>
@@ -73,17 +207,7 @@ export function renderSettingsView(state, actions) {
           ${state.syncing ? 'Comprobando…' : 'Buscar actualizaciones'}
         </button>
       </div>
-      ${
-        state.availableAppUpdate?.available
-          ? `<div class="callout ok flex-between">
-              <div>
-                <strong>Nueva APK disponible: v${escapeHtml(state.availableAppUpdate.version)}</strong>
-                <div class="xs muted">Actualiza la app para instalar las últimas mejoras y señales.</div>
-              </div>
-              <a class="btn btn-sm btn-primary" href="${escapeHtml(state.availableAppUpdate.apkUrl)}" target="_blank" rel="noopener noreferrer">Descargar APK v${escapeHtml(state.availableAppUpdate.version)}</a>
-            </div>`
-          : ''
-      }
+      ${renderApkUpdateBox(state.availableAppUpdate, state.apkUpdateState, canNativeSelfUpdate)}
       <div class="xs muted">
         Las actualizaciones validan integridad SHA-256 antes de guardarse y no borran tu historial ni tus rachas.
       </div>
@@ -121,11 +245,14 @@ export function renderSettingsView(state, actions) {
           : `<div class="setting-row">
               <div>
                 <strong>Aplicación Android</strong>
-                <div class="xs muted">Estás usando la versión APK nativa offline-first.</div>
+                <div class="xs muted">${canNativeSelfUpdate ? 'Actualizaciones integradas dentro de la app con descarga nativa e instalador directo.' : 'Estás usando la versión APK nativa offline-first.'}</div>
               </div>
               <div class="flex-row">
-                <span class="count-tag ok">v${APP_VERSION}</span>
-                <a class="btn btn-sm" href="${GITHUB_RELEASES_URL}" target="_blank" rel="noopener noreferrer">Releases</a>
+                <span class="count-tag ok">v${escapeHtml(installedAppVersion)}</span>
+                <button type="button" class="btn btn-sm" data-action="sync" ${state.syncing ? 'disabled' : ''}>
+                  ${state.syncing ? 'Comprobando…' : 'Buscar actualización'}
+                </button>
+                <a class="btn btn-sm" href="${GITHUB_RELEASES_URL}" target="_blank" rel="noopener noreferrer">Notas</a>
               </div>
             </div>`
       }
@@ -180,8 +307,18 @@ export function renderSettingsView(state, actions) {
   container.querySelectorAll('[data-font]').forEach((btn) => {
     btn.addEventListener('click', () => actions.setFontScale(btn.dataset.font));
   });
-  container.querySelector('[data-action="sync"]')?.addEventListener('click', actions.syncUpdates);
-  container.querySelector('[data-action="export"]')?.addEventListener('click', actions.exportData);
+  container.querySelectorAll('[data-action="sync"]').forEach((btn) => {
+    btn.addEventListener('click', actions.syncUpdates);
+  });
+  container.querySelectorAll('[data-action="export"]').forEach((btn) => {
+    btn.addEventListener('click', actions.exportData);
+  });
+  container.querySelectorAll('[data-action="install-apk-update"]').forEach((btn) => {
+    btn.addEventListener('click', actions.startApkUpdate);
+  });
+  container.querySelectorAll('[data-action="cancel-apk-update"]').forEach((btn) => {
+    btn.addEventListener('click', actions.cancelApkUpdate);
+  });
   container.querySelector('[data-action="import-file"]')?.addEventListener('change', (e) => {
     const file = e.target.files?.[0];
     if (file) actions.importData(file);
