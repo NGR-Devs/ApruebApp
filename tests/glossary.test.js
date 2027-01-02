@@ -54,4 +54,21 @@ describe('glossary', () => {
     // No match
     expect(filterGlossary('xyznonexistentterm999')).toEqual([]);
   });
+
+  it('matches lowercase, plural, and unaccented calzada, arcén, and tacógrafo', () => {
+    const out1 = enrichGlossaryTerms('En la calzada y el arcén, o varias calzadas y arcenes, y sin tilde en arcen.');
+    expect(out1).toContain('data-term="Calzada"');
+    expect(out1).toContain('data-term="Arcén"');
+    expect((out1.match(/data-term="Calzada"/g) || []).length).toBe(1);
+    expect((out1.match(/data-term="Arcén"/g) || []).length).toBe(1);
+
+    const out2 = enrichGlossaryTerms('El arcen derecho y el tacógrafo digital registran tiempos.');
+    expect(out2).toContain('data-term="Arcén"');
+    expect(out2).toContain('data-term="Tacógrafo"');
+
+    expect(findGlossaryEntry('calzada')?.term).toBe('Calzada');
+    expect(findGlossaryEntry('arcen')?.term).toBe('Arcén');
+    expect(findGlossaryEntry('arcén')?.term).toBe('Arcén');
+    expect(findGlossaryEntry('tacografo')?.term).toBe('Tacógrafo');
+  });
 });

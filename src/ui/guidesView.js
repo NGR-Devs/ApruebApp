@@ -11,6 +11,7 @@ import {
 } from '../data/studyGuides.js';
 import { enrichGlossaryTerms, filterGlossary } from '../data/glossary.js';
 import { DGT_MANEUVERS } from '../data/maneuvers.js';
+import { TRICK_SVGS } from '../data/trickIllustrations.js';
 import { evaluateTachograph, formatMinutes } from '../core/tachograph.js';
 import { ICONS, iconFor } from './icons.js';
 import { buildSignsCatalogElement } from './signsView.js';
@@ -25,9 +26,10 @@ const GUIDE_TABS = [
   { id: 'puntos', label: '5. Puntos', icon: 'star' },
   { id: 'adas', label: '6. ADAS', icon: 'radar' },
   { id: 'novedades', label: '7. Novedades 2026', icon: 'spark' },
-  { id: 'trucos', label: '8. 13 Trucos', icon: 'bulb' },
+  { id: 'trucos', label: '8. 24 Trucos', icon: 'bulb' },
   { id: 'pro', label: '9. C · C+E · CAP', icon: 'truck' },
   { id: 'tacografo', label: '10. Tacógrafo UE', icon: 'clock' },
+  { id: 'maniobras', label: '11. Maniobras DGT', icon: 'car' },
 ];
 
 const DEFAULT_TACHO = {
@@ -57,10 +59,14 @@ export function renderGuidesView(state, actions) {
     <div class="stack-sm">
       <h1>Temario ordenado por nivel</h1>
       <p class="small muted">De los conceptos básicos al nivel examen. Toca cualquier <span class="term-demo">sigla subrayada</span> para ver su explicación.</p>
-      <div class="tabs" id="guide-tabs" role="tablist" aria-label="Secciones del temario">
-        ${GUIDE_TABS.map(
-          (t) => `<button type="button" role="tab" aria-selected="${activeTab === t.id}" class="tab-btn ${activeTab === t.id ? 'active' : ''}" data-tab="${t.id}">${iconFor(t.icon)}<span>${escapeHtml(t.label)}</span></button>`
-        ).join('')}
+      <div class="tabs-wrap">
+        <button type="button" class="tabs-scroll-btn" data-tabs-scroll="-220" aria-label="Desplazar pestañas a la izquierda">‹</button>
+        <div class="tabs" id="guide-tabs" role="tablist" aria-label="Secciones del temario">
+          ${GUIDE_TABS.map(
+            (t) => `<button type="button" role="tab" aria-selected="${activeTab === t.id}" class="tab-btn ${activeTab === t.id ? 'active' : ''}" data-tab="${t.id}">${iconFor(t.icon)}<span>${escapeHtml(t.label)}</span></button>`
+          ).join('')}
+        </div>
+        <button type="button" class="tabs-scroll-btn" data-tabs-scroll="220" aria-label="Desplazar pestañas a la derecha">›</button>
       </div>
     </div>
     <div id="guide-panel" class="stack-md"></div>
@@ -256,15 +262,16 @@ export function renderGuidesView(state, actions) {
     `;
   } else if (activeTab === 'trucos') {
     panel.innerHTML = `
-      <p class="small muted">Reglas mnemotécnicas originales redactadas para memorizar los puntos que más se preguntan.</p>
+      <p class="small muted">24 reglas mnemotécnicas originales con apoyo visual para memorizar los puntos que más se preguntan en el examen.</p>
       <div class="trick-list">
         ${ORIGINAL_TRICKS.map(
           (tr) => `<article class="trick-card">
-            <div class="trick-num">${tr.n}</div>
-            <div class="stack-sm" style="gap:4px;">
+            <div class="trick-head">
+              <div class="trick-num">${tr.n}</div>
               <strong>${escapeHtml(tr.title)}</strong>
-              <p class="small muted">${enrichGlossaryTerms(tr.rule)}</p>
             </div>
+            ${TRICK_SVGS[tr.n] ? `<div class="trick-visual">${TRICK_SVGS[tr.n]}</div>` : ''}
+            <p class="small muted">${enrichGlossaryTerms(tr.rule)}</p>
           </article>`
         ).join('')}
       </div>
@@ -300,11 +307,11 @@ export function renderGuidesView(state, actions) {
               </div>
               <div style="width:100%;max-width:420px;margin:0 auto;">${m.svg}</div>
               <div class="xs muted"><strong>Dimensiones:</strong> ${escapeHtml(m.dimensions)}</div>
-              <p class="small muted">${escapeHtml(m.summary)}</p>
+              <p class="small muted">${enrichGlossaryTerms(m.summary)}</p>
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;">
-                ${m.tips.map((t) => `<li class="xs">${escapeHtml(t)}</li>`).join('')}
+                ${m.tips.map((t) => `<li class="xs">${enrichGlossaryTerms(t)}</li>`).join('')}
               </ul>
-              <div class="callout warn xs"><strong>Error eliminatorio:</strong> ${escapeHtml(m.eliminatory)}</div>
+              <div class="callout warn xs"><strong>Error eliminatorio:</strong> ${enrichGlossaryTerms(m.eliminatory)}</div>
             </article>`
           ).join('')}
         </div>
@@ -316,12 +323,46 @@ export function renderGuidesView(state, actions) {
     btn.addEventListener('click', () => actions.setGuideTab(btn.dataset.tab));
   });
 
+  const guideTabsEl = container.querySelector('#guide-tabs');
+  container.querySelectorAll('[data-tabs-scroll]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      guideTabsEl?.scrollBy({ left: Number(btn.dataset.tabsScroll), behavior: 'smooth' });
+    });
+  });
+
   return container;
 }
 
 function buildTachoHtml(input) {
   const res = evaluateTachograph(input);
   return `
+    <div class="card stack-sm">
+      <div class="flex-row" style="gap:8px;">
+        <span class="mode-icon">${ICONS.info}</span>
+        <h2>¿Qué es el Tacógrafo UE y para qué sirve?</h2>
+      </div>
+      <p class="small muted">${enrichGlossaryTerms('El tacógrafo digital es un aparato electrónico obligatorio en la Unión Europea para vehículos de transporte de mercancías de más de 3.500 kg de MMA y de viajeros de más de 9 plazas (incluido el conductor). Su objetivo es evitar la fatiga al volante y garantizar la seguridad vial y una competencia justa (permisos C, C+E y CAP).')}</p>
+      <p class="small muted">${enrichGlossaryTerms('Registra automáticamente velocidad, distancia recorrida y cuatro actividades (conducción, otros trabajos, disponibilidad y pausa o descanso) en la tarjeta personal del conductor. En controles en carretera se revisa el día en curso más los 56 días anteriores; las descargas obligatorias son cada 28 días (tarjeta) y cada 90 días (memoria del vehículo).')}</p>
+      <div class="tacho-rules-grid">
+        <div class="tacho-rule-chip">
+          <strong>Pausa obligatoria</strong>
+          <span class="xs muted">Tras 4 h 30 min seguidas → 45 min seguidos, o fraccionada en 15 + 30 min (en ese orden).</span>
+        </div>
+        <div class="tacho-rule-chip">
+          <strong>Conducción diaria</strong>
+          <span class="xs muted">Máximo 9 h al día (ampliable a 10 h como máximo 2 veces por semana).</span>
+        </div>
+        <div class="tacho-rule-chip">
+          <strong>Semanal y bisemanal</strong>
+          <span class="xs muted">Máximo 56 h en una semana y 90 h acumuladas en dos semanas consecutivas.</span>
+        </div>
+        <div class="tacho-rule-chip">
+          <strong>Descansos</strong>
+          <span class="xs muted">Diario: 11 h (o 3 + 9 h; reducido 9 h máx. 3 veces). Semanal: 45 h (reducido 24 h con compensación).</span>
+        </div>
+      </div>
+    </div>
+
     <div class="card stack-md">
       <div class="flex-between">
         <div>

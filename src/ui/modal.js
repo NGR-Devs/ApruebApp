@@ -1,4 +1,4 @@
-import { findGlossaryEntry } from '../data/glossary.js';
+import { enrichGlossaryTerms, findGlossaryEntry } from '../data/glossary.js';
 import { ICONS, iconFor } from './icons.js';
 import { escapeHtml } from './utils.js';
 
@@ -153,7 +153,7 @@ export function showSignModal(sign, categoryLabel) {
             <h4 style="margin:0;font-size:1.05rem;">${escapeHtml(sign.nombre)}</h4>
             <span class="count-tag">${escapeHtml(categoryLabel || sign.categoria)}</span>
           </div>
-          <p class="small muted">${escapeHtml(sign.descripcion)}</p>
+          <p class="small">${enrichGlossaryTerms(sign.descripcion)}</p>
           <p class="xs muted">Fuente gráfica: Dominio Público (Wikimedia Commons · Catálogo España ${sign.es_nueva_2025 ? 'RD 465/2025' : 'RGCir'}).</p>
         </div>
       </div>

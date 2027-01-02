@@ -19,9 +19,9 @@
           if (!t) {
             t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
           }
-          if (t !== 'light' && t !== 'dark' && t !== 'night') t = 'light';
+          if (t !== 'light' && t !== 'dark' && t !== 'night' && t !== 'oled') t = 'light';
           document.documentElement.setAttribute('data-theme', t);
-          var colors = { light: '#F7F6F2', dark: '#0E141B', night: '#0C0A08' };
+          var colors = { light: '#F7F6F2', dark: '#0E141B', night: '#0C0A08', oled: '#000000' };
           var m = document.getElementById('meta-theme-color');
           if (m) m.setAttribute('content', colors[t]);
           var fs = localStorage.getItem('apruebapp_font_scale');

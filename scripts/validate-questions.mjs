@@ -52,6 +52,9 @@ const VALID_SIGN_CATS = new Set([
   'obligacion',
   'fin_prohibicion',
   'indicacion',
+  'carriles',
+  'servicios',
+  'orientacion',
   'paneles',
   'obras',
 ]);
@@ -137,6 +140,12 @@ for (const spec of EXPECTED_SPECS) {
     if (!q.explanation || q.explanation.trim().length < 15) errors.push(`${ctx}: explanation too short`);
     if (!q.mnemonic_trick || q.mnemonic_trick.trim().length < 8) errors.push(`${ctx}: mnemonic_trick too short`);
     if (!q.content_version) errors.push(`${ctx}: missing content_version`);
+    if (q.sign_svg) {
+      const qSvgPath = path.join(dataDir, q.sign_svg);
+      if (!fs.existsSync(qSvgPath)) {
+        errors.push(`${ctx}: missing sign_svg file ${q.sign_svg}`);
+      }
+    }
   }
 
   if (spec.key === 'B') {
@@ -166,17 +175,26 @@ if (!fs.existsSync(signsPath)) {
     errors.push('senales_espana_2025.json SHA-256 mismatch with manifest.json');
   }
   const signs = JSON.parse(raw.toString('utf8'));
-  if (!Array.isArray(signs) || signs.length < 100) {
-    errors.push(`senales_espana_2025.json has ${signs?.length || 0} signs, expected >= 100`);
+  if (!Array.isArray(signs) || signs.length < 300) {
+    errors.push(`senales_espana_2025.json has ${signs?.length || 0} signs, expected >= 300`);
   } else {
     signCount = signs.length;
     const seenCodes = new Set();
     let new2025 = 0;
+    const normText = (v) => String(v || '').trim().toLowerCase().replace(/\.$/, '');
     for (const s of signs) {
       if (!s.codigo || seenCodes.has(s.codigo)) errors.push(`Duplicate/invalid sign code: ${s.codigo}`);
       seenCodes.add(s.codigo);
       if (!VALID_SIGN_CATS.has(s.categoria)) errors.push(`Sign ${s.codigo}: invalid category ${s.categoria}`);
       if (!s.nombre || !s.descripcion) errors.push(`Sign ${s.codigo}: missing nombre/descripcion`);
+      else {
+        if (s.descripcion.trim().length < 35) {
+          errors.push(`Sign ${s.codigo}: descripcion too short (${s.descripcion.trim().length} < 35 chars)`);
+        }
+        if (normText(s.descripcion) === normText(s.nombre)) {
+          errors.push(`Sign ${s.codigo}: descripcion duplicates nombre`);
+        }
+      }
       if (typeof s.es_nueva_2025 !== 'boolean') errors.push(`Sign ${s.codigo}: es_nueva_2025 must be boolean`);
       if (s.es_nueva_2025) new2025 += 1;
       const svgFile = path.join(dataDir, s.imagen || '');

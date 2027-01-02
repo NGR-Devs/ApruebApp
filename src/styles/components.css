@@ -51,6 +51,13 @@
   }
 }
 
+@media (max-width: 420px) {
+  .theme-btn {
+    min-width: 30px;
+    padding: 0 6px;
+  }
+}
+
 .theme-btn.active {
   background: var(--surface);
   color: var(--accent);
@@ -788,16 +795,74 @@
 }
 
 /* Guides tabs */
+.tabs-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
 .tabs {
+  flex: 1 1 auto;
+  min-width: 0;
   display: flex;
   gap: 6px;
   overflow-x: auto;
   padding-bottom: 4px;
   scrollbar-width: none;
+  scroll-behavior: smooth;
 }
 
 .tabs::-webkit-scrollbar {
   display: none;
+}
+
+@media (pointer: fine) {
+  .tabs {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+  .tabs::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+  .tabs::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: var(--radius-pill);
+  }
+}
+
+.tabs-scroll-btn {
+  flex: 0 0 auto;
+  width: 32px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--transition), border-color var(--transition);
+}
+
+.tabs-scroll-btn:hover {
+  background: var(--surface-hover);
+  border-color: var(--accent);
+}
+
+@media (min-width: 768px) {
+  .tabs {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding-bottom: 0;
+  }
+  .tabs-scroll-btn {
+    display: none;
+  }
 }
 
 .tab-btn {
@@ -1022,11 +1087,32 @@
 
 .trick-card {
   display: flex;
-  gap: 14px;
+  flex-direction: column;
+  gap: 10px;
   padding: var(--space-4);
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
+}
+
+.trick-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.trick-visual {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+}
+
+.trick-visual svg {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .trick-num {
@@ -1579,5 +1665,62 @@
   padding: 12px 18px 16px;
   border-top: 1px solid var(--border);
   flex-wrap: wrap;
+}
+
+/* Tachograph intro explainer chips */
+.tacho-rules-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+}
+
+@media (min-width: 600px) {
+  .tacho-rules-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.tacho-rule-chip {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tacho-rule-chip strong {
+  font-size: var(--text-xs);
+  color: var(--accent);
+}
+
+/* Pure black OLED theme polish — vibrant icons, buttons, badges, and glossary meanings */
+:root[data-theme='oled'] .topbar,
+:root[data-theme='oled'] .bottom-nav {
+  background: #000000;
+}
+
+:root[data-theme='oled'] .btn-primary {
+  box-shadow: 0 0 14px rgba(0, 229, 195, 0.22);
+}
+
+:root[data-theme='oled'] .mode-icon,
+:root[data-theme='oled'] .next-step-icon,
+:root[data-theme='oled'] .trick-num {
+  border: 1px solid color-mix(in srgb, var(--accent) 32%, transparent);
+}
+
+:root[data-theme='oled'] .count-tag.accent,
+:root[data-theme='oled'] .count-tag.ok,
+:root[data-theme='oled'] .count-tag.warn,
+:root[data-theme='oled'] .count-tag.danger {
+  border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+}
+
+:root[data-theme='oled'] .term-link {
+  color: var(--accent);
+  text-decoration-style: dotted;
+  text-decoration-color: color-mix(in srgb, var(--accent) 75%, transparent);
 }
 

@@ -82,6 +82,7 @@ export const GLOSSARY = [
   // Conceptos básicos de permisos y vía
   {
     term: 'Permiso por puntos',
+    aliases: ['permiso por puntos'],
     fullName: 'Sistema de crédito de puntos del carnet',
     category: 'Conceptos base',
     icon: 'star',
@@ -106,6 +107,7 @@ export const GLOSSARY = [
   },
   {
     term: 'Tara',
+    aliases: ['tara'],
     fullName: 'Masa en vacío (Tara)',
     category: 'Vehículo y carga',
     icon: 'truck',
@@ -114,6 +116,7 @@ export const GLOSSARY = [
   },
   {
     term: 'Carga útil',
+    aliases: ['carga útil', 'carga util'],
     fullName: 'Capacidad de carga disponible',
     category: 'Vehículo y carga',
     icon: 'box',
@@ -122,6 +125,7 @@ export const GLOSSARY = [
   },
   {
     term: 'Calzada',
+    aliases: ['calzada', 'calzadas', 'Calzadas'],
     fullName: 'Parte de la carretera destinada a vehículos',
     category: 'Conceptos base',
     icon: 'road',
@@ -130,6 +134,7 @@ export const GLOSSARY = [
   },
   {
     term: 'Arcén',
+    aliases: ['arcén', 'arcen', 'Arcen', 'arcenes', 'Arcenes'],
     fullName: 'Franja lateral contigua a la calzada',
     category: 'Conceptos base',
     icon: 'road',
@@ -138,6 +143,7 @@ export const GLOSSARY = [
   },
   {
     term: 'Travesía',
+    aliases: ['travesía', 'travesia', 'travesías', 'travesias', 'Travesías'],
     fullName: 'Tramo de carretera que atraviesa un poblado',
     category: 'Conceptos base',
     icon: 'building',
@@ -146,6 +152,7 @@ export const GLOSSARY = [
   },
   {
     term: 'Plataforma única',
+    aliases: ['plataforma única', 'plataforma unica'],
     fullName: 'Calle con acera y calzada al mismo nivel',
     category: 'Conceptos base',
     icon: 'pedestrian',
@@ -494,29 +501,63 @@ export const GLOSSARY = [
     shortDef: 'Catalizador que inyecta AdBlue en los gases de escape para convertir los óxidos de nitrógeno (NOx) en nitrógeno y vapor de agua.',
     example: 'Obligatorio en la mayoría de camiones Euro VI.',
   },
+  {
+    term: 'Tacógrafo',
+    aliases: ['tacógrafo', 'tacografo', 'Tacografo', 'Tacógrafo UE', 'tacógrafo UE', 'tacógrafo digital'],
+    fullName: 'Aparato de control de tiempos de conducción y descanso (UE)',
+    category: 'Profesional C/C+E/CAP',
+    icon: 'clock',
+    shortDef: 'Dispositivo electrónico obligatorio instalado en camiones de más de 3.500 kg de MMA y autobuses de más de 9 plazas que registra automáticamente la velocidad, la distancia recorrida y los tiempos de conducción, pausas, otros trabajos y descansos en la tarjeta personal del conductor (Reglamento CE 561/2006).',
+    example: 'En controles en carretera se revisa el día en curso y los 56 días anteriores.',
+  },
 ];
 
-const GLOSSARY_BY_TERM = new Map(GLOSSARY.map((g) => [g.term.toUpperCase(), g]));
+const GLOSSARY_BY_EXACT = new Map();
+const GLOSSARY_BY_UPPER = new Map();
+const GLOSSARY_BY_NORM = new Map();
+const ALL_TOKENS = new Set();
 
-// Longest terms first so e.g. "RD 518/2026" matches before "RD" and "RDL 6/2015" before "RDL"
-const SORTED_TERMS = GLOSSARY.slice()
-  .sort((a, b) => b.term.length - a.term.length)
-  .map((g) => g.term);
-
-const ESCAPED_PATTERN = SORTED_TERMS.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
-const TERM_REGEX = new RegExp(`(?<![\\p{L}\\p{N}_/-])(${ESCAPED_PATTERN})(?![\\p{L}\\p{N}_/-])`, 'gu');
-
-export function findGlossaryEntry(term) {
-  if (!term) return null;
-  return GLOSSARY_BY_TERM.get(String(term).toUpperCase()) || null;
-}
-
-export function normalizeSearchText(value) {
+function normalizeLookup(value) {
   return String(value ?? '')
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .trim();
+}
+
+for (const g of GLOSSARY) {
+  GLOSSARY_BY_EXACT.set(g.term, g);
+  GLOSSARY_BY_UPPER.set(g.term.toUpperCase(), g);
+  GLOSSARY_BY_NORM.set(normalizeLookup(g.term), g);
+  ALL_TOKENS.add(g.term);
+  for (const alias of g.aliases || []) {
+    GLOSSARY_BY_EXACT.set(alias, g);
+    GLOSSARY_BY_UPPER.set(alias.toUpperCase(), g);
+    GLOSSARY_BY_NORM.set(normalizeLookup(alias), g);
+    ALL_TOKENS.add(alias);
+  }
+}
+
+// Longest tokens first so e.g. "Tacógrafo UE" matches before "Tacógrafo" and "RD 518/2026" before "RD"
+const SORTED_MATCH_TOKENS = Array.from(ALL_TOKENS).sort((a, b) => b.length - a.length);
+
+const ESCAPED_PATTERN = SORTED_MATCH_TOKENS.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+// Keep case-sensitive ('gu') so uppercase acronyms like MMA/VMP/ABS never match lowercase Spanish words
+const TERM_REGEX = new RegExp(`(?<![\\p{L}\\p{N}_/-])(${ESCAPED_PATTERN})(?![\\p{L}\\p{N}_/-])`, 'gu');
+
+export function findGlossaryEntry(term) {
+  if (!term) return null;
+  const raw = String(term).trim();
+  return (
+    GLOSSARY_BY_EXACT.get(raw) ||
+    GLOSSARY_BY_UPPER.get(raw.toUpperCase()) ||
+    GLOSSARY_BY_NORM.get(normalizeLookup(raw)) ||
+    null
+  );
+}
+
+export function normalizeSearchText(value) {
+  return normalizeLookup(value);
 }
 
 export function filterGlossary(query, list = GLOSSARY) {
@@ -525,25 +566,24 @@ export function filterGlossary(query, list = GLOSSARY) {
   const tokens = normalized.split(/\s+/).filter(Boolean);
   return list.filter((g) => {
     const hay = normalizeSearchText(
-      `${g.term} ${g.fullName} ${g.shortDef} ${g.example || ''} ${g.category}`
+      `${g.term} ${(g.aliases || []).join(' ')} ${g.fullName} ${g.shortDef} ${g.example || ''} ${g.category}`
     );
     return tokens.every((tok) => hay.includes(tok));
   });
 }
 
 /**
- * Escapes HTML safely and wraps recognized acronyms/terms in accessible
- * clickable buttons that open the glossary definition modal.
- * Only wraps the first occurrence of each term per text block to keep prose clean.
+ * Escapes HTML safely and wraps recognized acronyms/terms (and word aliases like calzada/arcén)
+ * in accessible clickable buttons that open the glossary definition modal.
+ * Only wraps the first occurrence of each canonical term per text block to keep prose clean.
  */
 export function enrichGlossaryTerms(plainText) {
   const safe = escapeHtml(plainText);
   const seen = new Set();
   return safe.replace(TERM_REGEX, (match) => {
-    const key = match.toUpperCase();
-    const entry = GLOSSARY_BY_TERM.get(key);
-    if (!entry || seen.has(key)) return match;
-    seen.add(key);
+    const entry = GLOSSARY_BY_EXACT.get(match) || GLOSSARY_BY_UPPER.get(match.toUpperCase());
+    if (!entry || seen.has(entry.term)) return match;
+    seen.add(entry.term);
     return `<button type="button" class="term-link" data-term="${escapeHtml(entry.term)}" title="Ver significado de ${escapeHtml(entry.term)}">${match}</button>`;
   });
 }

@@ -137,7 +137,7 @@ function restoreHorizontalScrolls(saved, ensureActiveVisible = false) {
     const el = document.querySelector(sel);
     if (!el) continue;
     el.scrollLeft = left;
-    if (ensureActiveVisible) {
+    if (ensureActiveVisible && el.scrollWidth > el.clientWidth) {
       const activeBtn = el.querySelector('.active');
       if (activeBtn) {
         const targetLeft =
@@ -188,9 +188,12 @@ function buildShell(mainContentEl) {
   header.className = 'topbar';
   header.innerHTML = `
     <div class="topbar-inner">
-      <button type="button" class="brand" data-nav="inicio" aria-label="ApruebApp Inicio">
+      <button type="button" class="brand" data-nav="inicio" aria-label="ApruebApp por Irving Ngr — Inicio">
         <img src="./icons/icon.svg" alt="" class="brand-mark" width="34" height="34" />
-        <span class="brand-name">ApruebApp</span>
+        <span class="brand-text">
+          <span class="brand-name">ApruebApp</span>
+          <span class="brand-author">Irving Ngr</span>
+        </span>
       </button>
 
       <nav class="desktop-nav" aria-label="Navegación principal">
@@ -211,6 +214,9 @@ function buildShell(mainContentEl) {
           </button>
           <button type="button" class="theme-btn ${theme === 'night' ? 'active' : ''}" data-theme-pick="night" aria-label="Modo noche" aria-pressed="${theme === 'night'}" title="Noche (sin luz azul)">
             ${ICONS.lamp}<span class="label">Noche</span>
+          </button>
+          <button type="button" class="theme-btn ${theme === 'oled' ? 'active' : ''}" data-theme-pick="oled" aria-label="Modo negro puro OLED" aria-pressed="${theme === 'oled'}" title="Negro puro (OLED)">
+            ${ICONS.oled}<span class="label">Negro</span>
           </button>
         </div>
       </div>
@@ -605,6 +611,20 @@ document.addEventListener('click', (e) => {
   e.stopPropagation();
   showTermModal(termBtn.dataset.term);
 });
+
+// Translate vertical mouse wheel to horizontal scroll inside overflowed tab strips on desktop
+document.addEventListener(
+  'wheel',
+  (e) => {
+    const scroller = e.target.closest?.('.tabs, .license-strip');
+    if (!scroller) return;
+    if (scroller.scrollWidth <= scroller.clientWidth) return;
+    if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+    scroller.scrollLeft += e.deltaY;
+    e.preventDefault();
+  },
+  { passive: false }
+);
 
 // Keyboard shortcuts during active exam
 window.addEventListener('keydown', (e) => {

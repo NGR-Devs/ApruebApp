@@ -3612,7 +3612,9 @@
     "explanation": "La señal S-117 del catálogo oficial RD 465/2025 indica la situación de un albergue juvenil. El hotel/motel y el campamento tienen pictogramas diferentes.",
     "plain_explanation": "En resumen: la señal S-117 avisa de un albergue juvenil.",
     "mnemonic_trick": "S-117: casa + pino = albergue juvenil (no confundir con hotel ni camping).",
-    "content_version": "2026.12.4"
+    "content_version": "2026.12.4",
+    "sign_svg": "svg/S-117.svg",
+    "sign_code": "S-117"
   },
   {
     "id": "B-SEN-021",
@@ -3641,7 +3643,9 @@
     "explanation": "El círculo azul es una señal de obligación. La R-407a indica vía reservada para ciclos o vía ciclista, obligatoria para los ciclistas y prohibida para los demás usuarios.",
     "plain_explanation": "En resumen: círculo azul con bicicleta = carril obligatorio solo para bicicletas.",
     "mnemonic_trick": "Círculo azul = obligación; borde rojo = prohibición.",
-    "content_version": "2026.12.4"
+    "content_version": "2026.12.4",
+    "sign_svg": "svg/R-407a.svg",
+    "sign_code": "R-407a"
   },
   {
     "id": "B-SEN-022",
@@ -3670,7 +3674,9 @@
     "explanation": "Cuando un carril tiene señalizada una velocidad mínima (70 km/h), únicamente pueden utilizarlo los vehículos que puedan alcanzar y mantener dicha velocidad, incluso para adelantar.",
     "plain_explanation": "En resumen: si el carril exige mínimo 70 km/h, a 55 km/h no puedes usarlo ni para adelantar.",
     "mnemonic_trick": "Carril con velocidad mínima 70 = prohibido entrar si vas a menos de 70.",
-    "content_version": "2026.12.4"
+    "content_version": "2026.12.4",
+    "sign_svg": "svg/S-50d.svg",
+    "sign_code": "S-50d"
   },
   {
     "id": "B-SEN-023",
@@ -3699,7 +3705,9 @@
     "explanation": "Es una señal de indicación de servicio que informa de la proximidad de un monumento u obra histórica o artística.",
     "plain_explanation": "En resumen: el pictograma del arco en señal azul señala un monumento histórico.",
     "mnemonic_trick": "Arco clásico en rectángulo azul = monumento histórico.",
-    "content_version": "2026.12.4"
+    "content_version": "2026.12.4",
+    "sign_svg": "svg/S-121.svg",
+    "sign_code": "S-121"
   },
   {
     "id": "B-MAN-017",
@@ -3728,7 +3736,9 @@
     "explanation": "El vado señalizado prohíbe el estacionamiento delante del acceso para no obstaculizar entradas o salidas, pero sí permite una parada breve (menor de 2 minutos y sin que el conductor abandone el vehículo) si se libera el paso en caso necesario.",
     "plain_explanation": "En resumen: en un vado no puedes aparcar, pero sí parar un momento dentro del coche si dejas pasar.",
     "mnemonic_trick": "Vado = prohibido ESTACIONAR, pero permitida parada breve al volante.",
-    "content_version": "2026.12.4"
+    "content_version": "2026.12.4",
+    "sign_svg": "svg/R-308e.svg",
+    "sign_code": "R-308e"
   },
   {
     "id": "B-DOC-015",
@@ -3786,7 +3796,9 @@
     "explanation": "El hito miriamétrico (un miriámetro son 10 km) indica el punto kilométrico únicamente cuando es múltiplo de diez (10, 20, 30…). Los demás kilómetros llevan el hito kilométrico normal.",
     "plain_explanation": "En resumen: el poste miriamétrico solo aparece cada 10 kilómetros.",
     "mnemonic_trick": "Miriámetro = 10 kilómetros → múltiplos de 10.",
-    "content_version": "2026.12.4"
+    "content_version": "2026.12.4",
+    "sign_svg": "svg/S-574.svg",
+    "sign_code": "S-574"
   },
   {
     "id": "B-VEL-018",
@@ -3902,7 +3914,9 @@
     "explanation": "A partir del 7% se considera gran pendiente. En estrechamientos de gran pendiente sin señal de prioridad, tiene preferencia el vehículo que circula en sentido ascendente (cuesta arriba), aunque el otro sea un camión.",
     "plain_explanation": "En resumen: en una cuesta muy empinada (7% o más), siempre pasa primero el que sube.",
     "mnemonic_trick": "Gran pendiente (≥7%): primero el que SUBE (salvo que haya apartadero).",
-    "content_version": "2026.12.4"
+    "content_version": "2026.12.4",
+    "sign_svg": "svg/P-16b.svg",
+    "sign_code": "P-16b"
   },
   {
     "id": "B-VEL-019",
@@ -3960,7 +3974,9 @@
     "explanation": "El panel complementario con flechas verticales hacia arriba (S-810) situado bajo la señal S-68 indica la longitud del tramo en el que se mantiene esa disposición de carriles.",
     "plain_explanation": "En resumen: el panel debajo de la señal indica cuántos metros o kilómetros dura esa distribución de carriles.",
     "mnemonic_trick": "Panel con flechas a los lados = LONGITUD del tramo.",
-    "content_version": "2026.12.4"
+    "content_version": "2026.12.4",
+    "sign_svg": "svg/S-68.svg",
+    "sign_code": "S-68"
   },
   {
     "id": "B-VUL-016",
@@ -4540,7 +4556,9 @@
     "explanation": "La prohibición de estacionamiento por quincenas comienza a las 09:00 horas del primer día del periodo y termina a las 09:00 horas del día siguiente al último (del 1 al 15 → empieza día 1 a las 9:00 y termina día 16 a las 9:00).",
     "plain_explanation": "En resumen: las quincenas empiezan y terminan a las 9 de la mañana, así que a las 8:30 del día 1 sí puedes aparcar.",
     "mnemonic_trick": "Quincenas = cambio a las 09:00 h.",
-    "content_version": "2026.12.5"
+    "content_version": "2026.12.5",
+    "sign_svg": "svg/R-308c.svg",
+    "sign_code": "R-308c"
   },
   {
     "id": "B-MAN-021",

@@ -13,6 +13,9 @@ export const SIGN_CATEGORIES = [
   { id: 'obligacion', label: 'Obligación' },
   { id: 'fin_prohibicion', label: 'Fin prohib.' },
   { id: 'indicacion', label: 'Indicación (S)' },
+  { id: 'carriles', label: 'Carriles' },
+  { id: 'servicios', label: 'Servicios' },
+  { id: 'orientacion', label: 'Orientación e hitos' },
   { id: 'paneles', label: 'Paneles (S-8/9)' },
   { id: 'obras', label: 'Obras' },
 ];
@@ -69,17 +72,21 @@ export function buildSignsCatalogElement(state, actions) {
       <div class="signs-toolbar">
         <div class="search-field">
           <span class="search-icon">${ICONS.search}</span>
-          <input id="signs-search" type="search" value="${escapeHtml(state.signsQuery || '')}" placeholder="Buscar por código o nombre (ej. P-24a, jabalí, VMP, 50)…" aria-label="Buscar señales de tráfico" />
+          <input id="signs-search" type="search" value="${escapeHtml(state.signsQuery || '')}" placeholder="Buscar por código o nombre (ej. vado, S-117, S-574, S-50d, P-24a)…" aria-label="Buscar señales de tráfico" />
         </div>
         <button type="button" class="btn btn-sm ${only2025 ? 'btn-primary' : ''}" data-signs-2025 aria-pressed="${only2025}">
           ${ICONS.spark}<span>Solo RD 465/2025 (${new2025Count})</span>
         </button>
       </div>
 
-      <div class="tabs signs-cat-tabs" role="tablist" aria-label="Categorías de señales">
-        ${SIGN_CATEGORIES.map(
-          (c) => `<button type="button" role="tab" aria-selected="${filterCat === c.id}" class="tab-btn ${filterCat === c.id ? 'active' : ''}" data-sign-cat="${c.id}">${escapeHtml(c.label)}</button>`
-        ).join('')}
+      <div class="tabs-wrap">
+        <button type="button" class="tabs-scroll-btn" data-tabs-scroll="-220" aria-label="Desplazar categorías a la izquierda">‹</button>
+        <div class="tabs signs-cat-tabs" role="tablist" aria-label="Categorías de señales">
+          ${SIGN_CATEGORIES.map(
+            (c) => `<button type="button" role="tab" aria-selected="${filterCat === c.id}" class="tab-btn ${filterCat === c.id ? 'active' : ''}" data-sign-cat="${c.id}">${escapeHtml(c.label)}</button>`
+          ).join('')}
+        </div>
+        <button type="button" class="tabs-scroll-btn" data-tabs-scroll="220" aria-label="Desplazar categorías a la derecha">›</button>
       </div>
 
       <div class="xs muted tabular">Mostrando ${filtered.length} de ${signs.length} señales oficiales (SVG en Dominio Público). Toca una señal para ampliarla.</div>
@@ -124,6 +131,13 @@ export function buildSignsCatalogElement(state, actions) {
   wrap.querySelectorAll('[data-sign-cat]').forEach((btn) => {
     btn.addEventListener('click', () => {
       actions.setSignsFilter({ category: btn.dataset.signCat });
+    });
+  });
+
+  const catTabs = wrap.querySelector('.signs-cat-tabs');
+  wrap.querySelectorAll('[data-tabs-scroll]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      catTabs?.scrollBy({ left: Number(btn.dataset.tabsScroll), behavior: 'smooth' });
     });
   });
 

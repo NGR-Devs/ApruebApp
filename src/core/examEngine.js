@@ -355,6 +355,9 @@ const CATEGORY_HINTS = {
   obligacion: 'Círculo azul = obligación de sentido, usuario o equipamiento.',
   fin_prohibicion: 'Círculo blanco tachado en negro = fin de prohibición o restricción.',
   indicacion: 'Cuadrado/rectángulo azul o blanco = información e indicación útil.',
+  carriles: 'Señal de carriles (S-50 a S-73) = indica distribución, velocidad mínima o sentido de cada carril.',
+  servicios: 'Rectángulo azul con recuadro blanco (S-100 a S-129) = indica la situación de un servicio útil en carretera.',
+  orientacion: 'Señal de orientación, identificación o hito (S-200 a S-770) = identifica vías, poblaciones, salidas y puntos kilométricos.',
   paneles: 'Panel complementario = precisa distancia, extensión o tipo de usuario.',
   obras: 'Fondo amarillo = señalización provisional de obras (prevalece sobre la fija).',
 };

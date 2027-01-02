@@ -1,5 +1,5 @@
-export const APP_VERSION = '1.2.0';
-export const DEFAULT_SCHEMA_VERSION = '2026.12.5';
+export const APP_VERSION = '1.2.1';
+export const DEFAULT_SCHEMA_VERSION = '2026.12.6';
 export const GITHUB_REPO = 'NGR-Devs/ApruebApp';
 export const GITHUB_RELEASES_API = `https://api.github.com/repos/${GITHUB_REPO}/releases/latest`;
 export const GITHUB_RELEASES_URL = `https://github.com/${GITHUB_REPO}/releases/latest`;

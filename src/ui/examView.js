@@ -282,7 +282,7 @@ function renderResultView(container, session, callbacks) {
                     <span class="xs muted">${escapeHtml(getTopicLabel(exam.licenseType, q.topic))}</span>
                     <span class="count-tag ${d.isCorrect ? 'ok' : 'danger'}">${d.isCorrect ? 'Acertada' : d.isAnswered ? 'Fallada' : 'En blanco'}</span>
                   </div>
-                  <h3 style="font-size:1rem;">${escapeHtml(q.question_text)}</h3>
+                  <h3 style="font-size:1rem;">${enrichGlossaryTerms(q.question_text)}</h3>
                   ${
                     signSvgPath
                       ? `<div class="sign-box"><img src="${escapeHtml(signSvgPath)}" alt="Señal ${escapeHtml(q.sign_code || '')}" class="sign-img" /></div>`

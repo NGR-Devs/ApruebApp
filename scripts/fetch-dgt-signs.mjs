@@ -1,7 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { SIGN_OVERRIDES } from './sign-descriptions.mjs';
 
-const UA = 'ApruebApp/1.1 (https://github.com/NGR-Devs/ApruebApp; educational offline study app)';
+const UA = 'ApruebApp/1.2 (https://github.com/NGR-Devs/ApruebApp; educational offline study app)';
 const DATA_DIR = path.resolve(process.cwd(), 'public', 'data');
 const SVG_DIR = path.join(DATA_DIR, 'svg');
 
@@ -12,61 +13,58 @@ const PAGES = [
   { title: 'Anexo:Señales_de_tráfico_de_obras_de_España', defaultCat: 'obras' },
 ];
 
-// Curated essential Spanish exam signs + RD 465/2025 new/redesigned catalog signs.
-const WANTED_CODES = new Set([
-  // Peligro (P)
-  'P-1', 'P-1a', 'P-1b', 'P-1c', 'P-1d', 'P-1e', 'P-2', 'P-3', 'P-4', 'P-5', 'P-6', 'P-7', 'P-8',
-  'P-9a', 'P-10a', 'P-11', 'P-12', 'P-13a', 'P-13b', 'P-14a', 'P-14b', 'P-15', 'P-15a', 'P-15b',
-  'P-16a', 'P-16b', 'P-17', 'P-17a', 'P-17b', 'P-18', 'P-19', 'P-20', 'P-20a', 'P-20b', 'P-20c',
-  'P-21', 'P-21a', 'P-21b', 'P-22', 'P-22a', 'P-22b', 'P-23', 'P-24', 'P-24a', 'P-25', 'P-26',
-  'P-27', 'P-28', 'P-29', 'P-30', 'P-31', 'P-32', 'P-33', 'P-34', 'P-35', 'P-50',
-  // Prioridad (R-1..R-6)
-  'R-1', 'R-2', 'R-3', 'R-4', 'R-5', 'R-6',
-  // Prohibición de entrada (R-1xx)
-  'R-100', 'R-101', 'R-102', 'R-103', 'R-104', 'R-105', 'R-106', 'R-107', 'R-108', 'R-109',
-  'R-110', 'R-111', 'R-112', 'R-113', 'R-114', 'R-115', 'R-116', 'R-117', 'R-118', 'R-119', 'R-120',
-  // Restricción de paso (R-2xx)
-  'R-200', 'R-201', 'R-202', 'R-203', 'R-204', 'R-205',
-  // Otras prohibiciones o restricciones (R-3xx)
-  'R-300', 'R-301', 'R-302', 'R-303', 'R-304', 'R-305', 'R-306', 'R-307', 'R-308', 'R-308a',
-  'R-308b', 'R-308c', 'R-308d', 'R-308e', 'R-309', 'R-310',
-  // Obligación (R-4xx)
-  'R-400a', 'R-400b', 'R-400c', 'R-400d', 'R-400e', 'R-401a', 'R-401b', 'R-402', 'R-403a',
-  'R-404', 'R-405', 'R-406', 'R-407a', 'R-407b', 'R-408', 'R-409', 'R-410', 'R-411', 'R-412',
-  'R-413', 'R-414', 'R-415', 'R-416', 'R-417', 'R-418', 'R-419', 'R-420', 'R-421', 'R-422',
-  // Fin de prohibición / restricción / obligación (R-5xx)
-  'R-500', 'R-501', 'R-502', 'R-503', 'R-504', 'R-505', 'R-506',
-  // Indicación (S) y paneles (S-8xx / S-9xx)
-  'S-1', 'S-1a', 'S-1b', 'S-2', 'S-2a', 'S-3', 'S-5', 'S-7', 'S-11', 'S-13', 'S-13a', 'S-14a',
-  'S-15a', 'S-17', 'S-20', 'S-21', 'S-22', 'S-23', 'S-24', 'S-25', 'S-28', 'S-30', 'S-32', 'S-33',
-  'S-34', 'S-41', 'S-50', 'S-51', 'S-64', 'S-430', 'S-440', 'S-450',
-  'S-800', 'S-810', 'S-820', 'S-830', 'S-850', 'S-860', 'S-880', 'S-890', 'S-991', 'S-991a', 'S-991b', 'S-991c', 'S-991g',
-  // Obras (TP/TR/TS)
-  'TP-18', 'TP-13a', 'TP-17', 'TP-19', 'TP-25', 'TR-301', 'TR-305', 'TR-500', 'TS-15a', 'TS-1', 'TB-1',
-]);
-
-// Known new or significantly redesigned signals introduced/codified by RD 465/2025 (BOE-A-2025-12199).
+// New or significantly redesigned signals introduced/codified by RD 465/2025 (BOE-A-2025-12199).
 const NEW_2025_CODES = new Set([
   'P-1e', 'P-8', 'P-20a', 'P-20b', 'P-20c', 'P-21a', 'P-21b', 'P-22a', 'P-22b', 'P-24a', 'P-33', 'P-35',
-  'R-118', 'R-119', 'R-120', 'R-301', 'R-305', 'R-306', 'R-420', 'R-421', 'R-422',
-  'S-1b', 'S-13a', 'S-14a', 'S-28', 'S-33', 'S-991', 'S-991a', 'S-991b', 'S-991c', 'S-991g',
-  'R-1', 'R-2', 'R-105', 'R-106', 'R-107', 'R-114', 'R-115', 'R-116', 'R-407a', 'R-407b', 'R-410',
+  'R-1', 'R-2', 'R-105', 'R-106', 'R-107', 'R-111', 'R-114', 'R-115', 'R-116', 'R-118', 'R-119', 'R-120',
+  'R-301', 'R-305', 'R-306', 'R-308e',
+  'R-407a', 'R-407b', 'R-410', 'R-412b', 'R-420', 'R-421', 'R-422', 'R-515', 'R-516',
+  'S-1b', 'S-1c', 'S-2b', 'S-2c', 'S-13', 'S-13a', 'S-14a', 'S-14c', 'S-14d', 'S-14e', 'S-14f',
+  'S-15e', 'S-17a', 'S-21', 'S-28', 'S-30a', 'S-31a', 'S-33',
+  'S-35', 'S-36', 'S-37', 'S-38', 'S-39', 'S-40', 'S-41', 'S-42', 'S-43', 'S-44', 'S-45', 'S-46', 'S-47', 'S-48', 'S-49',
+  'S-50a', 'S-50b', 'S-50c', 'S-50d', 'S-50e', 'S-51a', 'S-51b',
+  'S-64a', 'S-64b', 'S-65a', 'S-65b', 'S-66', 'S-68',
+  'S-105b', 'S-105c', 'S-105d', 'S-105e', 'S-105f', 'S-117', 'S-128', 'S-129',
+  'S-500', 'S-574', 'S-574a', 'S-574b', 'S-574c', 'S-574d', 'S-574e',
+  'S-891', 'S-892', 'S-940',
+  'S-991', 'S-991a', 'S-991b', 'S-991c', 'S-991d', 'S-991e', 'S-991f', 'S-991g',
+  'S-992a', 'S-992b', 'S-992c', 'S-992d', 'S-992e', 'S-993',
 ]);
+
+// Known Wikipedia filename -> canonical code fixes (typos on es.wikipedia.org)
+const FILENAME_CODE_FIX = {
+  'Spain_traffic_signal_s63b.svg': 'S-63b',
+  'Spain_traffic_signal_s65a.svg': 'S-65a',
+  'Spain_traffic_signal_s64b.svg': 'S-64b',
+};
+
+const SKIP_FILENAMES = new Set([
+  'Spain_traffic_signal_s12b.svg',
+]);
+
+const MAX_RAW_SVG_BYTES = 350000;
+const MAX_OPT_SVG_BYTES = 220000;
 
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }
 
 function classifyCode(code, defaultCat) {
-  if (/^T[PRSB]-/.test(code) || defaultCat === 'obras') return 'obras';
+  if (/^T[PRSMB]-/.test(code) || defaultCat === 'obras') return 'obras';
   if (/^P-/.test(code)) return 'peligro';
   if (/^R-([1-6])$/.test(code)) return 'prioridad';
   if (/^R-1\d\d/.test(code) || /^R-3\d\d/.test(code)) return 'prohibicion';
   if (/^R-2\d\d/.test(code)) return 'restriccion';
   if (/^R-4\d\d/.test(code)) return 'obligacion';
   if (/^R-5\d\d/.test(code)) return 'fin_prohibicion';
-  if (/^S-8\d\d/.test(code) || /^S-9\d\d/.test(code)) return 'paneles';
-  if (/^S-/.test(code)) return 'indicacion';
+  if (/^S-/.test(code)) {
+    const num = parseInt(code.slice(2), 10);
+    if (num >= 800) return 'paneles';
+    if (num >= 200) return 'orientacion';
+    if (num >= 100) return 'servicios';
+    if (num >= 50) return 'carriles';
+    return 'indicacion';
+  }
   return defaultCat;
 }
 
@@ -87,13 +85,19 @@ function cleanWiki(text) {
     .replace(/&lt;/gi, '<')
     .replace(/&gt;/gi, '>')
     .replace(/&quot;/gi, '"')
+    .replace(/[\u2010-\u2015\u2212]/g, '-')
     .replace(/\s+/g, ' ')
     .trim();
 }
 
 function normalizeCode(raw) {
-  const m = cleanWiki(raw).match(/\b([PRST][A-Z]?-\d+[a-z]?)\b/);
+  const cleaned = cleanWiki(raw).replace(/\b([PRST][A-Z]?-\d+)\s+([a-z])\b/g, '$1$2');
+  const m = cleaned.match(/\b([PRST][A-Z]?-\d+[a-z]?)\b/);
   return m ? m[1] : null;
+}
+
+function stripTrailingDot(str) {
+  return String(str || '').trim().replace(/\.$/, '').trim();
 }
 
 function parseWikiContent(wikitext, defaultCat) {
@@ -107,14 +111,16 @@ function parseWikiContent(wikitext, defaultCat) {
       const m = line.match(/^\s*(?:Imagen|Archivo|File)\s*:\s*([^|\n]+\.svg)\s*\|([\s\S]*)$/i);
       if (!m) continue;
       const fileName = m[1].trim().replaceAll(' ', '_');
-      if (/andorra/i.test(fileName)) continue; // Avoid foreign placeholders
+      if (/andorra/i.test(fileName) || SKIP_FILENAMES.has(fileName)) continue;
       const captionRaw = m[2];
-      const code = normalizeCode(captionRaw);
+      const code = FILENAME_CODE_FIX[fileName] || normalizeCode(captionRaw);
       if (!code) continue;
-      const parts = captionRaw.split(/<br\s*\/?>/i).map(cleanWiki).filter(Boolean);
+      if (defaultCat === 'obras' && /^R-(2|101)$/.test(code)) continue;
+
+      const parts = captionRaw.split(/<br\s*\/?>|\n/i).map(cleanWiki).filter(Boolean);
       const textParts = parts.filter((p) => normalizeCode(p) !== code && p.length > 1);
       const fullClean = cleanWiki(captionRaw.replace(code, '')).replace(/^[\s.:—-]+/, '');
-      const nombre = textParts[0] || fullClean || code;
+      const nombre = stripTrailingDot(textParts[0] || fullClean || code);
       const descripcion = textParts.slice(1).join(' ') || nombre;
       found.push({
         codigo: code,
@@ -132,12 +138,15 @@ function parseWikiContent(wikitext, defaultCat) {
     const fileMatch = row.match(/\[\[(?:Imagen|Archivo|File)\s*:\s*([^|\]]+\.svg)/i);
     if (!fileMatch) continue;
     const fileName = fileMatch[1].trim().replaceAll(' ', '_');
-    if (/andorra/i.test(fileName)) continue;
+    if (/andorra/i.test(fileName) || SKIP_FILENAMES.has(fileName)) continue;
+
+    // Replace wikilinks before splitting || so piped links don't corrupt cell boundaries
+    const sanitizedRow = row.replace(/\[\[(?!Imagen:|Archivo:|File:)([^|\]]*)\|([^\]]+)\]\]/gi, '$2');
 
     // Collect cell strings starting with |
     const rawCells = [];
     let current = null;
-    for (const line of row.split('\n')) {
+    for (const line of sanitizedRow.split('\n')) {
       const trimmed = line.trim();
       if (trimmed === '|}') break;
       if (trimmed.startsWith('|')) {
@@ -147,7 +156,7 @@ function parseWikiContent(wikitext, defaultCat) {
         for (let k = 0; k < inline.length - 1; k++) rawCells.push(inline[k].trim());
         current = inline[inline.length - 1];
       } else if (current !== null) {
-        current += ' ' + trimmed;
+        current += '\n' + trimmed;
       }
     }
     if (current !== null) rawCells.push(current.trim());
@@ -155,18 +164,19 @@ function parseWikiContent(wikitext, defaultCat) {
     const nonImgCells = rawCells.filter((c) => !/\[\[(?:Imagen|Archivo|File)\s*:/i.test(c));
     if (nonImgCells.length === 0) continue;
 
-    // Format A: indicación combined cell: '''Autovía<br />S-1a'''<br />Indica el principio...
-    if (nonImgCells.length === 1 || (nonImgCells[0].includes('<br') && nonImgCells[0].length > 30)) {
+    // Format A: indicación combined cell (supports both <br /> and newlines)
+    if (nonImgCells.length === 1 || (/(?:<br|\n)/i.test(nonImgCells[0]) && nonImgCells[0].length > 30)) {
       const cell = nonImgCells[0];
-      const parts = cell.split(/<br\s*\/?>/i).map(cleanWiki).filter(Boolean);
+      const parts = cell.split(/<br\s*\/?>|\n/i).map(cleanWiki).filter(Boolean);
       const codePart = parts.find((p) => {
         const nc = normalizeCode(p);
         return nc && p.length <= 24;
       });
-      const code = codePart ? normalizeCode(codePart) : normalizeCode(cell);
+      const code = FILENAME_CODE_FIX[fileName] || (codePart ? normalizeCode(codePart) : normalizeCode(cell));
       if (!code) continue;
+      if (defaultCat === 'obras' && /^R-(2|101)$/.test(code)) continue;
       const otherParts = parts.filter((p) => p !== codePart);
-      const nombre = otherParts[0] || code;
+      const nombre = stripTrailingDot(otherParts[0] || code);
       const descripcion = otherParts.slice(1).join(' ') || nombre;
       found.push({
         codigo: code,
@@ -184,13 +194,14 @@ function parseWikiContent(wikitext, defaultCat) {
     for (let i = 0; i < Math.min(nonImgCells.length, 2); i++) {
       const cand = normalizeCode(nonImgCells[i]);
       if (cand && cleanWiki(nonImgCells[i]).length <= 26) {
-        code = cand;
+        code = FILENAME_CODE_FIX[fileName] || cand;
         codeIdx = i;
         break;
       }
     }
     if (!code) continue;
-    let nombre = cleanWiki(nonImgCells[codeIdx + 1] || '');
+    if (defaultCat === 'obras' && /^R-(2|101)$/.test(code)) continue;
+    let nombre = stripTrailingDot(cleanWiki(nonImgCells[codeIdx + 1] || ''));
     let descripcion = cleanWiki(nonImgCells[codeIdx + 2] || '');
     if (!descripcion && nombre.length > 45) {
       descripcion = nombre;
@@ -208,6 +219,32 @@ function parseWikiContent(wikitext, defaultCat) {
   }
 
   return found;
+}
+
+function chooseBetterVariant(existing, candidate) {
+  const code = candidate.codigo;
+  if (code === 'R-301') {
+    const isCand50 = /r301-50\.svg$/i.test(candidate.fileName);
+    const isEx50 = /r301-50\.svg$/i.test(existing.fileName);
+    if (isCand50 && !isEx50) return candidate;
+    if (isEx50 && !isCand50) return existing;
+  }
+  if (code === 'TR-301') {
+    const isCandPref = /(?:50|60)\.svg$/i.test(candidate.fileName) || /-(?:50|60)/i.test(candidate.fileName);
+    const isExPref = /(?:50|60)\.svg$/i.test(existing.fileName) || /-(?:50|60)/i.test(existing.fileName);
+    if (isCandPref && !isExPref) return candidate;
+    if (isExPref && !isCandPref) return existing;
+  }
+  if (code === 'R-200') {
+    const isCandStd = /r200\.svg$/i.test(candidate.fileName) && !/peaje/i.test(candidate.fileName);
+    const isExStd = /r200\.svg$/i.test(existing.fileName) && !/peaje/i.test(existing.fileName);
+    if (isCandStd && !isExStd) return candidate;
+    if (isExStd && !isCandStd) return existing;
+  }
+  if (code === 'TS-210') {
+    return existing;
+  }
+  return candidate.descripcion.length > existing.descripcion.length ? candidate : existing;
 }
 
 function optimizeSvg(svgText) {
@@ -232,27 +269,54 @@ function optimizeSvg(svgText) {
     .replace(/>\s+</g, '><')
     .trim();
 
-  // Ensure a viewBox exists so CSS sizing scales SVGs cleanly
+  // Strip any leading content before <svg and trailing after </svg>
+  const startIdx = out.search(/<svg\b/i);
+  const endIdx = out.toLowerCase().lastIndexOf('</svg>');
+  if (startIdx >= 0 && endIdx > startIdx) {
+    out = out.slice(startIdx, endIdx + 6);
+  }
+
+  // Ensure xmlns and viewBox exist so CSS sizing and strict XML validation pass
   const svgTagMatch = out.match(/<svg\b[^>]*>/i);
   if (svgTagMatch) {
     let tag = svgTagMatch[0];
+    if (!/\bxmlns="http:\/\/www\.w3\.org\/2000\/svg"/i.test(tag)) {
+      if (/\bxmlns="[^"]*"/i.test(tag)) {
+        tag = tag.replace(/\bxmlns="[^"]*"/i, 'xmlns="http://www.w3.org/2000/svg"');
+      } else {
+        tag = tag.replace(/<svg\b/i, '<svg xmlns="http://www.w3.org/2000/svg"');
+      }
+    }
     if (!/\bviewBox\s*=/i.test(tag)) {
       const wM = tag.match(/\bwidth="([\d.]+)(?:px|pt|mm|cm)?"/i);
       const hM = tag.match(/\bheight="([\d.]+)(?:px|pt|mm|cm)?"/i);
       if (wM && hM) {
         tag = tag.replace(/<svg\b/i, `<svg viewBox="0 0 ${wM[1]} ${hM[1]}"`);
-        out = out.replace(svgTagMatch[0], tag);
+      } else {
+        tag = tag.replace(/<svg\b/i, '<svg viewBox="0 0 100 100"');
       }
     }
-    // Remove fixed width/height only if viewBox exists (keeps responsive aspect ratio)
+    // Remove fixed width/height when viewBox exists for responsive scaling
     if (/\bviewBox\s*=/i.test(tag)) {
-      const cleanTag = tag
+      tag = tag
         .replace(/\s+width="[^"]*"/i, '')
         .replace(/\s+height="[^"]*"/i, '');
-      out = out.replace(tag, cleanTag);
     }
+    out = out.replace(svgTagMatch[0], tag);
   }
-  return out;
+  return out.trim();
+}
+
+function isValidLocalSvg(filePath) {
+  if (!fs.existsSync(filePath)) return false;
+  const txt = fs.readFileSync(filePath, 'utf8').trim();
+  if (!/^<svg\b/i.test(txt) || !/<\/svg>$/i.test(txt)) return false;
+  if (!txt.includes('xmlns="http://www.w3.org/2000/svg"')) return false;
+  if (!/\bviewBox\s*=/i.test(txt)) return false;
+  if (/<!ENTITY|\]>|&ns_/i.test(txt)) return false;
+  if (/<script\b/i.test(txt) || /<image\b/i.test(txt)) return false;
+  if (/<\/?(?:sodipodi|inkscape):/i.test(txt)) return false;
+  return true;
 }
 
 async function fetchJson(url, retries = 3) {
@@ -326,65 +390,119 @@ async function main() {
     const parsed = parseWikiContent(content, page.defaultCat);
     console.log(`  parsed ${parsed.length} sign rows`);
     for (const item of parsed) {
-      if (!WANTED_CODES.has(item.codigo)) continue;
-      // Prefer entries with better descriptions and avoid duplicates
       const existing = byCode.get(item.codigo);
-      if (!existing || item.descripcion.length > existing.descripcion.length) {
+      if (!existing) {
         byCode.set(item.codigo, item);
+      } else {
+        byCode.set(item.codigo, chooseBetterVariant(existing, item));
       }
     }
     await sleep(300);
   }
 
-  console.log(`Selected ${byCode.size} curated signs. Resolving Commons SVG URLs...`);
+  console.log(`Harvested ${byCode.size} unique signs. Resolving Commons SVG URLs...`);
   const candidates = Array.from(byCode.values());
   const urlMap = await fetchSvgUrlMap(candidates.map((c) => c.fileName));
   console.log(`Resolved ${urlMap.size} SVG URLs from Wikimedia Commons.`);
 
   const finalList = [];
   const skipped = [];
+  const keptLocal = [];
   let totalBytes = 0;
 
-  // Polite sequential downloads in small concurrent batches (4 at a time)
-  const CONC = 4;
+  const RESUME = process.argv.includes('--resume');
+  let processed = 0;
+
+  // Polite sequential downloads in small concurrent batches (3 at a time)
+  const CONC = 3;
   for (let i = 0; i < candidates.length; i += CONC) {
     const slice = candidates.slice(i, i + CONC);
     await Promise.all(
       slice.map(async (item) => {
-        const meta = urlMap.get(item.fileName);
-        if (!meta) {
-          skipped.push(`${item.codigo} (no URL for ${item.fileName})`);
+        const safeFile = `${item.codigo}.svg`;
+        const outFile = path.join(SVG_DIR, safeFile);
+        const override = SIGN_OVERRIDES[item.codigo] || {};
+        const finalName = stripTrailingDot(override.nombre || item.nombre);
+        const finalDesc = (override.descripcion || item.descripcion).trim();
+
+        const useLocalFallback = (reason) => {
+          if (isValidLocalSvg(outFile)) {
+            totalBytes += fs.statSync(outFile).size;
+            if (reason !== 'resumed') keptLocal.push(`${item.codigo} (${reason})`);
+            finalList.push({
+              codigo: item.codigo,
+              categoria: item.categoria,
+              nombre: finalName,
+              descripcion: finalDesc,
+              imagen: `svg/${safeFile}`,
+              es_nueva_2025: NEW_2025_CODES.has(item.codigo),
+            });
+            return true;
+          }
+          return false;
+        };
+
+        if (RESUME && useLocalFallback('resumed')) {
           return;
         }
-        // Skip exceptionally huge illustrative SVGs (>120 KB raw) to keep APK ultralight
-        if (meta.size > 120000) {
-          skipped.push(`${item.codigo} (raw size ${meta.size} too large)`);
+
+        const meta = urlMap.get(item.fileName);
+        if (!meta) {
+          if (!useLocalFallback('no URL')) {
+            skipped.push(`${item.codigo} (no URL for ${item.fileName})`);
+          }
+          return;
+        }
+        if (meta.size > MAX_RAW_SVG_BYTES) {
+          if (!useLocalFallback(`raw ${meta.size} > ${MAX_RAW_SVG_BYTES}`)) {
+            skipped.push(`${item.codigo} (raw size ${meta.size} too large)`);
+          }
           return;
         }
         try {
           const raw = await downloadSvg(meta.url);
           const clean = optimizeSvg(raw);
-          if (clean.length > 45000) {
-            skipped.push(`${item.codigo} (optimized size ${clean.length} > 45KB)`);
+          if (/<image\b/i.test(clean)) {
+            if (!useLocalFallback('embedded <image>')) {
+              skipped.push(`${item.codigo} (contains <image> tag)`);
+            }
             return;
           }
-          const safeFile = `${item.codigo}.svg`;
-          fs.writeFileSync(path.join(SVG_DIR, safeFile), clean, 'utf8');
+          if (clean.length > MAX_OPT_SVG_BYTES) {
+            if (!useLocalFallback(`opt ${clean.length} > ${MAX_OPT_SVG_BYTES}`)) {
+              skipped.push(`${item.codigo} (optimized size ${clean.length} > ${MAX_OPT_SVG_BYTES})`);
+            }
+            return;
+          }
+          fs.writeFileSync(outFile, clean, 'utf8');
+          if (!isValidLocalSvg(outFile)) {
+            if (!useLocalFallback('failed post-write XML check')) {
+              try { fs.unlinkSync(outFile); } catch {}
+              skipped.push(`${item.codigo} (failed SVG validation after optimize)`);
+            }
+            return;
+          }
           totalBytes += Buffer.byteLength(clean, 'utf8');
           finalList.push({
             codigo: item.codigo,
             categoria: item.categoria,
-            nombre: item.nombre,
-            descripcion: item.descripcion,
+            nombre: finalName,
+            descripcion: finalDesc,
             imagen: `svg/${safeFile}`,
             es_nueva_2025: NEW_2025_CODES.has(item.codigo),
           });
         } catch (err) {
-          skipped.push(`${item.codigo} (${err.message})`);
+          if (!useLocalFallback(err.message)) {
+            skipped.push(`${item.codigo} (${err.message})`);
+          }
         }
       })
     );
-    await sleep(250);
+    processed += slice.length;
+    if (processed % 30 === 0 || processed === candidates.length) {
+      console.log(`Progress: ${processed}/${candidates.length} (saved=${finalList.length}, skipped=${skipped.length})`);
+    }
+    await sleep(300);
   }
 
   // Sort cleanly by category order and natural code order
@@ -396,6 +514,9 @@ async function main() {
     'obligacion',
     'fin_prohibicion',
     'indicacion',
+    'carriles',
+    'servicios',
+    'orientacion',
     'paneles',
     'obras',
   ];
@@ -409,19 +530,39 @@ async function main() {
   const outPath = path.join(DATA_DIR, 'senales_espana_2025.json');
   fs.writeFileSync(outPath, JSON.stringify(finalList, null, 2) + '\n', 'utf8');
 
+  // Remove orphan SVGs not referenced in senales_espana_2025.json
+  const referenced = new Set(finalList.map((s) => path.basename(s.imagen)));
+  let removedOrphans = 0;
+  for (const fname of fs.readdirSync(SVG_DIR)) {
+    if (fname.endsWith('.svg') && !referenced.has(fname)) {
+      fs.unlinkSync(path.join(SVG_DIR, fname));
+      removedOrphans += 1;
+    }
+  }
+
+  // Audit counts & weak descriptions
   const counts = {};
   let new2025 = 0;
+  const weak = [];
+  const norm = (s) => String(s || '').trim().toLowerCase().replace(/\.$/, '');
   for (const s of finalList) {
     counts[s.categoria] = (counts[s.categoria] || 0) + 1;
     if (s.es_nueva_2025) new2025 += 1;
+    if (s.descripcion.trim().length < 35 || norm(s.descripcion) === norm(s.nombre)) {
+      weak.push(`${s.codigo} | ${s.nombre} || ${s.descripcion}`);
+    }
   }
+
   console.log(`\nSaved ${finalList.length} signs to ${outPath}`);
   console.log(`New/redesigned 2025: ${new2025}`);
   console.log('By category:', counts);
-  console.log(`Total SVG bytes: ${(totalBytes / 1024).toFixed(1)} KB`);
-  if (skipped.length) {
-    console.log(`Skipped (${skipped.length}):`, skipped.slice(0, 20));
-  }
+  console.log(`Total SVG bytes: ${(totalBytes / 1024 / 1024).toFixed(2)} MB (${(totalBytes / 1024).toFixed(1)} KB)`);
+  console.log(`Kept local fallbacks: ${keptLocal.length}`);
+  if (keptLocal.length) console.log('  local:', keptLocal);
+  console.log(`Removed orphan SVGs: ${removedOrphans}`);
+  console.log(`Skipped (${skipped.length}):`, skipped);
+  console.log(`Weak descriptions (${weak.length}):`);
+  for (const w of weak) console.log('  WEAK:', w);
 }
 
 main().catch((err) => {

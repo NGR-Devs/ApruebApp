@@ -133,11 +133,26 @@ a:hover {
   border-radius: 9px;
 }
 
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.1;
+}
+
 .brand-name {
   font-weight: 700;
   font-size: 1.05rem;
   letter-spacing: -0.02em;
   color: var(--text);
+}
+
+.brand-author {
+  font-size: 0.66rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  letter-spacing: 0.01em;
+  margin-top: 2px;
 }
 
 .desktop-nav {

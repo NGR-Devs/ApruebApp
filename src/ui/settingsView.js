@@ -30,13 +30,14 @@ export function renderSettingsView(state, actions) {
       <div class="setting-row">
         <div>
           <strong>Tema visual</strong>
-          <div class="xs muted">El modo Noche reduce la luz azul para estudiar con poca luz.</div>
+          <div class="xs muted">El modo Noche reduce la luz azul; Negro (OLED) usa fondo negro puro (#000) con acentos de color.</div>
         </div>
         <div class="seg-group" role="radiogroup" aria-label="Elegir tema visual">
           ${[
             ['light', 'Claro'],
             ['dark', 'Oscuro'],
             ['night', 'Noche'],
+            ['oled', 'Negro (OLED)'],
           ]
             .map(
               ([id, label]) =>

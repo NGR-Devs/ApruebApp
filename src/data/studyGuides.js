@@ -283,6 +283,17 @@ export const ORIGINAL_TRICKS = [
   { n: 11, title: 'Colores de carreteras autonómicas (S-430/440/450)', rule: 'Referencia del catálogo RGCir: 1.º Naranja, 2.º Marrón, 3.º Amarillo. Aviso: puede variar según comunidad autónoma.' },
   { n: 12, title: 'Silbato del agente', rule: 'Toques cortos y repetidos = párate. Toque largo = continúa la marcha.' },
   { n: 13, title: 'Filtro anti-absolutismos', rule: 'Lee dos veces las opciones con «siempre», «nunca», «todos» o «en ningún caso», y comprueba si preguntan quién pasa primero o quién cede.' },
+  { n: 14, title: 'Quincenas de estacionamiento a las 09:00 h', rule: 'El cambio de prohibición en las señales R-308c (1–15) y R-308d (16–fin de mes) se produce siempre a las 09:00 h; a las 08:30 del día 1 todavía puedes estacionar.' },
+  { n: 15, title: 'Vado (R-308e): NO aparcar, SÍ parada breve', rule: 'Un vado prohíbe estacionar delante del acceso, pero sí permite una parada breve (< 2 min sin abandonar el vehículo) si no obstaculiza el paso.' },
+  { n: 16, title: 'Gran pendiente (≥ 7 %): sube primero', rule: 'En un estrechamiento sin señal de prioridad con pendiente igual o superior al 7 %, siempre tiene preferencia el vehículo que sube (aunque el que baje sea un camión).' },
+  { n: 17, title: 'Tercios en paso a nivel vs. metros en autopista', rule: 'Las balizas de paso a nivel (P-10) van en tercios (3/3, 2/3 y 1/3). Las que sí van fijas a 300, 200 y 100 m son las de salida de autopista/autovía (S-26).' },
+  { n: 18, title: 'Alcohol: aire espirado es la MITAD de sangre', rule: 'General: 0,25 mg/l aire (0,50 g/l sangre). Noveles y profesionales: 0,15 mg/l (0,30 g/l). Menores de edad: siempre 0,0, aunque tengan 2 años de permiso AM.' },
+  { n: 19, title: 'Sobresalientes en turismo y panel V-20', rule: 'En un turismo, la carga solo puede sobresalir por detrás: hasta 10 % si es divisible y 15 % si es indivisible, señalizada con el panel V-20.' },
+  { n: 20, title: 'Escalera de remolques B / B-96 / B+E', rule: 'Permiso B: hasta 3.500 kg (o 4.250 kg con remolque ligero ≤ 750 kg). B-96: conjunto hasta 4.250 kg con remolque > 750 kg. B+E: hasta 7.000 kg.' },
+  { n: 21, title: 'Seguridad Activa vs. Pasiva', rule: 'Activa = Antes del choque (evita el accidente: ABS, ESP, frenos, luces). Pasiva = Posterior al choque (minimiza lesiones: cinturón, airbag, reposacabezas).' },
+  { n: 22, title: 'Pasillo de emergencia y baliza V-16', rule: 'En retenciones, el carril izquierdo se pega a la izquierda y el resto a la derecha (← | →). En avería desde 2026 sustituye los triángulos por la baliza V-16 conectada (DGT 3.0).' },
+  { n: 23, title: 'Periodicidad ITV en turismos: 4 — 2 — 1', rule: 'Turismos particulares: exento hasta los 4 años, cada 2 años entre 4 y 10 años, y anual (cada 1 año) a partir de los 10 años.' },
+  { n: 24, title: 'Marcha atrás ≤ 15 m y batería (− primero)', rule: 'Como maniobra complementaria de parada o estacionamiento: máximo 15 m sin invadir un cruce. Al quitar la batería, desconecta primero el borne negativo (−).' },
 ];
 
 export const PRO_CARDS = {

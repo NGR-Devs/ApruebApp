@@ -5,22 +5,24 @@ export const THEME_COLORS = {
   light: '#F7F6F2',
   dark: '#0E141B',
   night: '#0C0A08',
+  oled: '#000000',
 };
 
 export const THEME_LABELS = {
   light: 'Claro',
   dark: 'Oscuro',
   night: 'Noche',
+  oled: 'Negro',
 };
 
 export function getTheme() {
   const attr = document.documentElement.getAttribute('data-theme');
-  if (attr === 'light' || attr === 'dark' || attr === 'night') return attr;
+  if (attr === 'light' || attr === 'dark' || attr === 'night' || attr === 'oled') return attr;
   return 'light';
 }
 
 export function setTheme(theme) {
-  const safe = theme === 'dark' || theme === 'night' ? theme : 'light';
+  const safe = theme === 'dark' || theme === 'night' || theme === 'oled' ? theme : 'light';
   document.documentElement.setAttribute('data-theme', safe);
   try {
     localStorage.setItem(THEME_KEY, safe);
